@@ -1,0 +1,49 @@
+{
+  "venues": {
+    "albert_park": ["287D60", "E6CC69"],
+    "shanghai": ["C83828", "FAC270"],
+    "suzuka": ["C85C81", "F7C1C9"],
+    "bahrain": ["B75032", "E9B877"],
+    "jeddah": ["16866C", "A7E2C4"],
+    "miami": ["189FAD", "FF95B1"],
+    "villeneuve": ["B63545", "F9AF99"],
+    "monaco": ["BC5066", "F6D8A4"],
+    "catalunya": ["BD6930", "F8C956"],
+    "red_bull_ring": ["548460", "CAE2AA"],
+    "silverstone": ["196B53", "B5D3BE"],
+    "spa": ["30726E", "D1C688"],
+    "hungaroring": ["977348", "EBC799"],
+    "zandvoort": ["D86720", "FFD39B"],
+    "monza": ["B32431", "FF9786"],
+    "madring": ["99549C", "F3C49C"],
+    "baku": ["287EA6", "95D5E7"],
+    "marina_bay": ["5756B7", "83E1E5"],
+    "americas": ["B4663B", "F2B781"],
+    "rodriguez": ["A9477D", "FFAA50"],
+    "interlagos": ["318653", "F5D657"],
+    "vegas": ["A547AF", "F7AAF8"],
+    "losail": ["AC355D", "FF9BB9"],
+    "yas_marina": ["1D929C", "9DE4E1"],
+    "sepang": ["458A63", "EBCB69"],
+    "imola": ["9F4430", "EFC58F"],
+    "neutral": ["60768A", "BCD1DA"]
+  },
+  "countries": {
+    "argentina": ["468CB3","D1E5EE"], "australia":"albert_park", "austria":"red_bull_ring",
+    "azerbaijan":"baku", "bahrain":"bahrain", "belgium":"spa", "brazil":"interlagos", "canada":"villeneuve",
+    "china":"shanghai", "france":["3F6AA6","AFCDED"], "germany":["536D83","C4D0D7"],
+    "hungary":"hungaroring", "india":["BC6C36","F4C184"], "italy":"monza", "japan":"suzuka",
+    "malaysia":"sepang", "mexico":"rodriguez", "monaco":"monaco", "morocco":["AC5143","F1BA89"],
+    "netherlands":"zandvoort", "portugal":["397C71","E1C677"], "qatar":"losail", "russia":["536DAC","B7D4F5"],
+    "saudi-arabia":"jeddah", "singapore":"marina_bay", "south-africa":["568247","E8CB70"],
+    "south-korea":["546BB0","E1A4B7"], "spain":"catalunya", "sweden":["347CAA","F1CD65"],
+    "switzerland":["BC4A45","EAC9BF"], "turkey":["AD3850","F4B3AD"], "united-arab-emirates":"yas_marina",
+    "united-kingdom":"silverstone", "united-states-of-america":["466B99","C6D3E4"]
+  },
+  "circuitAliases": {
+    "melbourne":"albert_park", "montreal":"villeneuve", "spielberg":"red_bull_ring", "spa-francorchamps":"spa",
+    "marina-bay":"marina_bay", "austin":"americas", "mexico-city":"rodriguez", "las-vegas":"vegas",
+    "lusail":"losail", "yas-marina":"yas_marina"
+  },
+  "countryAliases": {"uk":"united-kingdom","great-britain":"united-kingdom","usa":"united-states-of-america","us":"united-states-of-america","united-states":"united-states-of-america","uae":"united-arab-emirates","korea":"south-korea"}
+}

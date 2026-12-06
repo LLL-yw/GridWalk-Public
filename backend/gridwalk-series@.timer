@@ -1,0 +1,10 @@
+[Unit]
+Description=Periodically collect GridWalk %i seasons
+
+[Timer]
+OnActiveSec=10s
+OnUnitInactiveSec=5min
+RandomizedDelaySec=15s
+
+[Install]
+WantedBy=timers.target

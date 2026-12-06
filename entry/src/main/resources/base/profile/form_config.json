@@ -1,0 +1,93 @@
+{
+  "forms": [
+    {
+      "name": "SessionsWidget",
+      "displayName": "$string:form_sessions_name",
+      "description": "$string:form_sessions_desc",
+      "src": "./ets/forms/pages/RaceWidget.ets",
+      "uiSyntax": "arkts",
+      "colorMode": "auto",
+      "isDefault": false,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "defaultDimension": "2*2",
+      "supportDimensions": ["2*2"],
+      "isDynamic": true,
+      "resizable": false,
+      "formConfigAbility": "ability://EntryAbility"
+    },
+    {
+      "name": "RaceWidget",
+      "displayName": "$string:form_race_name",
+      "description": "$string:form_race_desc",
+      "src": "./ets/forms/pages/RaceWidget.ets",
+      "uiSyntax": "arkts",
+      "colorMode": "auto",
+      "isDefault": true,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2",
+        "2*4"
+      ],
+      "isDynamic": true,
+      "resizable": true,
+      "formConfigAbility": "ability://EntryAbility"
+    },
+    {
+      "name": "DriverWidget",
+      "displayName": "$string:form_driver_name",
+      "description": "$string:form_driver_desc",
+      "src": "./ets/forms/pages/DriverWidget.ets",
+      "uiSyntax": "arkts",
+      "colorMode": "auto",
+      "isDefault": false,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2",
+        "2*4"
+      ],
+      "isDynamic": true,
+      "resizable": true,
+      "formConfigAbility": "ability://EntryAbility"
+    },
+    {
+      "name": "TeamWidget",
+      "displayName": "$string:form_team_name",
+      "description": "$string:form_team_desc",
+      "src": "./ets/forms/pages/TeamWidget.ets",
+      "uiSyntax": "arkts",
+      "colorMode": "auto",
+      "isDefault": false,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2",
+        "2*4"
+      ],
+      "isDynamic": true,
+      "resizable": true,
+      "formConfigAbility": "ability://EntryAbility"
+    },
+    {
+      "name": "FusionWidget",
+      "displayName": "$string:form_fusion_name",
+      "description": "$string:form_fusion_desc",
+      "src": "./ets/forms/pages/FusionWidget.ets",
+      "uiSyntax": "arkts",
+      "colorMode": "auto",
+      "isDefault": false,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "defaultDimension": "2*4",
+      "supportDimensions": ["2*4"],
+      "isDynamic": true,
+      "resizable": false,
+      "formConfigAbility": "ability://EntryAbility"
+    }
+  ]
+}

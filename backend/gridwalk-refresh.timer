@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh GridWalk cache every five minutes
+
+[Timer]
+OnBootSec=30
+OnUnitInactiveSec=5min
+RandomizedDelaySec=10
+
+[Install]
+WantedBy=timers.target

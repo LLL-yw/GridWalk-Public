@@ -1,0 +1,1837 @@
+{
+  "f1_ayumuiwasa": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/racingbulls/ayuiwa01/2026racingbullsayuiwa01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "displayWidth": 512
+  },
+  "f1_frederikvesti": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/mercedes/freves01/2026mercedesfreves01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "displayWidth": 512
+  },
+  "f1_jakcrawford": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/astonmartin/jakcra01/2026astonmartinjakcra01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "displayWidth": 512
+  },
+  "f1_leonardofornaroli": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/mclaren/leofor01/2026mclarenleofor01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "displayWidth": 512
+  },
+  "f1_lukebrowning": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/williams/lukbro01/2026williamslukbro01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "displayWidth": 512
+  },
+  "f1_paularon": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/alpine/pauaro01/2026alpinepauaro01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "displayWidth": 512
+  },
+  "f1_rafaelcamara": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      59,
+      0,
+      304,
+      245
+    ],
+    "displayWidth": 436
+  },
+  "f1_ryohirakawa": {
+    "source": "https://media.formula1.com/image/upload/w_360/v1740000001/common/f1/2026/haasf1team/ryohir01/2026haasf1teamryohir01right.webp",
+    "framing": "head-and-shoulders",
+    "sourceCrop": [
+      62,
+      20,
+      310,
+      268
+    ],
+    "displayWidth": 441
+  },
+  "f2_aixracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/aixracing/2026aixracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_alexanderdunne": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/rodinmotorsport/aledun01/2026rodinmotorsportaledun01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_artgrandprix": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/artgrandprix/2026artgrandprixlogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_camposracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/camposracing/2026camposracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_cianshields": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/aixracing/ciashi01/2026aixracingciashi01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_coltonherta": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/hitech/colher01/2026hitechcolher01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_damslucasoil": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/damslucasoil/2026damslucasoillogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_dinobeganovic": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/damslucasoil/dinbeg01/2026damslucasoildinbeg01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_emersonfittipaldi": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/aixracing/emefit02/2026aixracingemefit02right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_emersonfittipaldijr": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/aixracing/emefit02/2026aixracingemefit02right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_freddieslater": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/invictaracing/fresla01/2026invictaracingfresla01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_gabrielemini": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/mpmotorsport/gabmin01/2026mpmotorsportgabmin01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_hitech": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/hitech/2026hitechlogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_hiyuyamakoshi": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/vanamersfoortracing/hiyyam01/2026vanamersfoortracinghiyyam01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_invictaracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/invictaracing/2026invictaracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_johnbennett": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/trident/johben01/2026tridentjohben01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_joshuadurksen": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/invictaracing/josdur01/2026invictaracingjosdur01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_kushmaini": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/artgrandprix/kusmai01/2026artgrandprixkusmai01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_laurensvanhoepen": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/trident/lauvan01/2026tridentlauvan01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_mariboya": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/premaracing/marboy01/2026premaracingmarboy01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_martiniusstenshorne": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/rodinmotorsport/marste01/2026rodinmotorsportmarste01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_mpmotorsport": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/mpmotorsport/2026mpmotorsportlogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_nicolalacorte": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/premaracing/niclar02/2026premaracingniclar02right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_nicolaspino": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/aixracing/nicpin01/2026aixracingnicpin01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_nicovarrone": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/vanamersfoortracing/nicvar01/2026vanamersfoortracingnicvar01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_nikolatsolov": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/camposracing/niktso01/2026camposracingniktso01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_noelleon": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/camposracing/noeleo01/2026camposracingnoeleo01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_olivergoethe": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/mpmotorsport/oligoe01/2026mpmotorsportoligoe01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_premaracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/premaracing/2026premaracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_rafaelcamara": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/invictaracing/rafcam01/2026invictaracingrafcam01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_rafaelvillagomez": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/vanamersfoortracing/rafvil01/2026vanamersfoortracingrafvil01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_ritomomiyata": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/hitech/ritmiy01/2026hitechritmiy01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_rodinmotorsport": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_romanbilinski": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/damslucasoil/rombil01/2026damslucasoilrombil01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_sebastianmontoya": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/premaracing/sebmon01/2026premaracingsebmon01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_tasanapolinthraphuvasak": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/artgrandprix/tasint01/2026artgrandprixtasint01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_trident": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/trident/2026tridentlogowhite.webp",
+    "framing": "logo"
+  },
+  "f2_ugougochukwu": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f2/2026/vanamersfoortracing/ugougo01/2026vanamersfoortracingugougo01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f2_vanamersfoortracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_aixracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/aixracing/2026aixracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_alessandrogiusti": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/mpmotorsport/alegus01/2026mpmotorsportalegus01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_alexpowell": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/premaracing/alepow01/2026premaracingalepow01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_artgrandprix": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/artgrandprix/2026artgrandprixlogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_bradbenavides": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/aixracing/braben01/2026aixracingbraben01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_brandobadoer": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/rodinmotorsport/brabad01/2026rodinmotorsportbrabad01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_brunodelpino": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/vanamersfoortracing/brudel01/2026vanamersfoortracingbrudel01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_camposracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/camposracing/2026camposracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_christianho": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/rodinmotorsport/chrho01/2026rodinmotorsportchrho01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_damslucasoil": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/damslucasoil/2026damslucasoillogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_enzodeligny": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/vanamersfoortracing/enzdil01/2026vanamersfoortracingenzdil01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_ernestorivera": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/camposracing/ernriv01/2026camposracingernriv01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_fernandobarrichello": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/aixracing/ferbar01/2026aixracingferbar01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_fionnmclaughlin": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/hitech/fiomcl01/2026hitechfiomcl01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_freddieslater": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/trident/fresla01/2026tridentfresla01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_gerrardxie": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/damslucasoil/gerxie01/2026damslucasoilgerxie01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_hitech": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/hitech/2026hitechlogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_hiyuyamakoshi": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/vanamersfoortracing/hiyyam01/2026vanamersfoortracinghiyyam01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_jameswharton": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/premaracing/jamwha01/2026premaracingjamwha01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_jinnakamura": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/hitech/jinnak01/2026hitechjinnak01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_josegarfias": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/premaracing/josgar01/2026premaracingjosgar01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_kanatole": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/artgrandprix/kanle01/2026artgrandprixkanle01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_louissharp": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/premaracing/lousha01/2026premaracinglousha01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_maciejgladysz": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/artgrandprix/macgla01/2026artgrandprixmacgla01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_matteodepalo": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/trident/matdep01/2026tridentmatdep01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_mattiacolnaghi": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/mpmotorsport/matcol01/2026mpmotorsportmatcol01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_michaelwoohyunshin": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/hitech/wooshi01/2026hitechwooshi01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_mpmotorsport": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/mpmotorsport/2026mpmotorsportlogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_nandhavudbhirombhakdi": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/damslucasoil/nanbhi01/2026damslucasoilnanbhi01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_niccolomaccagnani": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/rodinmotorsport/nicmac01/2026rodinmotorsportnicmac01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_nicolalacorte": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/damslucasoil/niclar02/2026damslucasoilniclar02right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_noahstromsted": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/trident/noastr01/2026tridentnoastr01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_patrickheuzenroeder": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_fill,w_720/q_auto/v1770000000/f3/global/drivers/2026/PreSeason/H431fh23vr0EevewvR_Web026.webp",
+    "framing": "headshot",
+    "displayWidth": 512
+  },
+  "f3_pedroclerot": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/rodinmotorsport/pedcle01/2026rodinmotorsportpedcle01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_premaracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/premaracing/2026premaracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_ricardoescotto": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/aixracing/ricesc01/2026aixracingricesc01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_rodinmotorsport": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/rodinmotorsport/2026rodinmotorsportlogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_salimhanna": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/aixracing/salhan01/2026aixracingsalhan01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_taitokato": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/artgrandprix/taikat01/2026artgrandprixtaikat01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_theophilenael": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/camposracing/thenae01/2026camposracingthenae01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_trident": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/trident/2026tridentlogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_tuukkataponen": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/mpmotorsport/tuutap01/2026mpmotorsporttuutap01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_ugougochukwu": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/camposracing/ugougo01/2026camposracingugougo01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_vanamersfoortracing": {
+    "source": "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f3/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
+    "framing": "logo"
+  },
+  "f3_woohyunshin": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/hitech/wooshi01/2026hitechwooshi01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "f3_yevandavid": {
+    "source": "https://res.cloudinary.com/prod-f2f3/c_thumb,g_face,w_240,h_240,z_0.75,f_webp/v1770000000/common/f3/2026/aixracing/yevdav01/2026aixracingyevdav01right.webp",
+    "framing": "headshot",
+    "displayWidth": 480
+  },
+  "fe_antoniofelixdacosta": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7gklvYWlaRwFWsP4IULDFV/32613f175249cc58f041426c9965e608/fcc99980-3e5d-4a96-856a-8773641ceebe.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 383
+  },
+  "fe_citroenracing": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2BJ9559FyhJGd9FoSIh2y/912e1b79b299585325e12cf701af14cc/Citroen_logo_colour.png?q=75&fm=webp&fit=fill&f=top_left&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_cuprakiro": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/cVbc8BedUSslzMSkvAmye/8d5eda84faee6a8b7a67e1c4be136612/Kiro_logo_colour.png?q=75&fm=webp&fit=fill&f=right&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_danticktum": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1AgVY2ZfmO9INszM2WNQM6/b57b28546789edba561ddc8784960162/0bdc60a2-9884-45b3-848d-3ffecf12fd59.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_dspenske": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/71tsWzgF5ecpXhbUgK2g0V/7f7ef3035b54513cab6ecda371a8ccb5/DS_logo_colour.png?q=75&fm=webp&fit=fill&f=top_left&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_edoardomortara": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7hdUEkIWWba83DLq5GFY4V/4244befa227f1f42f442a14c847cafab/728b2253-b9d4-47dd-9051-e970bff2a62f.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 374
+  },
+  "fe_envisionracing": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/8PVqJffUFeektNpBOQbDd/e67f171154e16fb002209d13bfbc2af8/Envision_logo_colour.png?q=75&fm=webp&fit=fill&f=face&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_felipedrugovich": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/6ZDmfbOyCSEnwyrFsj4Gjz/ca4a98ecdc5b46b04f599631828c3ad1/da1d5184-3792-43f4-b723-89bc304e9b9a.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_jaguartcsracing": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5mP5ynNy68QnO8uW9RzxQj/7b7532edd498e0bfb181851f11e860e4/Jaguar_logo_colour.png?q=75&fm=webp&fit=fill&f=top_left&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_jakedennis": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/KkYXThcEapBbxhY1JZaXE/7918e7bbf6d248787772a0226b361462/6c47b61a-5bb4-4ae4-9e0a-63a411de0782.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 383
+  },
+  "fe_jeanericvergne": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/35aPbFhprxoaKKsW4ljFD3/5f50539e8789ae542089047d87761a8e/3d5b4033-31b9-442b-a0b5-183d51ebde5e.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_joeleriksson": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5LDjDD0JoZ4twnZmchotNd/e80f3a1d020788109d20820c190c5e97/ec44be2a-3898-425d-97ff-4c0857bdfcd9.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_josepmariamarti": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7I43l8oSp2Ynj1uq3akxI2/a06284dfc9becf9e95f0b13ede202f77/05632f83-e071-4bbf-b7ab-7245976e59ec.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 383
+  },
+  "fe_lolayamahaabtformulaeteam": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2hUnKG5ypYp9KMvbTcmDAM/e9e7885716ba32c4d1ac6dd7339bff68/Lola_logo_colour.png?q=75&fm=webp&fit=fill&f=face&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_lucasdigrassi": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/QP4XjmtDo1etn9KcAOHcI/812deabd9cae2b04cf5c5cfbe2f4b379/4a390151-89af-4931-9907-bcbaabb5a152.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 369
+  },
+  "fe_mahindraracing": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/VVzOEtAaOFW9mEwQeRN56/e4d0028d78b8eba71bf68d184b5608ca/Mahindra_logo_colour.png?q=75&fm=webp&fit=fill&f=center&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_maximiliangunther": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7EQ2hXrBWsk3awGUNUmCYE/02b1ab0a824094e5958518fb4349198f/a4aa14e5-3812-425a-a4b6-310b4ad7023c.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 377
+  },
+  "fe_mitchevans": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/f1BBN3z4xK8SlEfg3U6n1/cd9aedd808ffc850e2f3fd9919a1c6f8/2543b91c-2543-4835-b9fc-17b5fbc79cb1.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_nickcassidy": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/6nUdEGkTd2EgQXUxBtquVa/6e21a7d41f22d1a660efa3a2f68913fb/47579af2-ce5a-4ba9-800b-b6821ca934e3.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 383
+  },
+  "fe_nicomuller": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7uAHZqVmfVHVLZnHA4SV0U/0c13afab090d271cee6cf32c6ec0979e/d8e6e6f6-4bce-4848-860b-8d88383983d1.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_nissanformulaeteam": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1lKFxGTNzFPSJp2D2INptL/7dd1de19f27d492923e48e4a478fd246/Nissan_logo_colour.png?q=75&fm=webp&fit=fill&f=face&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_normannato": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2MlELXzRoOtrKWamUEI3xk/24b35ffa43d1c3e05d82b5334d3af292/_drivers_4e287a6d-e2da-471a-9c8a-01141d6a1819_left_large_ef604bcc-19fe-4463-9667-97933cbf0065.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 365
+  },
+  "fe_nyckdevries": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/op8ZODBmavQ2lSw1uzMMV/5f492f11156608495724018eb748d4fb/8bd68290-c0ad-43b6-a1ce-ee162b7d8914.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_oliverrowland": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WiDfcilpS0L8W2C8FfKE7/432fe8a1b00bdaf365c5c86c1fc9f956/_drivers_4e287a6d-e2da-471a-9c8a-01141d6a1819_left_large_00098f8a-69be-4f84-a7ac-baedcc5f9e9c.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_pascalwehrlein": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/33JndAFtyYZkujZKhsJjTC/573472bf1ffad48757c07cd1d51a1880/4b62fd44-831d-4b01-9f11-2aaf2c47075c.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 383
+  },
+  "fe_porscheformulaeteam": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1FLpYdAC3XQa8OcJZHrtLa/b29b15dc754f90e38d11a46a32169dab/Porsche_logo_colour.png?q=75&fm=webp&fit=fill&f=center&w=80&h=80",
+    "framing": "logo"
+  },
+  "fe_sebastienbuemi": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4fOhkCgKe3jFD6qoANE1aE/b33f9a6465da2c5f6ac54422efe33fbb/d001837f-806a-4ccf-adac-3f5dccee21ed.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_taylorbarnard": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WB9Ni9UXal1Z2Nw6k4L2A/26878c1841949bf1f2ae25a4fbaf3677/dc2f3772-e0d8-4e10-9948-d6c23a35e501.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "fe_zanemaloney": {
+    "source": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5MuFBGHVuvN7o7CAr2JrdM/d2536a7cdf1902548501c5415995a7fd/d5077259-6631-416e-a374-f4aa2c4b1a82.png?fm=webp&w=360",
+    "framing": "half-length",
+    "displayWidth": 379
+  },
+  "indycar_abelmotorsports": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/AbelMotorsports.png",
+    "framing": "logo"
+  },
+  "indycar_ajfoytenterprises": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/AJFoytRacing.png",
+    "framing": "logo"
+  },
+  "indycar_alexanderrossi": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/AlexanderRossi.png",
+    "framing": "headshot"
+  },
+  "indycar_alexpalou": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/AlexPalou.png",
+    "framing": "headshot"
+  },
+  "indycar_andrettiglobal": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/AndrettiGlobal.png",
+    "framing": "logo"
+  },
+  "indycar_arrowmclaren": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/ArrowMcLaren.png",
+    "framing": "logo"
+  },
+  "indycar_caiocollet": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/CaioCollet.png",
+    "framing": "headshot"
+  },
+  "indycar_chevrolet": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Logos/chevrolet.png",
+    "framing": "logo"
+  },
+  "indycar_chipganassiracing": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/ChipGanassiRacing.png",
+    "framing": "logo"
+  },
+  "indycar_christianlundgaard": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/ChristianLundgaard.png",
+    "framing": "headshot"
+  },
+  "indycar_christianrasmussen": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/ChristianRasmussen.png",
+    "framing": "headshot"
+  },
+  "indycar_conordaly": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/ConorDaly.png",
+    "framing": "headshot"
+  },
+  "indycar_dalecoyneracing": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/DaleCoyneRacing.png",
+    "framing": "logo"
+  },
+  "indycar_davidmalukas": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/DavidMalukas.png",
+    "framing": "headshot"
+  },
+  "indycar_dennishauger": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/DennisHauger.png",
+    "framing": "headshot"
+  },
+  "indycar_dreyerreinboldracing": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/DreyerReinboldRacing.png",
+    "framing": "logo"
+  },
+  "indycar_ecr": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/EdCarpenterRacing.png",
+    "framing": "logo"
+  },
+  "indycar_edcarpenter": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/EdCarpenter.png",
+    "framing": "headshot"
+  },
+  "indycar_felixrosenqvist": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/FelixRosenqvist.png",
+    "framing": "headshot"
+  },
+  "indycar_grahamrahal": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/GrahamRahal.png",
+    "framing": "headshot"
+  },
+  "indycar_heliocastroneves": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/HelioCastroneves.png",
+    "framing": "headshot"
+  },
+  "indycar_hmdmotorsportswajfoytracing": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/HMD-Foyt.png",
+    "framing": "logo"
+  },
+  "indycar_honda": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Logos/honda.png",
+    "framing": "logo"
+  },
+  "indycar_jackharvey": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/JackHarvey.png",
+    "framing": "headshot"
+  },
+  "indycar_jacobabel": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/JacobAbel.png",
+    "framing": "headshot"
+  },
+  "indycar_josefnewgarden": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/JosefNewgarden.png",
+    "framing": "headshot"
+  },
+  "indycar_juncoshollingerracing": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/JuncosHollinger.png",
+    "framing": "logo"
+  },
+  "indycar_katherinelegge": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/KatherineLegge.png",
+    "framing": "headshot"
+  },
+  "indycar_kyffinsimpson": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/KyffinSimpson.png",
+    "framing": "headshot"
+  },
+  "indycar_kylekirkwood": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/KyleKirkwood.png",
+    "framing": "headshot"
+  },
+  "indycar_louisfoster": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/LouisFoster.png",
+    "framing": "headshot"
+  },
+  "indycar_marcusarmstrong": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/MarcusArmstrong.png",
+    "framing": "headshot"
+  },
+  "indycar_marcusericsson": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/MarcusEricsson.png",
+    "framing": "headshot"
+  },
+  "indycar_meyershankracing": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/MeyerShankRacing.png",
+    "framing": "logo"
+  },
+  "indycar_mickschumacher": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/MickSchumacher.png",
+    "framing": "headshot"
+  },
+  "indycar_nolansiegel": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/NolanSiegel.png",
+    "framing": "headshot"
+  },
+  "indycar_patooward": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/PatoOWard.png",
+    "framing": "headshot"
+  },
+  "indycar_rahallettermanlaniganracing": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/RahalLettermanLanigan.png",
+    "framing": "logo"
+  },
+  "indycar_rinusveekay": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/RinusVeeKay.png",
+    "framing": "headshot"
+  },
+  "indycar_romaingrosjean": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/RomainGrosjean.png",
+    "framing": "headshot"
+  },
+  "indycar_ryanhunterreay": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/RyanHunterReay.png",
+    "framing": "headshot"
+  },
+  "indycar_santinoferrucci": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/SantinoFerrucci.png",
+    "framing": "headshot"
+  },
+  "indycar_scottdixon": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/ScottDixon.png",
+    "framing": "headshot"
+  },
+  "indycar_scottmclaughlin": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/ScottMcLaughlin.png",
+    "framing": "headshot"
+  },
+  "indycar_stingrayrobb": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/StingRayRobb.png",
+    "framing": "headshot"
+  },
+  "indycar_takumasato": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/TakumaSato.png",
+    "framing": "headshot"
+  },
+  "indycar_teampenske": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Team/TeamPenske.png",
+    "framing": "logo"
+  },
+  "indycar_willpower": {
+    "source": "https://www.indycar.com/-/media/IndyCar/Drivers/IndyCar-Series/Driver-List/WillPower.png",
+    "framing": "headshot"
+  },
+  "wec_abdullaalkhelaifi": {
+    "source": "https://www.asianlemansseries.com/media/cache/news_card/uploads/abdulla-ali-al-khelaifi-6af863f4926cb339963423.png.webp",
+    "framing": "half-length",
+    "displayWidth": 205
+  },
+  "wec_adrienclosmenil": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-37-adrien-closmenil-69da6efd6e6b5866126007.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_alessandropierguidi": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-51-alessandro-pier-guidi-right-69e1f232d26a3201493181.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_alessiorovera": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-21-alessio-rovera-right-69e1f22655e29742712995.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_alexanderquinn": {
+    "source": "https://www.europeanlemansseries.com/media/cache/news_card/uploads/2026-elms-27-alex-quinn-69da6ef9850be126814561.png.webp",
+    "framing": "half-length",
+    "displayWidth": 210
+  },
+  "wec_alexanderwest": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-58-alexander-west-right-69e1f22c1940a287945251.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_alexlynn": {
+    "source": "https://www.cadillac.com/content/dam/cadillac/na/us/english/index/racing/wec/new-in-page/race-drivers/26-cadillac-racing-wec-meet-our-team-WEC025_022015313001224DG-1200x1200.jpg?imwidth=1920",
+    "framing": "half-length",
+    "displayWidth": 512
+  },
+  "wec_alexquinn": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-27-alex-quinn-69da6ef9850be126814561.png",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_alexriberas": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-009-alex-riberas-right-69e1f223c60c6281831072.png.webp",
+    "framing": "half-length",
+    "displayWidth": 213
+  },
+  "wec_alpine": {
+    "source": "https://www.fiawec.com/uploads/alpine-38067f-697a16581b740361209421.png",
+    "framing": "logo"
+  },
+  "wec_andrelotterer": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-17-andre-lotterer-right-69e1f225439c8246545587.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_antaresau": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-10-antares-au-right-69e1f223f135b242335408.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_anthonymcintosh": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-69-anthony-mcintosh-right-69e1f22d2e797059841256.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_antoniofelixdacosta": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-35-antonio-felix-da-costa-right-69e1f232a7ad5929080471.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_antoniofuoco": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-50-antonio-fuoco-right-69e1f22aa6faf347560807.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_antoniogiovinazzi": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-51-antonio-giovinazzi-right-69e1f22b2d631280497480.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_augustofarfus": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-32-augusto-farfus-right-69e1f227c33ec273662328.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_ayhancanguven": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-91-ayhancan-guven-right-69e1f23177a9d825696688.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_benbarnicoat": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-25-ben-barnicoat-6aa3002a8af93820462509.png",
+    "framing": "half-length",
+    "displayWidth": 383
+  },
+  "wec_bengreen": {
+    "source": "https://www.gt-world-challenge-europe.com/timthumb.php?w=700&src=%2Fimages%2Fdrivers%2Fphoto_4282.png",
+    "framing": "half-length",
+    "displayWidth": 453
+  },
+  "wec_benjamingoethe": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-58-benjamin-goethe-right-69e1f22c46675875142375.png.webp",
+    "framing": "half-length",
+    "displayWidth": 219
+  },
+  "wec_benjaminhanley": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-22-benjamin-hanley-69da6ef795f05972520990.png.webp",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_benkeating": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2-67bd58-68f0289d89942890689493.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_bentuck": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-77-ben-tuck-right-69e1f22e1ac76608521614.png.webp",
+    "framing": "half-length",
+    "displayWidth": 205
+  },
+  "wec_bijoygarg": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-34-bijoy-garg-69da6efc88203962262010.png",
+    "framing": "half-length",
+    "displayWidth": 347
+  },
+  "wec_blakemcdonald": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-33-blake-mcdonald-69da6efc58cb9815544100.png.webp",
+    "framing": "half-length",
+    "displayWidth": 344
+  },
+  "wec_bmw": {
+    "source": "https://www.fiawec.com/uploads/bmw-69a96875af7c5749747400.png",
+    "framing": "logo"
+  },
+  "wec_brendonhartley": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-8-brendon-hartley-right-69e1f22f7fbac838023269.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_cadillac": {
+    "source": "https://www.fiawec.com/uploads/cadillac-51067f-697a16d405631439742499.png",
+    "framing": "logo"
+  },
+  "wec_charlesmilesi": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-35-charles-milesi-right-69e1f22962410952787119.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_charlieeastwood": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-34-charlie-eastwood-right-69e1f228d2b49954610871.png.webp",
+    "framing": "half-length",
+    "displayWidth": 213
+  },
+  "wec_christianried": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-77-martin-berry-1-6aa30dc1ad407978380482.png",
+    "framing": "half-length",
+    "displayWidth": 364
+  },
+  "wec_clemensschmid": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-87-clemens-schmid-right-69e1f2309a08c006437039.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_clementmateu": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-59-clement-mateu-69da6f01a3158891871711.png",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_conradlaursen": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-51-conrad-laursen-69da6effb6615774144734.png.webp",
+    "framing": "half-length",
+    "displayWidth": 347
+  },
+  "wec_corvette": {
+    "source": "https://www.fiawec.com/uploads/corvette-69bc31d95d360487473990.png",
+    "framing": "logo"
+  },
+  "wec_custodiotoledo": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-50-custodio-toledo-69da6eff11a6c454566422.png",
+    "framing": "half-length",
+    "displayWidth": 320
+  },
+  "wec_danecameron": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-99-dane-cameron-69da6f06cc1b6133195733.png",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_danielharper": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-69-daniel-harper-right-69e1f22d5b7bb747592958.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_danieljuncadella": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-19-daniel-juncadella-right-69e1f2259f025435219463.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_danielschneider": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-21-daniel-schneider-69da6ef70cbaa276074651.png",
+    "framing": "half-length",
+    "displayWidth": 344
+  },
+  "wec_danielserra": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-57-daniel-serra-69da6f012210c644144466.png.webp",
+    "framing": "half-length",
+    "displayWidth": 316
+  },
+  "wec_darrenleung": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-32-darren-leung-right-69e1f227ef58f651900367.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_daviderigon": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-54-davide-rigon-right-69e1f22b8ad50680285072.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_davidheinemeierhansson": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/david-heinemeier-hanssonpng-e51678-68f03b6bec1e6290800728.png",
+    "framing": "half-length"
+  },
+  "wec_dennismarschall": {
+    "source": "https://www.gt-world-challenge-europe.com/timthumb.php?w=700&src=%2Fimages%2Fdrivers%2Fphoto_4088.png",
+    "framing": "half-length",
+    "displayWidth": 456
+  },
+  "wec_dorianepin": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-30-doriane-pin-69da6efb1ecf0362058487.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_driesvanthoor": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-15-dries-vanthoor-right-69fe1f9e1cac4455023330.png.webp",
+    "framing": "half-length",
+    "displayWidth": 210
+  },
+  "wec_dustinblattner": {
+    "source": "https://www.gt-world-challenge-europe.com/timthumb.php?w=700&src=%2Fimages%2Fdrivers%2Fphoto_4089.png",
+    "framing": "half-length",
+    "displayWidth": 453
+  },
+  "wec_earlbamber": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-38-earl-bamber-right-69e1f22a48a34219261096.png.webp",
+    "framing": "half-length",
+    "displayWidth": 215
+  },
+  "wec_eduardobarrichello": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-23-eduardo-barrichello-right-69fe1f9dccdf5093317097.png.webp",
+    "framing": "half-length",
+    "displayWidth": 213
+  },
+  "wec_edwardpearson": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-24-edward-pearson-69da6ef89fa63386935816.png.webp",
+    "framing": "half-length",
+    "displayWidth": 347
+  },
+  "wec_enzotrulli": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-20-enzo-trulli-69da6ef6816ca172919549.png",
+    "framing": "half-length",
+    "displayWidth": 339
+  },
+  "wec_ericpowell": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-77-eric-powell-right-69e1f22e456df170025101.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_estebanmasson": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-78-esteban-masson-right-69e1f22e9a7bb931074877.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_ferdinandhabsburg": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-35-ferdinand-habsburg-right-69e1f2298ff92620981827.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_ferrari": {
+    "source": "https://www.fiawec.com/uploads/ferrari-67ffdd-68ff535b644bc599888918.png",
+    "framing": "logo"
+  },
+  "wec_filipealbuquerque": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/elms-filipe-albuquerque-21-united-autosports-166d6e-68f026c86a04e392989702.png",
+    "framing": "half-length",
+    "displayWidth": 364
+  },
+  "wec_finngehrsitz": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-58-finn-gehrsitz-right-69e1f22c72544622614261.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_francescocastellacci": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-54-francesco-castellacci-right-69e1f22bb478d778308836.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_francoisheriau": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-21-francois-heriau-right-69e1f22682632847679827.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_francoisperrodo": {
+    "source": "https://www.europeanlemansseries.com/media/cache/news_card/uploads/2026-elms-83-francois-perrodo-69da6f050538c229979325.png.webp",
+    "framing": "half-length",
+    "displayWidth": 199
+  },
+  "wec_fredericmakowiecki": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-36-frederic-makowiecki-right-69e1f229bb322141603865.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_fredpoordad": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/3-041e54-68f037d8ca906696373159.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_genesis": {
+    "source": "https://www.fiawec.com/uploads/genesis-69822bcfe2ca6151565091.png",
+    "framing": "logo"
+  },
+  "wec_georgekurtz": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/george-kurtz-81fcd3-68f03b512d8e6879716023.png",
+    "framing": "half-length",
+    "displayWidth": 289
+  },
+  "wec_georgioskolovos": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-9-jonas-ried-69da6ef2670ef559869614.png",
+    "framing": "half-length",
+    "displayWidth": 324
+  },
+  "wec_giammarcolevorato": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-88-giammarco-levorato-right-69e1f230ebfef922309168.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_giulianoalesi": {
+    "source": "https://superformula.net/sf3/wp/wp-content/uploads/2026/07/09ALE_Driver580.jpg",
+    "framing": "half-length",
+    "displayWidth": 512
+  },
+  "wec_graynewell": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-23-gray-newell-right-69e1f226dfa8e161752614.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_gregoiresaucy": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-22-gregoire-saucy-69da6ef7bf3e0828083593.png",
+    "framing": "half-length",
+    "displayWidth": 339
+  },
+  "wec_hadriendavid": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-78-hadrien-david-right-69e1f22ec8f2f676137912.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_harryking": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-77-harry-king-6aa3014d8c30f566544656.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_harrytincknell": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-007-harry-tincknell-right-69e1f22359c4f325145752.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_horstfelbermayr": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-88-horst-felbermayr-69da6f0671197044797130.png",
+    "framing": "half-length",
+    "displayWidth": 336
+  },
+  "wec_horstfelixfelbermayr": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-88-horst-felix-felbermayr-69de5fc8b0296440448952.png.webp",
+    "framing": "half-length",
+    "displayWidth": 339
+  },
+  "wec_horstjrfelbermayr": {
+    "source": "https://www.europeanlemansseries.com/media/cache/news_card/uploads/2026-elms-88-horst-felbermayr-69da6f0671197044797130.png.webp",
+    "framing": "half-length",
+    "displayWidth": 194
+  },
+  "wec_ianaguilera": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-37-ian-aguilera-69da6efd9a97b848646244.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_ianjames": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-27-ian-james-right-69e1f2274153d823348551.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_jackaitken": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-38-jack-aitken-right-69fe1f9d69fd5067851003.png.webp",
+    "framing": "half-length",
+    "displayWidth": 213
+  },
+  "wec_jackdoohan": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-24-jack-doohan-69da6ef8cb1bd701373329.png.webp",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_jackhawksworth": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/jack-hawksworth-821a17-68f03a6367d34362512922.png",
+    "framing": "half-length",
+    "displayWidth": 297
+  },
+  "wec_jakehughes": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-25-jake-hugues-69da7f80091c3049101764.png.webp",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_jakubsmiechowski": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-43-jakub-smiechowski-69da6efdf35a2708755427.png",
+    "framing": "half-length",
+    "displayWidth": 347
+  },
+  "wec_jamesallen": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-27-james-allen-69da6ef9af51a360359475.png",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_jamescalado": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-51-james-calado-right-69e1f22b5dbd8695586862.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_jamescottingham": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-91-james-cottingham-right-69e1f231a096f719610110.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_jeremyclarke": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-83-francois-perrodo-69da6f050538c229979325.png",
+    "framing": "half-length",
+    "displayWidth": 327
+  },
+  "wec_jobvanuitert": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-28-job-van-uitert-69da6efa0c2a4979766682.png",
+    "framing": "half-length",
+    "displayWidth": 319
+  },
+  "wec_johanneszelger": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-79-johannes-zelger-right-69e1f22ef2f9a489940830.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_johnfarano": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/43-farano-john-10-955c25-68f02f8311534766586319.png",
+    "framing": "half-length",
+    "displayWidth": 343
+  },
+  "wec_jonasried": {
+    "source": "https://www.proton-competition.com/ummendorf/wp-content/uploads/sites/3/2025/02/Ried_ELMS.png",
+    "framing": "half-length",
+    "displayWidth": 512
+  },
+  "wec_jonnyadam": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-23-jonny-adam-right-69e1f2271588c967836045.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_jonnyedgar": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/jonny-edgar-268485-68f03c93d7fb6059316057.png.webp",
+    "framing": "half-length",
+    "displayWidth": 207
+  },
+  "wec_jordantaylor": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/jordan-taylor-629cb5-68f02635ddc1c468029417.png",
+    "framing": "half-length"
+  },
+  "wec_josemarialopez": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-87-jose-maria-lopez-right-69e1f2335b009157066166.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_julesgounon": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-36-jules-gounon-right-69e1f229e58f6278150122.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_julianhanses": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-62-julian-hanses-69da6f0260ba7990044767.png.webp",
+    "framing": "half-length",
+    "displayWidth": 327
+  },
+  "wec_julienandlauer": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2-067bd5-68f0322a24de0990958380.png",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_kakunoshinohta": {
+    "source": "https://superformula.net/sf3/wp/wp-content/uploads/2026/03/06_Driver1920x580.jpg",
+    "framing": "half-length",
+    "displayWidth": 512
+  },
+  "wec_kamuikobayashi": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-7-kamui-kobayashi-right-69e1f22db6d08760572733.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_kevinestre": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2-bd58fa-68f02887f393e713646186.png",
+    "framing": "half-length",
+    "displayWidth": 364
+  },
+  "wec_kevinmagnussen": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-15-kevin-magnussen-right-69e1f224dd077900745434.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_kobepauwels": {
+    "source": "https://www.gt-world-challenge-europe.com/timthumb.php?w=700&src=%2Fimages%2Fdrivers%2Fphoto_4058.png",
+    "framing": "half-length",
+    "displayWidth": 456
+  },
+  "wec_larskern": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/0004-lk-aj0-6870-7e69f9-68f038c22e128214969507.png",
+    "framing": "half-length",
+    "displayWidth": 365
+  },
+  "wec_laurinheinrich": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-54-laurin-heinrich-69da6f006cd42547905446.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_lexus": {
+    "source": "https://www.fiawec.com/uploads/lexus-697ccd067aed3824615565.png",
+    "framing": "logo"
+  },
+  "wec_lilouwadoux": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-50-lilou-wadoux-69f44aa62ed08286465046.png.webp",
+    "framing": "half-length",
+    "displayWidth": 364
+  },
+  "wec_linhodenius": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-79-lin-hodenius-right-69e1f22f2816c474418604.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_logansargeant": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-88-logan-sargeant-right-69e1f2311fccf975585926.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_loicduval": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-94-loic-duval-right-69fe218dd282c067885858.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_lorcanhanafin": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-86-lorcan-hanafin-69da6f05df305660713365.png.webp",
+    "framing": "half-length",
+    "displayWidth": 336
+  },
+  "wec_lorenzofluxa": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-7-lorenzo-fluxa-69da6ef19c16b252745165.png.webp",
+    "framing": "half-length",
+    "displayWidth": 349
+  },
+  "wec_lorenzopatrese": {
+    "source": "https://www.gt-world-challenge-europe.com/timthumb.php?w=700&src=%2Fimages%2Fdrivers%2Fphoto_4131.png",
+    "framing": "half-length",
+    "displayWidth": 453
+  },
+  "wec_louisdeletraz": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-99-louis-deletraz-69da6f0702016644047257.png",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_louisrousset": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-29-louis-rousset-69da6efabfd54579308389.png",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_luisfelipederani": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-17-luis-felipe-derani-right-69e1f23228597021506228.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_malthejakobsen": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-94-malthe-jakobsen-right-69fe218e0a5a5233661293.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_marcosorensen": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-009-marco-sorensen-right-69e1f23201e3a153352452.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_mariusfossard": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-59-marius-fossard-69da6f01d35af269749325.png.webp",
+    "framing": "half-length",
+    "displayWidth": 336
+  },
+  "wec_martinberry": {
+    "source": "https://www.ironlynx.com/wp-content/uploads/2026/02/image.jpeg",
+    "framing": "half-length",
+    "displayWidth": 512
+  },
+  "wec_marvinkirchhofer": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-10-marvin-kirchhofer-right-69e1f2242cc2b596558280.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_mathiasbeche": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2-f0e12c-68f0261452291464324966.png",
+    "framing": "half-length",
+    "displayWidth": 319
+  },
+  "wec_mathieujaminet": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-19-mathieu-jaminet-right-69e1f225c81eb978886287.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_mathysjaubert": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-17-mathys-jaubert-right-69e1f22571d41588338418.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_matteocressoni": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-79-matteo-cressoni-right-69e1f22f55797841364386.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_matthewbell": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-mlmc-7-matthew-bell-69da70e89a3b5727948769.png",
+    "framing": "half-length",
+    "displayWidth": 336
+  },
+  "wec_matthieuvaxiviere": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-83-matthieu-vaxiviere-69da6f0530d85300753014.png",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_mattiadrudi": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-27-mattia-drudi-right-69e1f2276a997369872081.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_maximemartin": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-61-maxime-martin-right-69e1f22cccb73769899426.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_mercedes": {
+    "source": "https://www.fiawec.com/uploads/mercedes-69a97c92ef5e4203966869.png",
+    "framing": "logo"
+  },
+  "wec_michaeljensen": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-20-michael-jensen-69da6ef6d6e2d686636633.png",
+    "framing": "half-length",
+    "displayWidth": 319
+  },
+  "wec_miguelmolina": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-50-miguel-molina-right-69e1f22ad051f610966537.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_mikeconway": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-7-mike-conway-right-69e1f22de058c661102174.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_mikkeljensen": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/mikkel-jensen-6af86457915f8870502657.png",
+    "framing": "half-length",
+    "displayWidth": 300
+  },
+  "wec_nicholasyelloly": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-43-nicholas-yelloly-69da6efe2c8eb429657095.png",
+    "framing": "half-length",
+    "displayWidth": 347
+  },
+  "wec_nickcassidy": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-93-nick-cassidy-right-69fe218d6fce3297344757.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_nicklasnielsen": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-50-nicklas-nielsen-right-69e1f22b031c6398499742.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_nickycatsburg": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-33-nicky-catsburg-right-69e1f228a5d84535447891.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_nicolasvarrone": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2-7b9cbf-68f0359b4ece5960428658.png",
+    "framing": "half-length",
+    "displayWidth": 360
+  },
+  "wec_nicomuller": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/93-nico-muller-grande-61365d-68f03b4f9ba28839970193.png",
+    "framing": "half-length",
+    "displayWidth": 388
+  },
+  "wec_normannato": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-12-norman-nato-right-69e1f22485ff0802804412.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_nyckdevries": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-7-nyck-de-vries-right-69e1f233088df563086067.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_olivergray": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-29-oliver-gray-69da6efaeb3c3066669320.png",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_oliverjarvis": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-21-oliver-jarvis-69da6ef7653ac690401253.png.webp",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_oreyfidani": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/orey-fidani-0f722e-68f03ddf7d0fd893249447.png",
+    "framing": "half-length",
+    "displayWidth": 329
+  },
+  "wec_parkerthompson": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-69-parker-thompson-right-69e1f22d8b5c8753443132.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_pauldiresta": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-93-paul-di-resta-right-69fe218e5f729841909857.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_paullafargue": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-28-paul-lafargue-69da6efa3c7bc816471810.png",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_paulloupchatin": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-19-paul-loup-chatin-right-69e1f23250a1b641201593.png.webp",
+    "framing": "half-length",
+    "displayWidth": 219
+  },
+  "wec_peterdempsey": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-34-peter-dempsey-right-69e1f2290a617255166091.png.webp",
+    "framing": "half-length",
+    "displayWidth": 222
+  },
+  "wec_petruumbrarescu": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-87-petru-umbrarescu-right-69e1f230c18e8993070032.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_peugeot": {
+    "source": "https://www.fiawec.com/uploads/peugeot-2e010b-68ff535dcefd7489705194.png",
+    "framing": "logo"
+  },
+  "wec_philiphanson": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-83-philip-hanson-right-69e1f2300b3a4808537591.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_pietrofittipaldi": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-10-pietro-fittipaldi-69da6ef301e84928197792.png",
+    "framing": "half-length"
+  },
+  "wec_pjhyett": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-99-pj-hyett-69e0fdf33bd02633880602.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_porsche": {
+    "source": "https://www.fiawec.com/uploads/porsche-867ffd-68ff53610b344513495822.png",
+    "framing": "logo"
+  },
+  "wec_princejefriibrahim": {
+    "source": "https://www.gt-world-challenge-europe.com/timthumb.php?w=700&src=%2Fimages%2Fdrivers%2Fphoto_4280.png",
+    "framing": "half-length",
+    "displayWidth": 445
+  },
+  "wec_raffaelemarciello": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-15-raffaele-marciello-right-69e1f225192bf853265424.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_rasmuslindh": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/elms-rasmus-lindh-duqueine-team-30-66d6df-68f03e560865d284380137.png",
+    "framing": "half-length",
+    "displayWidth": 347
+  },
+  "wec_renerast": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-20-rene-rast-right-69e1f225f3261309694954.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_rengervanderzande": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/renger-van-der-zande-684944-68f02936d4cd5686074760.png",
+    "framing": "half-length",
+    "displayWidth": 300
+  },
+  "wec_reshaddegerus": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-34-reshad-de-gerus-69da6efcb3b66490459180.png",
+    "framing": "half-length",
+    "displayWidth": 336
+  },
+  "wec_riccardoagostini": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-50-riccardo-agostini-69da6eff63496890419576.png.webp",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_riccardopera": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-92-riccardo-pera-right-69fe218ccd58f374687101.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_richardlietz": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-92-richard-lietz-right-69fe218d0a678856276339.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_richardverschoor": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-30-richard-verschoor-69da6efb7019b351623450.png.webp",
+    "framing": "half-length",
+    "displayWidth": 365
+  },
+  "wec_rickytaylor": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/ricky-taylor-47cabe-68f0267fd1aa9565142951.png",
+    "framing": "half-length",
+    "displayWidth": 282
+  },
+  "wec_robertkubica": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-83-robert-kubica-right-69e1f2303d3db380837716.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_robinfrijns": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-20-robin-frijns-right-69e1f22629959297130826.png.webp",
+    "framing": "half-length",
+    "displayWidth": 213
+  },
+  "wec_romaindumas": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/glicke-2-640e72-68f0255351f57212222549.png",
+    "framing": "half-length",
+    "displayWidth": 373
+  },
+  "wec_romandeangelis": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/roman-de-angelis-6af8649e6ff5b148902531.png",
+    "framing": "half-length",
+    "displayWidth": 308
+  },
+  "wec_rossgunn": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/007-gunn-l-grande-86bc59-68f02f9ac485e812358317.png",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_ruiandrade": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-61-rui-andrade-right-69e1f22d04fa2552922649.png.webp",
+    "framing": "half-length",
+    "displayWidth": 213
+  },
+  "wec_ryancullen": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-10-ryan-cullen-69da6ef32e290325319950.png",
+    "framing": "half-length",
+    "displayWidth": 356
+  },
+  "wec_ryohirakawa": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-8-ryo-hirakawa-right-69e1f22fabb70936336865.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_salihyoluc": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-34-salih-yoluc-right-69e1f22933797322861021.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_seangelael": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-32-sean-gelael-right-69e1f228274f1856711704.png.webp",
+    "framing": "half-length",
+    "displayWidth": 219
+  },
+  "wec_sebastianalvarez": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-3-sebastian-alvarez-69da6ef028c36222074454.png.webp",
+    "framing": "half-length",
+    "displayWidth": 343
+  },
+  "wec_sebastianpriaulx": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-77-sebastian-priaulx-right-69e1f22e710c6811597967.png.webp",
+    "framing": "half-length",
+    "displayWidth": 210
+  },
+  "wec_sebastienbourdais": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-38-sebastien-bourdais-right-69e1f22a7332c351753583.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_sebastienbuemi": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-8-sebastien-buemi-right-69e1f22fd6db6530188059.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_sheldonvanderlinde": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-20-sheldon-van-der-linde-right-69fe1f9f40fa2516445749.png.webp",
+    "framing": "half-length",
+    "displayWidth": 216
+  },
+  "wec_simonmann": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-21-simon-mann-right-69e1f226b088c642894361.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_stefanogattuso": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-88-stefano-gattuso-right-69e1f2314b3a3499145502.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_stoffelvandoorne": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-93-stoffel-vandoorne-right-69fe218d9f421153087790.png.webp",
+    "framing": "half-length",
+    "displayWidth": 213
+  },
+  "wec_takeshikimura": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-57-takeshi-kimura-69da6f017a112303790823.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_theodorjensen": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-37-theodor-jensen-69da6efdc4668013942345.png",
+    "framing": "half-length",
+    "displayWidth": 343
+  },
+  "wec_theopourchaire": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-94-theo-pourchaire-right-69fe218e34515461428335.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_thomasfleming": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-10-thomas-fleming-right-69e1f2245c826886812043.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_thomasflohr": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-54-thomas-flohr-right-69e1f22be16b3339906187.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_timurboguslavskiy": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-91-timur-boguslavskiy-right-69e1f231cdaa9957876516.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_tobiaslutke": {
+    "source": "https://res.cloudinary.com/nascarnextgen/image/upload/c_thumb,g_face,w_202,ar_1.000,z_0.6/q_auto/f_webp/v1/IMSA/Drivers/Tobi%20Lutke/106868",
+    "framing": "half-length",
+    "displayWidth": 202
+  },
+  "wec_tomdillmann": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-43-tom-dillmann-69da6efe582ae190475711.png",
+    "framing": "half-length",
+    "displayWidth": 339
+  },
+  "wec_tomgamble": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-007-tom-gamble-right-69e1f22394b1c876766494.png.webp",
+    "framing": "half-length",
+    "displayWidth": 218
+  },
+  "wec_tomvanrompuy": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-78-tom-van-rompuy-right-69e1f23332751850673054.png.webp",
+    "framing": "half-length",
+    "displayWidth": 219
+  },
+  "wec_toyota": {
+    "source": "https://www.fiawec.com/uploads/toyota-69a97cb51952b033580054.png",
+    "framing": "logo"
+  },
+  "wec_tristanvautier": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-25-tristan-vautier-69da6ef9596a2949334880.png.webp",
+    "framing": "half-length",
+    "displayWidth": 331
+  },
+  "wec_valentinhasseclot": {
+    "source": "https://www.europeanlemansseries.com/media/cache/driver_portrait/uploads/2026-elms-59-valentin-hasse-clot-69da6f020d457837904519.png.webp",
+    "framing": "half-length"
+  },
+  "wec_valeriorinicella": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-18-valerio-rinicella-69da6ef5cb9b1200257023.png",
+    "framing": "half-length",
+    "displayWidth": 340
+  },
+  "wec_victormartins": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-36-victor-martins-right-69e1f22a1b782168546228.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  },
+  "wec_vladislavlomko": {
+    "source": "https://storage.googleapis.com/editorial-prod/media/cache/driver_portrait/uploads/2026-elms-10-vladislav-lomko-69da6ef359d29415212402.png",
+    "framing": "half-length",
+    "displayWidth": 352
+  },
+  "wec_willstevens": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-12-will-stevens-right-69e1f224b122c323021459.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_yassershahin": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-92-yasser-shahin-right-69fe218d3abd8647039420.png.webp",
+    "framing": "half-length",
+    "displayWidth": 221
+  },
+  "wec_yifeiye": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-83-yifei-ye-right-69e1f2306934d244395376.png.webp",
+    "framing": "half-length",
+    "displayWidth": 227
+  },
+  "wec_zacharierobichon": {
+    "source": "https://www.fiawec.com/media/cache/news_card/uploads/2026-wec-27-zacharie-robichon-right-69e1f22797286943554357.png.webp",
+    "framing": "half-length",
+    "displayWidth": 224
+  }
+}

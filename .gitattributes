@@ -1,0 +1,5 @@
+backend/install.sh text eol=lf
+entry/src/main/ets/data/JuniorCalendar.ets text eol=lf
+entry/src/main/ets/data/JuniorStandingsSeed.ets text eol=lf
+entry/src/main/resources/rawfile/junior-calendar-dates.json text eol=lf
+entry/src/main/resources/rawfile/result-versions.json text eol=lf

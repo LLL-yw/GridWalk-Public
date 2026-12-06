@@ -1,0 +1,10 @@
+[Unit]
+Description=Check recently finished GridWalk %i practice classifications
+
+[Timer]
+OnBootSec=5min
+OnUnitInactiveSec=5min
+RandomizedDelaySec=60s
+
+[Install]
+WantedBy=timers.target

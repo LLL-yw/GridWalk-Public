@@ -1,0 +1,11 @@
+[Unit]
+Description=Check GridWalk %i session updates
+
+[Timer]
+OnBootSec=45s
+OnUnitInactiveSec=30s
+AccuracySec=2s
+RandomizedDelaySec=3s
+
+[Install]
+WantedBy=timers.target

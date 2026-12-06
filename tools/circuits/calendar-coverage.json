@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Jolpica F1 API",
+  "licenseUrl": "https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md",
+  "calendars": [
+    {
+      "season": 2025,
+      "observedOn": "2026-10-14",
+      "sourceUrl": "https://api.jolpi.ca/ergast/f1/2025/races.json?limit=100&offset=0",
+      "evidence": "Circuit IDs extracted from the public HTTP 200 response during this session; full payload was not saved.",
+      "circuitIds": [
+        "albert_park", "shanghai", "suzuka", "bahrain", "jeddah", "miami", "imola", "monaco",
+        "catalunya", "villeneuve", "red_bull_ring", "silverstone", "spa", "hungaroring", "zandvoort",
+        "monza", "baku", "marina_bay", "americas", "rodriguez", "interlagos", "vegas", "losail", "yas_marina"
+      ]
+    },
+    {
+      "season": 2026,
+      "observedOn": "2026-10-14",
+      "sourceUrl": "https://api.jolpi.ca/ergast/f1/2026/races.json?limit=100&offset=0",
+      "evidence": "Circuit IDs read from the app's native synchronized SeasonSnapshot in the local readback database.",
+      "snapshotFetchedAt": "2026-10-14T09:56:29.990Z",
+      "circuitIds": [
+        "albert_park", "shanghai", "suzuka", "miami", "villeneuve", "monaco", "catalunya",
+        "red_bull_ring", "silverstone", "spa", "hungaroring", "zandvoort", "monza", "madring",
+        "baku", "sepang", "marina_bay", "americas", "rodriguez", "interlagos", "vegas", "losail", "yas_marina"
+      ]
+    }
+  ]
+}

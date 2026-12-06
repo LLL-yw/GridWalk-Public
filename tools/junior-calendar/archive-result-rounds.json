@@ -1,0 +1,113 @@
+{
+  "f2-2017": {
+    "races-classification-0": "JER"
+  },
+  "f2-2018": {
+    "races-classification": "BHR",
+    "wiki:MCO": "MON",
+    "races-classification-3": "LEC",
+    "races-classification-4": "RBR",
+    "races-classification-5": "SIL",
+    "races-classification-6": "HUN",
+    "races-classification-7": "SPA",
+    "races-classification-8": "MNZ",
+    "races-classification-9": "SOC",
+    "races-classification-10": "YMC"
+  },
+  "f2-2019": {
+    "sakhir": "BHR",
+    "baku": "BAK",
+    "monte-carlo": "MON",
+    "budapest": "HUN",
+    "yas-marina": "YMC"
+  },
+  "f2-2020": {
+    "grand-prix-steiermark": "RBR2",
+    "grand-prix-hungary": "HUN",
+    "grand-prix-great-britain": "SIL1",
+    "grand-prix-spain": "CAT",
+    "grand-prix-belgium": "SPA",
+    "grand-prix-italy": "MNZ",
+    "grand-prix-tuscany": "MUG",
+    "grand-prix-russia": "SOC",
+    "grand-prix-bahrain": "BHR1"
+  },
+  "f2-2021": {
+    "bahrain-grand-prix": "BHR",
+    "grand-prix-de-monaco": "MON",
+    "grand-prix-dazerbaidjan": "BAK",
+    "british-grand-prix": "SIL",
+    "gran-premio-ditalia": "MNZ",
+    "russian-grand-prix": "SOC",
+    "wiki:JDH": "JED",
+    "saudi-arabian-grand-prix": "JED"
+  },
+  "f2-2022": {
+    "bahrain-grand-prix": "BHR",
+    "wiki:JDH": "JED",
+    "saudi-arabian-grand-prix": "JED",
+    "emilia-romagna-grand-prix": "IMO",
+    "spanish-grand-prix": "CAT",
+    "grand-prix-de-monaco": "MON",
+    "azerbaidjan-grand-prix": "BAK",
+    "british-grand-prix": "SIL",
+    "austrian-grand-prix": "RBR",
+    "grand-prix-de-france": "LEC",
+    "hungarian-grand-prix": "HUN",
+    "belgian-grand-prix": "SPA",
+    "dutch-grand-prix": "ZAN",
+    "italian-grand-prix": "MNZ",
+    "abu-dhabi-grand-prix": "YMC"
+  },
+  "f2-2023": {
+    "feature-race-classifications": "BHR",
+    "saudi-stc-f2": "JED",
+    "azerbaijan-grand-prix": "BAK",
+    "spanish-grand-prix": "CAT",
+    "austrian-grand-prix": "RBR",
+    "british-grand-prix": "SIL",
+    "hungarian-grand-prix": "HUN",
+    "belgian-grand-prix": "SPA",
+    "dutch-grand-prix": "ZAN"
+  },
+  "f2-2024": {
+    "monza": "MNZ",
+    "wiki:YAS": "YMC"
+  },
+  "f3-2019": {
+    "budapest": "HUN",
+    "sochi": "SOC"
+  },
+  "f3-2020": {
+    "grand-prix-spain": "CAT"
+  },
+  "f3-2021": {
+    "grand-premio-de-espana": "CAT",
+    "grand-prix-de-france": "LEC",
+    "grosser-preis-von-osterreich": "RBR",
+    "magyar-nagydij": "HUN",
+    "belgium-grand-prix": "SPA",
+    "dutch-grand-prix": "ZAN",
+    "russian-grand-prix": "SOC"
+  },
+  "f3-2022": {
+    "bahrain-grand-prix": "BHR",
+    "emilia-romagna-grand-prix": "IMO",
+    "spanish-grand-prix": "CAT",
+    "british-grand-prix": "SIL",
+    "austrian-grand-prix": "RBR",
+    "belgian-grand-prix": "SPA",
+    "dutch-grand-prix": "ZAN",
+    "italian-grand-prix": "MNZ"
+  },
+  "f3-2023": {
+    "australian-grand-prix": "ALB",
+    "grand-prix-de-monaco": "MON",
+    "spanish-grand-prix": "CAT",
+    "austrian-grand-prix": "RBR",
+    "british-grand-prix": "SIL",
+    "hungarian-grand-prix": "HUN",
+    "belgian-grand-prix": "SPA",
+    "italian-grand-prix": "MNZ"
+  }
+}

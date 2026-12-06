@@ -1,0 +1,20 @@
+[Unit]
+Description=Refresh GridWalk cached data
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=gridwalk
+Group=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+Environment=GRIDWALK_DATA=/var/lib/gridwalk-cache
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/gridwalk-backend/.venv/bin/python cache_service.py
+StateDirectory=gridwalk-cache
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+MemoryMax=192M
+TimeoutStartSec=600

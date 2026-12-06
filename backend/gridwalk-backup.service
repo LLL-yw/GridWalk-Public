@@ -1,0 +1,17 @@
+[Unit]
+Description=Back up GridWalk SQLite cache
+
+[Service]
+Type=oneshot
+User=gridwalk
+Group=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+Environment=GRIDWALK_DATA=/var/lib/gridwalk-cache
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/gridwalk-backend/.venv/bin/python backup.py
+StateDirectory=gridwalk-cache
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+UMask=0077

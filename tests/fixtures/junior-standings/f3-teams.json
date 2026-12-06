@@ -1,0 +1,512 @@
+[
+  {
+    "position": "1st",
+    "displayPosition": "1",
+    "championshipPoints": 334,
+    "teamName": "Campos Racing",
+    "teamKey": "623",
+    "points": [
+      [
+        0,
+        27
+      ],
+      [
+        6,
+        42
+      ],
+      [
+        3,
+        48
+      ],
+      [
+        12,
+        18
+      ],
+      [
+        19,
+        17
+      ],
+      [
+        8,
+        25
+      ],
+      [
+        18,
+        26
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        19,
+        18,
+        20
+      ]
+    ],
+    "teamColourCode": "7c7c7c",
+    "teamAccessibleColourCode": "323232",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/camposracing/2026camposracinglogowhite"
+    }
+  },
+  {
+    "position": "2nd",
+    "displayPosition": "2",
+    "championshipPoints": 217,
+    "teamName": "TRIDENT",
+    "teamKey": "631",
+    "points": [
+      [
+        2,
+        18
+      ],
+      [
+        6,
+        17
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        6,
+        41
+      ],
+      [
+        17,
+        30
+      ],
+      [
+        1,
+        18
+      ],
+      [
+        1,
+        26
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ],
+    "teamColourCode": "6464ff",
+    "teamAccessibleColourCode": "2d00a6",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/trident/2026tridentlogowhite"
+    }
+  },
+  {
+    "position": "3rd",
+    "displayPosition": "3",
+    "championshipPoints": 208,
+    "teamName": "MP Motorsport",
+    "teamKey": "629",
+    "points": [
+      [
+        0,
+        1
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        13,
+        20
+      ],
+      [
+        13,
+        24
+      ],
+      [
+        11,
+        18
+      ],
+      [
+        7,
+        24,
+        46
+      ]
+    ],
+    "teamColourCode": "ff9141",
+    "teamAccessibleColourCode": "9b4000",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/mpmotorsport/2026mpmotorsportlogowhite"
+    }
+  },
+  {
+    "position": "4th",
+    "displayPosition": "4",
+    "championshipPoints": 189,
+    "teamName": "ART Grand Prix",
+    "teamKey": "622",
+    "points": [
+      [
+        1,
+        25
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        33
+      ],
+      [
+        6,
+        19
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        11,
+        25
+      ],
+      [
+        2,
+        20,
+        12
+      ]
+    ],
+    "teamColourCode": "af2f22",
+    "teamAccessibleColourCode": "2d0000",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/artgrandprix/2026artgrandprixlogowhite"
+    }
+  },
+  {
+    "position": "5th",
+    "displayPosition": "5",
+    "championshipPoints": 168,
+    "teamName": "Van Amersfoort Racing",
+    "teamKey": "632",
+    "points": [
+      [
+        9,
+        21
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        15,
+        37
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        7,
+        0,
+        6
+      ]
+    ],
+    "teamColourCode": "dc4600",
+    "teamAccessibleColourCode": "6d0400",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite"
+    }
+  },
+  {
+    "position": "6th",
+    "displayPosition": "6",
+    "championshipPoints": 161,
+    "teamName": "Rodin Motorsport",
+    "teamKey": "677",
+    "points": [
+      [
+        3,
+        4
+      ],
+      [
+        8,
+        29
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        6,
+        17
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        25,
+        15
+      ]
+    ],
+    "teamColourCode": "c3a752",
+    "teamAccessibleColourCode": "6f5400",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/rodinmotorsport/2026rodinmotorsportlogowhite"
+    }
+  },
+  {
+    "position": "7th",
+    "displayPosition": "7",
+    "championshipPoints": 75,
+    "teamName": "PREMA Racing",
+    "teamKey": "630",
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        17,
+        7,
+        0
+      ]
+    ],
+    "teamColourCode": "f00000",
+    "teamAccessibleColourCode": "720000",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/premaracing/2026premaracinglogowhite"
+    }
+  },
+  {
+    "position": "8th",
+    "displayPosition": "8",
+    "championshipPoints": 55,
+    "teamName": "Hitech",
+    "teamKey": "626",
+    "points": [
+      [
+        0,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        10,
+        0
+      ]
+    ],
+    "teamColourCode": "a0b4c8",
+    "teamAccessibleColourCode": "4e6072",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/hitech/2026hitechlogowhite"
+    }
+  },
+  {
+    "position": "9th",
+    "displayPosition": "9",
+    "championshipPoints": 53,
+    "teamName": "DAMS Lucas Oil",
+    "teamKey": "665",
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        2,
+        25
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "teamColourCode": "00b4ff",
+    "teamAccessibleColourCode": "005e94",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/damslucasoil/2026damslucasoillogowhite"
+    }
+  },
+  {
+    "position": "10th",
+    "displayPosition": "10",
+    "championshipPoints": 43,
+    "teamName": "AIX Racing",
+    "teamKey": "676",
+    "points": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "teamColourCode": "64f00f",
+    "teamAccessibleColourCode": "1f8700",
+    "teamLogoImage": {
+      "public_id": "common/f3/2026/aixracing/2026aixracinglogowhite"
+    }
+  }
+]

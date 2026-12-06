@@ -1,0 +1,3845 @@
+{
+  "f2-2017": {
+    "series": "f2",
+    "season": 2017,
+    "calendarSource": "https://www.fia.com/events/formula-2-championship/season-2017/fia-formula-2-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2017_Formula_2_Championship",
+    "resultRoundIds": {
+      "races-classification-0": "JER"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2017:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2017-04-15",
+        "weekendEndDate": "2017-04-16",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-04-15",
+            "alias": "race-1",
+            "localTime": "13:10",
+            "timeSource": "https://www.fia.com/news/sakhir-will-host-fia-formula-2-championship-debut"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-04-16",
+            "alias": "race-2",
+            "localTime": "14:15",
+            "timeSource": "https://www.fia.com/news/sakhir-will-host-fia-formula-2-championship-debut"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:CAT",
+        "name": "Barcelona",
+        "round": 2,
+        "weekendStartDate": "2017-05-13",
+        "weekendEndDate": "2017-05-14",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-05-13",
+            "alias": "race-1",
+            "localTime": "15:40",
+            "timeSource": "https://www.fia.com/news/f2-fia-formula-2-championship-back-spain"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-05-14",
+            "alias": "race-2",
+            "localTime": "10:35",
+            "timeSource": "https://www.fia.com/news/f2-fia-formula-2-championship-back-spain"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:MON",
+        "name": "Monaco",
+        "round": 3,
+        "weekendStartDate": "2017-05-26",
+        "weekendEndDate": "2017-05-27",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-05-26",
+            "alias": "race-1",
+            "localTime": "11:30",
+            "timeSource": "https://www.fia.com/news/streets-monaco-await-formula-2s-young-guns"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-05-27",
+            "alias": "race-2",
+            "localTime": "16:10",
+            "timeSource": "https://www.fia.com/news/streets-monaco-await-formula-2s-young-guns"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:BAK",
+        "name": "Baku",
+        "round": 4,
+        "weekendStartDate": "2017-06-24",
+        "weekendEndDate": "2017-06-25",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-06-24",
+            "alias": "race-1",
+            "localTime": "12:00",
+            "timeSource": "https://www.fia.com/news/f2-baku-hosts-round-4-season"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-06-25",
+            "alias": "race-2",
+            "localTime": "14:00",
+            "timeSource": "https://www.fia.com/news/f2-baku-hosts-round-4-season"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:RBR",
+        "name": "Spielberg",
+        "round": 5,
+        "weekendStartDate": "2017-07-08",
+        "weekendEndDate": "2017-07-09",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-07-08",
+            "alias": "race-1",
+            "localTime": "15:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2017.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-07-09",
+            "alias": "race-2",
+            "localTime": "10:20",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2017.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:SIL",
+        "name": "Silverstone",
+        "round": 6,
+        "weekendStartDate": "2017-07-15",
+        "weekendEndDate": "2017-07-16",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-07-15",
+            "alias": "race-1",
+            "localTime": "15:00",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-6th-round-season"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-07-16",
+            "alias": "race-2",
+            "localTime": "09:20",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-6th-round-season"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 7,
+        "weekendStartDate": "2017-07-29",
+        "weekendEndDate": "2017-07-30",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-07-29",
+            "alias": "race-1",
+            "localTime": "16:00",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-seventh-round-season"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-07-30",
+            "alias": "race-2",
+            "localTime": "10:20",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-seventh-round-season"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 8,
+        "weekendStartDate": "2017-08-26",
+        "weekendEndDate": "2017-08-27",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-08-26",
+            "alias": "race-1",
+            "localTime": "16:00",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-eighth-round-season"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-08-27",
+            "alias": "race-2",
+            "localTime": "10:15",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-eighth-round-season"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:MNZ",
+        "name": "Monza",
+        "round": 9,
+        "weekendStartDate": "2017-09-02",
+        "weekendEndDate": "2017-09-03",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-09-02",
+            "alias": "race-1",
+            "localTime": "16:00",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-ninth-round-season"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-09-03",
+            "alias": "race-2",
+            "localTime": "10:15",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-ninth-round-season"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:JER",
+        "name": "Jerez",
+        "round": 10,
+        "weekendStartDate": "2017-10-07",
+        "weekendEndDate": "2017-10-08",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-10-07",
+            "alias": "race-1",
+            "localTime": "14:00",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-tenth-round-season"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-10-08",
+            "alias": "race-2",
+            "localTime": "14:00",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-tenth-round-season"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2017:calendar:YMC",
+        "name": "Yas Marina",
+        "round": 11,
+        "weekendStartDate": "2017-11-25",
+        "weekendEndDate": "2017-11-26",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2017-11-25",
+            "alias": "race-1",
+            "localTime": "18:40",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-eleventh-round-season"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2017-11-26",
+            "alias": "race-2",
+            "localTime": "14:10",
+            "timeSource": "https://www.fia.com/news/f2-all-you-need-know-about-eleventh-round-season"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f2-2018": {
+    "series": "f2",
+    "season": 2018,
+    "calendarSource": "https://www.fia.com/events/formula-2-championship/season-2018/fia-formula-2-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2018_Formula_2_Championship",
+    "resultRoundIds": {
+      "races-classification": "BHR",
+      "wiki:MCO": "MON",
+      "races-classification-3": "LEC",
+      "races-classification-4": "RBR",
+      "races-classification-5": "SIL",
+      "races-classification-6": "HUN",
+      "races-classification-7": "SPA",
+      "races-classification-8": "MNZ",
+      "races-classification-9": "SOC",
+      "races-classification-10": "YMC"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2018:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2018-04-07",
+        "weekendEndDate": "2018-04-08",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-04-07",
+            "alias": "race-1",
+            "localTime": "13:10",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-1-preview-sakhir-bahrain.1djV4rObtSNG5F1cYFSHXn"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-04-08",
+            "alias": "race-2",
+            "localTime": "14:15",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-1-preview-sakhir-bahrain.1djV4rObtSNG5F1cYFSHXn"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:BAK",
+        "name": "Baku",
+        "round": 2,
+        "weekendStartDate": "2018-04-28",
+        "weekendEndDate": "2018-04-29",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-04-28",
+            "alias": "race-1",
+            "localTime": "12:00",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-04-29",
+            "alias": "race-2",
+            "localTime": "13:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:CAT",
+        "name": "Barcelona",
+        "round": 3,
+        "weekendStartDate": "2018-05-11",
+        "weekendEndDate": "2018-05-13",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-05-12",
+            "alias": "race-1",
+            "localTime": "16:40",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-3-preview-barcelona-spain.1GTNu9DsqrbvbX0hJrwtSF"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-05-13",
+            "alias": "race-2",
+            "localTime": "11:30",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-3-preview-barcelona-spain.1GTNu9DsqrbvbX0hJrwtSF"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:MON",
+        "name": "Monaco",
+        "round": 4,
+        "weekendStartDate": "2018-05-24",
+        "weekendEndDate": "2018-05-27",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-05-25",
+            "alias": "race-1",
+            "localTime": "11:30",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-4-preview-monte-carlo-monaco.5SRYrXFJqLyT9wifdcPerC"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-05-26",
+            "alias": "race-2",
+            "localTime": "17:20",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-4-preview-monte-carlo-monaco.5SRYrXFJqLyT9wifdcPerC"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:LEC",
+        "name": "Paul Ricard",
+        "round": 5,
+        "weekendStartDate": "2018-06-23",
+        "weekendEndDate": "2018-06-24",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-06-23",
+            "alias": "race-1",
+            "localTime": "17:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-5-preview-le-castellet-france.3rKO8keyhqgHtVXET8xhMb"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-06-24",
+            "alias": "race-2",
+            "localTime": "12:00",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-5-preview-le-castellet-france.3rKO8keyhqgHtVXET8xhMb"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:RBR",
+        "name": "Spielberg",
+        "round": 6,
+        "weekendStartDate": "2018-06-30",
+        "weekendEndDate": "2018-07-01",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-06-30",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-07-01",
+            "alias": "race-2",
+            "localTime": "11:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:SIL",
+        "name": "Silverstone",
+        "round": 7,
+        "weekendStartDate": "2018-07-07",
+        "weekendEndDate": "2018-07-08",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-07-07",
+            "alias": "race-1",
+            "localTime": "15:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-7-preview-silverstone-great-britain.7d8ewD2lnrmDjiU5C3VTRW"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-07-08",
+            "alias": "race-2",
+            "localTime": "09:20",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-7-preview-silverstone-great-britain.7d8ewD2lnrmDjiU5C3VTRW"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 8,
+        "weekendStartDate": "2018-07-28",
+        "weekendEndDate": "2018-07-29",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-07-28",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-8-preview-budapest-hungary.7iW0TzYx45bvZDpmY0Ih6R"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-07-29",
+            "alias": "race-2",
+            "localTime": "11:20",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-8-preview-budapest-hungary.7iW0TzYx45bvZDpmY0Ih6R"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 9,
+        "weekendStartDate": "2018-08-24",
+        "weekendEndDate": "2018-08-26",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-08-25",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-9-preview-spa-francorchamps-belgium.s1WhKXdLvefMEHF1BeDcV"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-08-26",
+            "alias": "race-2",
+            "localTime": "10:50",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2018-round-9-preview-spa-francorchamps-belgium.s1WhKXdLvefMEHF1BeDcV"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:MNZ",
+        "name": "Monza",
+        "round": 10,
+        "weekendStartDate": "2018-08-31",
+        "weekendEndDate": "2018-09-02",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-09-01",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-09-02",
+            "alias": "race-2",
+            "localTime": "10:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:SOC",
+        "name": "Sochi",
+        "round": 11,
+        "weekendStartDate": "2018-09-29",
+        "weekendEndDate": "2018-09-30",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-09-29",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-09-30",
+            "alias": "race-2",
+            "localTime": "11:20",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2018.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2018:calendar:YMC",
+        "name": "Yas Marina",
+        "round": 12,
+        "weekendStartDate": "2018-11-24",
+        "weekendEndDate": "2018-11-25",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2018-11-24",
+            "alias": "race-1",
+            "localTime": "18:40",
+            "timeSource": "https://www.fia.com/sites/default/files/2018_fia_formula_2_championship_-_preview_round_12.pdf"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2018-11-25",
+            "alias": "race-2",
+            "localTime": "13:35",
+            "timeSource": "https://www.fia.com/sites/default/files/2018_fia_formula_2_championship_-_preview_round_12.pdf"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f2-2019": {
+    "series": "f2",
+    "season": 2019,
+    "calendarSource": "https://www.fia.com/events/formula-2-championship/season-2019/fia-formula-2-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2019_Formula_2_Championship",
+    "resultRoundIds": {
+      "sakhir": "BHR",
+      "baku": "BAK",
+      "monte-carlo": "MON",
+      "budapest": "HUN",
+      "yas-marina": "YMC"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2019:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2019-03-30",
+        "weekendEndDate": "2019-03-31",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-03-30",
+            "alias": "race-1",
+            "localTime": "13:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2019.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-03-31",
+            "alias": "race-2",
+            "localTime": "14:15",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2019.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:BAK",
+        "name": "Baku",
+        "round": 2,
+        "weekendStartDate": "2019-04-27",
+        "weekendEndDate": "2019-04-28",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-04-27",
+            "alias": "race-1",
+            "localTime": "12:00",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2019-round-2-preview.5I1e0G8AfborEav2JzZjwm"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-04-28",
+            "alias": "race-2",
+            "localTime": "13:10",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2019-round-2-preview.5I1e0G8AfborEav2JzZjwm"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:CAT",
+        "name": "Barcelona",
+        "round": 3,
+        "weekendStartDate": "2019-05-11",
+        "weekendEndDate": "2019-05-12",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-05-11",
+            "alias": "race-1",
+            "localTime": "16:40",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2019-preview-round-3.9u1RoiRoUcFgwYrpa4gEz"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-05-12",
+            "alias": "race-2",
+            "localTime": "11:30",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2019-preview-round-3.9u1RoiRoUcFgwYrpa4gEz"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:MON",
+        "name": "Monaco",
+        "round": 4,
+        "weekendStartDate": "2019-05-24",
+        "weekendEndDate": "2019-05-25",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-05-24",
+            "alias": "race-1",
+            "localTime": "11:30",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2019-preview-round-4.2VgmbKukDAlM7nhwAbwe9m"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-05-25",
+            "alias": "race-2",
+            "localTime": "17:15",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/2019-preview-round-4.2VgmbKukDAlM7nhwAbwe9m"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:LEC",
+        "name": "Paul Ricard",
+        "round": 5,
+        "weekendStartDate": "2019-06-22",
+        "weekendEndDate": "2019-06-23",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-06-22",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-5.7anyFpMxKi9OUudQV9Ex4G"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-06-23",
+            "alias": "race-2",
+            "localTime": "11:25",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-5.7anyFpMxKi9OUudQV9Ex4G"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:RBR",
+        "name": "Spielberg",
+        "round": 6,
+        "weekendStartDate": "2019-06-29",
+        "weekendEndDate": "2019-06-30",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-06-29",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-6.2Ua98gMBAHj1HRvnH27dbu"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-06-30",
+            "alias": "race-2",
+            "localTime": "11:00",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-6.2Ua98gMBAHj1HRvnH27dbu"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:SIL",
+        "name": "Silverstone",
+        "round": 7,
+        "weekendStartDate": "2019-07-13",
+        "weekendEndDate": "2019-07-14",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-07-13",
+            "alias": "race-1",
+            "localTime": "15:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-7.6LxQT9mNuTFh8ywLLCVCg4"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-07-14",
+            "alias": "race-2",
+            "localTime": "10:00",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-7.6LxQT9mNuTFh8ywLLCVCg4"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 8,
+        "weekendStartDate": "2019-08-03",
+        "weekendEndDate": "2019-08-04",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-08-03",
+            "alias": "race-1",
+            "localTime": "10:10",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-8.3gdESmThBoj9XVqk2Ef36l"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-08-04",
+            "alias": "race-2",
+            "localTime": "11:25",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-8.3gdESmThBoj9XVqk2Ef36l"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 9,
+        "weekendStartDate": "2019-08-31",
+        "weekendEndDate": "2019-09-01",
+        "raceSchedule": [],
+        "status": "cancelled"
+      },
+      {
+        "id": "f2:2019:calendar:MNZ",
+        "name": "Monza",
+        "round": 10,
+        "weekendStartDate": "2019-09-07",
+        "weekendEndDate": "2019-09-08",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-09-07",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2019.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-09-08",
+            "alias": "race-2",
+            "localTime": "10:50",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2019.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:SOC",
+        "name": "Sochi",
+        "round": 11,
+        "weekendStartDate": "2019-09-28",
+        "weekendEndDate": "2019-09-29",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-09-28",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-11.2KhK8YOy4ObacfQvHTNyJO"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-09-29",
+            "alias": "race-2",
+            "localTime": "11:20",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/preview-round-11.2KhK8YOy4ObacfQvHTNyJO"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2019:calendar:YMC",
+        "name": "Yas Marina",
+        "round": 12,
+        "weekendStartDate": "2019-11-30",
+        "weekendEndDate": "2019-12-01",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2019-11-30",
+            "alias": "race-1",
+            "localTime": "18:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/round-12-preview-yas-marina.43wBcl6e20kvcpWZKVmnWf"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2019-12-01",
+            "alias": "race-2",
+            "localTime": "13:30",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/round-12-preview-yas-marina.43wBcl6e20kvcpWZKVmnWf"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f2-2020": {
+    "series": "f2",
+    "season": 2020,
+    "calendarSource": "https://www.fia.com/events/formula-2-championship/season-2020/fia-formula-2-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2020_FIA_Formula_2_Championship",
+    "resultRoundIds": {
+      "grand-prix-steiermark": "RBR2",
+      "grand-prix-hungary": "HUN",
+      "grand-prix-great-britain": "SIL1",
+      "grand-prix-spain": "CAT",
+      "grand-prix-belgium": "SPA",
+      "grand-prix-italy": "MNZ",
+      "grand-prix-tuscany": "MUG",
+      "grand-prix-russia": "SOC",
+      "grand-prix-bahrain": "BHR1"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2020:calendar:RBR1",
+        "name": "Spielberg (Austria)",
+        "round": 1,
+        "weekendStartDate": "2020-07-03",
+        "weekendEndDate": "2020-07-05",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-07-04",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-07-05",
+            "alias": "race-2",
+            "localTime": "11:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:RBR2",
+        "name": "Spielberg (Styria)",
+        "round": 2,
+        "weekendStartDate": "2020-07-10",
+        "weekendEndDate": "2020-07-12",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-07-11",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.fia.com/sites/default/files/2020_fia_formula_2_championship_-_round_2_preview.pdf"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-07-12",
+            "alias": "race-2",
+            "localTime": "11:10",
+            "timeSource": "https://www.fia.com/sites/default/files/2020_fia_formula_2_championship_-_round_2_preview.pdf"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 3,
+        "weekendStartDate": "2020-07-17",
+        "weekendEndDate": "2020-07-19",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-07-18",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-07-19",
+            "alias": "race-2",
+            "localTime": "11:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:SIL1",
+        "name": "Silverstone (British GP)",
+        "round": 4,
+        "weekendStartDate": "2020-07-31",
+        "weekendEndDate": "2020-08-02",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-08-01",
+            "alias": "race-1",
+            "localTime": "15:45",
+            "timeSource": "https://www.fia.com/sites/default/files/2020_fia_formula_2_championship_-_round_4_preview.pdf"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-08-02",
+            "alias": "race-2",
+            "localTime": "10:10",
+            "timeSource": "https://www.fia.com/sites/default/files/2020_fia_formula_2_championship_-_round_4_preview.pdf"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:SIL2",
+        "name": "Silverstone (70th Anniversary GP)",
+        "round": 5,
+        "weekendStartDate": "2020-08-07",
+        "weekendEndDate": "2020-08-09",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-08-08",
+            "alias": "race-1",
+            "localTime": "15:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-08-09",
+            "alias": "race-2",
+            "localTime": "10:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:CAT",
+        "name": "Barcelona",
+        "round": 6,
+        "weekendStartDate": "2020-08-14",
+        "weekendEndDate": "2020-08-16",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-08-15",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-08-16",
+            "alias": "race-2",
+            "localTime": "11:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 7,
+        "weekendStartDate": "2020-08-28",
+        "weekendEndDate": "2020-08-30",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-08-29",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-08-30",
+            "alias": "race-2",
+            "localTime": "11:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:MNZ",
+        "name": "Monza",
+        "round": 8,
+        "weekendStartDate": "2020-09-04",
+        "weekendEndDate": "2020-09-06",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-09-05",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-09-06",
+            "alias": "race-2",
+            "localTime": "11:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:MUG",
+        "name": "Mugello",
+        "round": 9,
+        "weekendStartDate": "2020-09-11",
+        "weekendEndDate": "2020-09-13",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-09-12",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-09-13",
+            "alias": "race-2",
+            "localTime": "11:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:SOC",
+        "name": "Sochi",
+        "round": 10,
+        "weekendStartDate": "2020-09-25",
+        "weekendEndDate": "2020-09-27",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-09-26",
+            "alias": "race-1",
+            "localTime": "10:15",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-09-27",
+            "alias": "race-2",
+            "localTime": "10:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:BHR1",
+        "name": "Bahrain",
+        "round": 11,
+        "weekendStartDate": "2020-11-27",
+        "weekendEndDate": "2020-11-29",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-11-28",
+            "alias": "race-1",
+            "localTime": "12:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-11-29",
+            "alias": "race-2",
+            "localTime": "13:00",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2020:calendar:BHR2",
+        "name": "Sakhir Outer Circuit",
+        "round": 12,
+        "weekendStartDate": "2020-12-04",
+        "weekendEndDate": "2020-12-06",
+        "raceSchedule": [
+          {
+            "id": "feature-race",
+            "date": "2020-12-05",
+            "alias": "race-1",
+            "localTime": "15:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          },
+          {
+            "id": "sprint-race",
+            "date": "2020-12-06",
+            "alias": "race-2",
+            "localTime": "15:20",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f2-2021": {
+    "series": "f2",
+    "season": 2021,
+    "calendarSource": "https://www.fia.com/events/formula-2-championship/season-2021/fia-formula-2-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2021_FIA_Formula_2_Championship",
+    "resultRoundIds": {
+      "bahrain-grand-prix": "BHR",
+      "grand-prix-de-monaco": "MON",
+      "grand-prix-dazerbaidjan": "BAK",
+      "british-grand-prix": "SIL",
+      "gran-premio-ditalia": "MNZ",
+      "russian-grand-prix": "SOC",
+      "wiki:JDH": "JED",
+      "saudi-arabian-grand-prix": "JED"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2021:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2021-03-26",
+        "weekendEndDate": "2021-03-28",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-03-27",
+            "alias": "race-1",
+            "localTime": "13:25",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_1_preview.pdf"
+          },
+          {
+            "id": "sprint-race-2",
+            "date": "2021-03-27",
+            "alias": "race-2",
+            "localTime": "19:40",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_1_preview.pdf"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-03-28",
+            "alias": "race-3",
+            "localTime": "13:50",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_1_preview.pdf"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2021:calendar:MON",
+        "name": "Monaco",
+        "round": 2,
+        "weekendStartDate": "2021-05-20",
+        "weekendEndDate": "2021-05-22",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-05-21",
+            "alias": "race-1",
+            "localTime": "11:45",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_2_preview.pdf"
+          },
+          {
+            "id": "sprint-race-2",
+            "date": "2021-05-22",
+            "alias": "race-2",
+            "localTime": "08:20",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_2_preview.pdf"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-05-22",
+            "alias": "race-3",
+            "localTime": "17:15",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_2_preview.pdf"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2021:calendar:BAK",
+        "name": "Baku",
+        "round": 3,
+        "weekendStartDate": "2021-06-04",
+        "weekendEndDate": "2021-06-06",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-06-05",
+            "alias": "race-1",
+            "localTime": "11:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2021.html"
+          },
+          {
+            "id": "sprint-race-2",
+            "date": "2021-06-05",
+            "alias": "race-2",
+            "localTime": "17:40",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2021.html"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-06-06",
+            "alias": "race-3",
+            "localTime": "12:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2021:calendar:SIL",
+        "name": "Silverstone",
+        "round": 4,
+        "weekendStartDate": "2021-07-16",
+        "weekendEndDate": "2021-07-18",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-07-17",
+            "alias": "race-1",
+            "localTime": "08:50",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_4_preview.pdf"
+          },
+          {
+            "id": "sprint-race-2",
+            "date": "2021-07-17",
+            "alias": "race-2",
+            "localTime": "14:45",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_4_preview.pdf"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-07-18",
+            "alias": "race-3",
+            "localTime": "10:50",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_4_preview.pdf"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2021:calendar:MNZ",
+        "name": "Monza",
+        "round": 5,
+        "weekendStartDate": "2021-09-10",
+        "weekendEndDate": "2021-09-12",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-09-11",
+            "alias": "race-1",
+            "localTime": "08:50",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2021.html"
+          },
+          {
+            "id": "sprint-race-2",
+            "date": "2021-09-11",
+            "alias": "race-2",
+            "localTime": "14:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2021.html"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-09-12",
+            "alias": "race-3",
+            "localTime": "10:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2021:calendar:SOC",
+        "name": "Sochi",
+        "round": 6,
+        "weekendStartDate": "2021-09-24",
+        "weekendEndDate": "2021-09-26",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-09-25",
+            "alias": "race-1",
+            "localTime": "16:45",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/revised-round-6-sochi-timetable.6TxZTkHyjHqODI1qPBmknm"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-09-26",
+            "alias": "race-3",
+            "localTime": "11:20",
+            "timeSource": "https://www.fiaformula2.com/en/latest/article/revised-round-6-sochi-timetable.6TxZTkHyjHqODI1qPBmknm"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2021:calendar:JED",
+        "name": "Jeddah",
+        "round": 7,
+        "weekendStartDate": "2021-12-03",
+        "weekendEndDate": "2021-12-05",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-12-04",
+            "alias": "race-1",
+            "localTime": "15:30",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_7_preview.pdf"
+          },
+          {
+            "id": "sprint-race-2",
+            "date": "2021-12-04",
+            "alias": "race-2",
+            "localTime": "21:40",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_7_preview.pdf"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-12-05",
+            "alias": "race-3",
+            "localTime": "17:25",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_7_preview.pdf"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2021:calendar:YMC",
+        "name": "Yas Marina",
+        "round": 8,
+        "weekendStartDate": "2021-12-10",
+        "weekendEndDate": "2021-12-12",
+        "raceSchedule": [
+          {
+            "id": "sprint-race-1",
+            "date": "2021-12-11",
+            "alias": "race-1",
+            "localTime": "12:20",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_8_preview.pdf"
+          },
+          {
+            "id": "sprint-race-2",
+            "date": "2021-12-11",
+            "alias": "race-2",
+            "localTime": "18:45",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_8_preview.pdf"
+          },
+          {
+            "id": "feature-race",
+            "date": "2021-12-12",
+            "alias": "race-3",
+            "localTime": "13:00",
+            "timeSource": "https://www.fia.com/sites/default/files/2021_fia_formula_2_championship_-_round_8_preview.pdf"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f2-2022": {
+    "series": "f2",
+    "season": 2022,
+    "calendarSource": "https://www.fia.com/events/formula-2-championship/season-2022/fia-formula-2-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2022_FIA_Formula_2_Championship",
+    "resultRoundIds": {
+      "bahrain-grand-prix": "BHR",
+      "wiki:JDH": "JED",
+      "saudi-arabian-grand-prix": "JED",
+      "emilia-romagna-grand-prix": "IMO",
+      "spanish-grand-prix": "CAT",
+      "grand-prix-de-monaco": "MON",
+      "azerbaidjan-grand-prix": "BAK",
+      "british-grand-prix": "SIL",
+      "austrian-grand-prix": "RBR",
+      "grand-prix-de-france": "LEC",
+      "hungarian-grand-prix": "HUN",
+      "belgian-grand-prix": "SPA",
+      "dutch-grand-prix": "ZAN",
+      "italian-grand-prix": "MNZ",
+      "abu-dhabi-grand-prix": "YMC"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2022:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2022-03-18",
+        "weekendEndDate": "2022-03-20",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-03-19",
+            "alias": "race-1",
+            "localTime": "19:40",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2022-timetable.79WPJiS4uJQyQqnzMYesrH"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-03-20",
+            "alias": "race-2",
+            "localTime": "13:40",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2022-timetable.79WPJiS4uJQyQqnzMYesrH"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:JED",
+        "name": "Jeddah",
+        "round": 2,
+        "weekendStartDate": "2022-03-25",
+        "weekendEndDate": "2022-03-27",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-03-26",
+            "alias": "race-1",
+            "localTime": "15:30",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2022.html"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-03-27",
+            "alias": "race-2",
+            "localTime": "16:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2022.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:IMO",
+        "name": "Imola",
+        "round": 3,
+        "weekendStartDate": "2022-04-22",
+        "weekendEndDate": "2022-04-24",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-04-23",
+            "alias": "race-1",
+            "localTime": "17:55",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-gran-premio-del-made-in-italy-dell-emilia-romagna-2022-timetable.1O4VII9H3AlGDkh1smwIrw"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-04-24",
+            "alias": "race-2",
+            "localTime": "10:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-gran-premio-del-made-in-italy-dell-emilia-romagna-2022-timetable.1O4VII9H3AlGDkh1smwIrw"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:CAT",
+        "name": "Barcelona",
+        "round": 4,
+        "weekendStartDate": "2022-05-20",
+        "weekendEndDate": "2022-05-22",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-05-21",
+            "alias": "race-1",
+            "localTime": "17:40",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-de-espana-2022-timetable.5HQjdKphGzUBJ9jEKX1hHj"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-05-22",
+            "alias": "race-2",
+            "localTime": "11:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-de-espana-2022-timetable.5HQjdKphGzUBJ9jEKX1hHj"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:MON",
+        "name": "Monaco",
+        "round": 5,
+        "weekendStartDate": "2022-05-27",
+        "weekendEndDate": "2022-05-29",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-05-28",
+            "alias": "race-1",
+            "localTime": "17:40",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2022-timetable.1kBhZAwBrOkqhUYREVhFYr"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-05-29",
+            "alias": "race-2",
+            "localTime": "09:50",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2022-timetable.1kBhZAwBrOkqhUYREVhFYr"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:BAK",
+        "name": "Baku",
+        "round": 6,
+        "weekendStartDate": "2022-06-10",
+        "weekendEndDate": "2022-06-12",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-06-11",
+            "alias": "race-1",
+            "localTime": "13:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-azerbaijan-grand-prix-2022-timetable.6FLXjT5V5GXXFCnLfZkWPb"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-06-12",
+            "alias": "race-2",
+            "localTime": "11:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-azerbaijan-grand-prix-2022-timetable.6FLXjT5V5GXXFCnLfZkWPb"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:SIL",
+        "name": "Silverstone",
+        "round": 7,
+        "weekendStartDate": "2022-07-01",
+        "weekendEndDate": "2022-07-03",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-07-02",
+            "alias": "race-1",
+            "localTime": "17:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-lenovo-british-grand-prix-2022-timetable.qU1VaYFhWdmiLPTh0a7e5"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-07-03",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-lenovo-british-grand-prix-2022-timetable.qU1VaYFhWdmiLPTh0a7e5"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:RBR",
+        "name": "Spielberg",
+        "round": 8,
+        "weekendStartDate": "2022-07-08",
+        "weekendEndDate": "2022-07-10",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-07-09",
+            "alias": "race-1",
+            "localTime": "17:55",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2022-timetable.5T7hY7VpxVgzAYWYLLqAhu"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-07-10",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2022-timetable.5T7hY7VpxVgzAYWYLLqAhu"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:LEC",
+        "name": "Paul Ricard",
+        "round": 9,
+        "weekendStartDate": "2022-07-22",
+        "weekendEndDate": "2022-07-24",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-07-23",
+            "alias": "race-1",
+            "localTime": "18:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-lenovo-grand-prix-de-france-2022-timetable.3ldckPQA45E0m3sXTbDRw9"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-07-24",
+            "alias": "race-2",
+            "localTime": "09:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-lenovo-grand-prix-de-france-2022-timetable.3ldckPQA45E0m3sXTbDRw9"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 10,
+        "weekendStartDate": "2022-07-29",
+        "weekendEndDate": "2022-07-31",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-07-30",
+            "alias": "race-1",
+            "localTime": "18:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-magyar-nagydij-2022-timetable.0Xas1hsI73EsCs5L05AGj"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-07-31",
+            "alias": "race-2",
+            "localTime": "11:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-magyar-nagydij-2022-timetable.0Xas1hsI73EsCs5L05AGj"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 11,
+        "weekendStartDate": "2022-08-26",
+        "weekendEndDate": "2022-08-28",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-08-27",
+            "alias": "race-1",
+            "localTime": "18:00",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2022.html"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-08-28",
+            "alias": "race-2",
+            "localTime": "10:20",
+            "timeSource": "https://www.motorsport-magazin.com/formel2/rennkalender-2022.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:ZAN",
+        "name": "Zandvoort",
+        "round": 12,
+        "weekendStartDate": "2022-09-02",
+        "weekendEndDate": "2022-09-04",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-09-03",
+            "alias": "race-1",
+            "localTime": "17:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-heineken-dutch-grand-prix-2022-timetable.5HbmYbC3lSiOofZctwQ6N4"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-09-04",
+            "alias": "race-2",
+            "localTime": "10:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-heineken-dutch-grand-prix-2022-timetable.5HbmYbC3lSiOofZctwQ6N4"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:MNZ",
+        "name": "Monza",
+        "round": 13,
+        "weekendStartDate": "2022-09-09",
+        "weekendEndDate": "2022-09-11",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-09-10",
+            "alias": "race-1",
+            "localTime": "18:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2022-timetable.1uTTThbZnSfJyB0Suo2LTa"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-09-11",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2022-timetable.1uTTThbZnSfJyB0Suo2LTa"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2022:calendar:YMC",
+        "name": "Yas Marina",
+        "round": 14,
+        "weekendStartDate": "2022-11-18",
+        "weekendEndDate": "2022-11-20",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-11-19",
+            "alias": "race-1",
+            "localTime": "16:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2022-timetable.cdePHPijXn7eKMxtHGA4d"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-11-20",
+            "alias": "race-2",
+            "localTime": "13:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2022-timetable.cdePHPijXn7eKMxtHGA4d"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f2-2023": {
+    "series": "f2",
+    "season": 2023,
+    "calendarSource": "https://www.fia.com/events/formula-2-championship/season-2023/fia-formula-2-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2023_FIA_Formula_2_Championship",
+    "resultRoundIds": {
+      "feature-race-classifications": "BHR",
+      "saudi-stc-f2": "JED",
+      "azerbaijan-grand-prix": "BAK",
+      "spanish-grand-prix": "CAT",
+      "austrian-grand-prix": "RBR",
+      "british-grand-prix": "SIL",
+      "hungarian-grand-prix": "HUN",
+      "belgian-grand-prix": "SPA",
+      "dutch-grand-prix": "ZAN"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2023:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2023-03-03",
+        "weekendEndDate": "2023-03-05",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-03-04",
+            "alias": "race-1",
+            "localTime": "16:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2023-timetable.4RXJEOwf8LUrMcrad3Kito"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-03-05",
+            "alias": "race-2",
+            "localTime": "13:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2023-timetable.4RXJEOwf8LUrMcrad3Kito"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:JED",
+        "name": "Jeddah",
+        "round": 2,
+        "weekendStartDate": "2023-03-17",
+        "weekendEndDate": "2023-03-19",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-03-18",
+            "alias": "race-1",
+            "localTime": "18:10",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-stc-saudi-arabian-grand-prix-2023-timetable.59dPsBIEu6sjCyeA5JSjQA"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-03-19",
+            "alias": "race-2",
+            "localTime": "16:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-stc-saudi-arabian-grand-prix-2023-timetable.59dPsBIEu6sjCyeA5JSjQA"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:ALB",
+        "name": "Melbourne",
+        "round": 3,
+        "weekendStartDate": "2023-03-31",
+        "weekendEndDate": "2023-04-02",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-04-01",
+            "alias": "race-1",
+            "localTime": "14:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2023-timetable.6opIDXCvL4Cm6ySyIrjjFA"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-04-02",
+            "alias": "race-2",
+            "localTime": "11:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2023-timetable.6opIDXCvL4Cm6ySyIrjjFA"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:BAK",
+        "name": "Baku",
+        "round": 4,
+        "weekendStartDate": "2023-04-28",
+        "weekendEndDate": "2023-04-30",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-04-29",
+            "alias": "race-1",
+            "localTime": "15:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-azerbaijan-grand-prix-2023-timetable.48uxkfDgJ9jag706tKTrTQ"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-04-30",
+            "alias": "race-2",
+            "localTime": "11:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-azerbaijan-grand-prix-2023-timetable.48uxkfDgJ9jag706tKTrTQ"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:IMO",
+        "name": "Imola",
+        "round": 5,
+        "weekendStartDate": "2023-05-19",
+        "weekendEndDate": "2023-05-21",
+        "raceSchedule": [],
+        "status": "cancelled"
+      },
+      {
+        "id": "f2:2023:calendar:MON",
+        "name": "Monaco",
+        "round": 6,
+        "weekendStartDate": "2023-05-25",
+        "weekendEndDate": "2023-05-28",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-05-27",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2023-timetable.3J79VLf0D5ygCCceVGeIEA"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-05-28",
+            "alias": "race-2",
+            "localTime": "09:40",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2023-timetable.3J79VLf0D5ygCCceVGeIEA"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:CAT",
+        "name": "Barcelona",
+        "round": 7,
+        "weekendStartDate": "2023-06-03",
+        "weekendEndDate": "2023-06-04",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-06-03",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aws-gran-premio-de-espana-2023-timetable.3IX2h08WxIBOQNafrm2rMD"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-06-04",
+            "alias": "race-2",
+            "localTime": "11:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aws-gran-premio-de-espana-2023-timetable.3IX2h08WxIBOQNafrm2rMD"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:RBR",
+        "name": "Spielberg",
+        "round": 8,
+        "weekendStartDate": "2023-06-30",
+        "weekendEndDate": "2023-07-02",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-01",
+            "alias": "race-1",
+            "localTime": "13:45",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2023-timetable.4C2zdw3sFo0A1RuJwiJwKd"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-02",
+            "alias": "race-2",
+            "localTime": "09:55",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2023-timetable.4C2zdw3sFo0A1RuJwiJwKd"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:SIL",
+        "name": "Silverstone",
+        "round": 9,
+        "weekendStartDate": "2023-07-07",
+        "weekendEndDate": "2023-07-09",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-08",
+            "alias": "race-1",
+            "localTime": "13:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aramco-british-grand-prix-2023-timetable.2hXvcDwo5YZVpIZJjVKjJ7"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-09",
+            "alias": "race-2",
+            "localTime": "09:55",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aramco-british-grand-prix-2023-timetable.2hXvcDwo5YZVpIZJjVKjJ7"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 10,
+        "weekendStartDate": "2023-07-21",
+        "weekendEndDate": "2023-07-23",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-22",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-hungarian-grand-prix-2023-timetable%20.2qsellWi1HIiETVTeQ9xYj"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-23",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-hungarian-grand-prix-2023-timetable%20.2qsellWi1HIiETVTeQ9xYj"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 11,
+        "weekendStartDate": "2023-07-28",
+        "weekendEndDate": "2023-07-30",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-29",
+            "alias": "race-1",
+            "localTime": "14:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-belgian-grand-prix-2023-timetable.6uekdQ5WwRAf3wGF8wrTZ0"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-30",
+            "alias": "race-2",
+            "localTime": "10:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-belgian-grand-prix-2023-timetable.6uekdQ5WwRAf3wGF8wrTZ0"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:ZAN",
+        "name": "Zandvoort",
+        "round": 12,
+        "weekendStartDate": "2023-08-24",
+        "weekendEndDate": "2023-08-27",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-08-26",
+            "alias": "race-1",
+            "localTime": "13:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-heineken-dutch-grand-prix-2023-timetable.4UnZZqbPX0COqWJul0G4Y7"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-08-27",
+            "alias": "race-2",
+            "localTime": "10:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-heineken-dutch-grand-prix-2023-timetable.4UnZZqbPX0COqWJul0G4Y7"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:MNZ",
+        "name": "Monza",
+        "round": 13,
+        "weekendStartDate": "2023-09-01",
+        "weekendEndDate": "2023-09-03",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-09-02",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2023-timetable.3KDv0T9Nh7tRPhgy0esA2w"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-09-03",
+            "alias": "race-2",
+            "localTime": "09:55",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2023-timetable.3KDv0T9Nh7tRPhgy0esA2w"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2023:calendar:YMC",
+        "name": "Yas Marina",
+        "round": 14,
+        "weekendStartDate": "2023-11-24",
+        "weekendEndDate": "2023-11-26",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-11-25",
+            "alias": "race-1",
+            "localTime": "16:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2023-timetable.3zRaNYcCOKoDvucx76zHw6"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-11-26",
+            "alias": "race-2",
+            "localTime": "13:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2023-timetable.3zRaNYcCOKoDvucx76zHw6"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f2-2024": {
+    "series": "f2",
+    "season": 2024,
+    "calendarSource": "https://www.fia.com/news/fia-formula-2-championship-2024-season-calendar-announced",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2024_FIA_Formula_2_Championship",
+    "resultRoundIds": {
+      "monza": "MNZ",
+      "wiki:YAS": "YMC"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f2:2024:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2024-02-29",
+        "weekendEndDate": "2024-03-02",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-03-01",
+            "alias": "race-1",
+            "localTime": "17:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2024-timetable%20.Ew65oxdOdqxlil2DFngCz"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-03-02",
+            "alias": "race-2",
+            "localTime": "13:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2024-timetable%20.Ew65oxdOdqxlil2DFngCz"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:JED",
+        "name": "Jeddah",
+        "round": 2,
+        "weekendStartDate": "2024-03-07",
+        "weekendEndDate": "2024-03-09",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-03-08",
+            "alias": "race-1",
+            "localTime": "18:10",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-stc-saudi-arabian-grand-prix-2024-timetable.33ge8Vw2ldCVFhgCTMusfK"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-03-09",
+            "alias": "race-2",
+            "localTime": "16:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-stc-saudi-arabian-grand-prix-2024-timetable.33ge8Vw2ldCVFhgCTMusfK"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:ALB",
+        "name": "Melbourne",
+        "round": 3,
+        "weekendStartDate": "2024-03-22",
+        "weekendEndDate": "2024-03-24",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-03-23",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2024-timetable.35pSr8fOjnAg44Th7E8bOm"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-03-24",
+            "alias": "race-2",
+            "localTime": "11:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2024-timetable.35pSr8fOjnAg44Th7E8bOm"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:IMO",
+        "name": "Imola",
+        "round": 4,
+        "weekendStartDate": "2024-05-17",
+        "weekendEndDate": "2024-05-19",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-05-18",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-gran-premio-del-made-in-italy-e-dell-emilia-romagna-2024-timetable.7mNxcavf4QF6vO1sMXEEaR"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-05-19",
+            "alias": "race-2",
+            "localTime": "10:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-gran-premio-del-made-in-italy-e-dell-emilia-romagna-2024-timetable.7mNxcavf4QF6vO1sMXEEaR"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:MON",
+        "name": "Monaco",
+        "round": 5,
+        "weekendStartDate": "2024-05-23",
+        "weekendEndDate": "2024-05-26",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-05-25",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2024-timetable.1PI8VPw9as2RsEPEJDKTZk"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-05-26",
+            "alias": "race-2",
+            "localTime": "09:40",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2024-timetable.1PI8VPw9as2RsEPEJDKTZk"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:CAT",
+        "name": "Barcelona",
+        "round": 6,
+        "weekendStartDate": "2024-06-21",
+        "weekendEndDate": "2024-06-23",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-06-22",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gran-premio-de-espana-2024-timetable.SXWFJ3pwRxyPInRQwvcP0"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-06-23",
+            "alias": "race-2",
+            "localTime": "11:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gran-premio-de-espana-2024-timetable.SXWFJ3pwRxyPInRQwvcP0"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:RBR",
+        "name": "Spielberg",
+        "round": 7,
+        "weekendStartDate": "2024-06-28",
+        "weekendEndDate": "2024-06-30",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-06-29",
+            "alias": "race-1",
+            "localTime": "13:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-austrian-grand-prix-2024-timetable.5ggVj1XYluynrAKZl4349f"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-06-30",
+            "alias": "race-2",
+            "localTime": "10:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-austrian-grand-prix-2024-timetable.5ggVj1XYluynrAKZl4349f"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:SIL",
+        "name": "Silverstone",
+        "round": 8,
+        "weekendStartDate": "2024-07-05",
+        "weekendEndDate": "2024-07-07",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-07-06",
+            "alias": "race-1",
+            "localTime": "13:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-british-grand-prix-2024-timetable.58AO5ScjIPWzN1OQ4Gpb9H"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-07-07",
+            "alias": "race-2",
+            "localTime": "09:55",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-british-grand-prix-2024-timetable.58AO5ScjIPWzN1OQ4Gpb9H"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 9,
+        "weekendStartDate": "2024-07-19",
+        "weekendEndDate": "2024-07-21",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-07-20",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-hungarian-grand-prix-2024-timetable.1HuvzAhlHRZCREjUd3plbk"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-07-21",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-hungarian-grand-prix-2024-timetable.1HuvzAhlHRZCREjUd3plbk"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 10,
+        "weekendStartDate": "2024-07-26",
+        "weekendEndDate": "2024-07-28",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-07-27",
+            "alias": "race-1",
+            "localTime": "18:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-belgian-grand-prix-2024-timetable.1SyeZlYmiJMaWlzyJa3JK4"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-07-28",
+            "alias": "race-2",
+            "localTime": "10:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-belgian-grand-prix-2024-timetable.1SyeZlYmiJMaWlzyJa3JK4"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:MNZ",
+        "name": "Monza",
+        "round": 11,
+        "weekendStartDate": "2024-08-30",
+        "weekendEndDate": "2024-09-01",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-08-31",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2024-timetable.5XLSRdvoUQW3mfdqE64M2l"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-09-01",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2024-timetable.5XLSRdvoUQW3mfdqE64M2l"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:BAK",
+        "name": "Baku",
+        "round": 12,
+        "weekendStartDate": "2024-09-13",
+        "weekendEndDate": "2024-09-15",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-09-14",
+            "alias": "race-1",
+            "localTime": "14:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-azerbaijan-grand-prix-2024-timetable.3Pj2LdBfYbvbmfPPnwPkdm"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-09-15",
+            "alias": "race-2",
+            "localTime": "11:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-azerbaijan-grand-prix-2024-timetable.3Pj2LdBfYbvbmfPPnwPkdm"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:LUS",
+        "name": "Lusail",
+        "round": 13,
+        "weekendStartDate": "2024-11-29",
+        "weekendEndDate": "2024-12-01",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-11-30",
+            "alias": "race-1",
+            "localTime": "19:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2024-timetable.2IVEFdWCCYlUGDNcfJo5pJ"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-12-01",
+            "alias": "race-2",
+            "localTime": "15:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2024-timetable.2IVEFdWCCYlUGDNcfJo5pJ"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f2:2024:calendar:YMC",
+        "name": "Yas Marina",
+        "round": 14,
+        "weekendStartDate": "2024-12-06",
+        "weekendEndDate": "2024-12-08",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-12-07",
+            "alias": "race-1",
+            "localTime": "16:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2024-timetable.57JLAspZ1NoJ60tMsTmNOA"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-12-08",
+            "alias": "race-2",
+            "localTime": "13:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2024-timetable.57JLAspZ1NoJ60tMsTmNOA"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f3-2019": {
+    "series": "f3",
+    "season": 2019,
+    "calendarSource": "https://www.fia.com/events/fia-formula-3-championship/season-2019/fia-formula-3-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2019_FIA_Formula_3_Championship",
+    "resultRoundIds": {
+      "budapest": "HUN",
+      "sochi": "SOC"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f3:2019:calendar:CAT",
+        "name": "Barcelona",
+        "round": 1,
+        "weekendStartDate": "2019-05-11",
+        "weekendEndDate": "2019-05-12",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-05-11",
+            "localTime": "10:15",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/2019-preview-round-1.6isfq9lDIod8pNAufoOUdM"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-05-12",
+            "localTime": "10:15",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/2019-preview-round-1.6isfq9lDIod8pNAufoOUdM"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2019:calendar:LEC",
+        "name": "Paul Ricard",
+        "round": 2,
+        "weekendStartDate": "2019-06-22",
+        "weekendEndDate": "2019-06-23",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-06-22",
+            "localTime": "10:30",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-2.5lRelXcGeTHKawOzVE8NNm"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-06-23",
+            "localTime": "09:55",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-2.5lRelXcGeTHKawOzVE8NNm"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2019:calendar:RBR",
+        "name": "Spielberg",
+        "round": 3,
+        "weekendStartDate": "2019-06-29",
+        "weekendEndDate": "2019-06-30",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-06-29",
+            "localTime": "10:25",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-3.7MzAQ0l8joRRdhKhPXN64g"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-06-30",
+            "localTime": "09:35",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-3.7MzAQ0l8joRRdhKhPXN64g"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2019:calendar:SIL",
+        "name": "Silverstone",
+        "round": 4,
+        "weekendStartDate": "2019-07-13",
+        "weekendEndDate": "2019-07-14",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-07-13",
+            "localTime": "09:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2019.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-07-14",
+            "localTime": "08:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2019.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2019:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 5,
+        "weekendStartDate": "2019-08-03",
+        "weekendEndDate": "2019-08-04",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-08-03",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2019.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-08-04",
+            "localTime": "10:00",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2019.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2019:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 6,
+        "weekendStartDate": "2019-08-30",
+        "weekendEndDate": "2019-09-01",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-08-31",
+            "localTime": "10:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2019.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-09-01",
+            "localTime": "09:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2019.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2019:calendar:MNZ",
+        "name": "Monza",
+        "round": 7,
+        "weekendStartDate": "2019-09-07",
+        "weekendEndDate": "2019-09-08",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-09-07",
+            "localTime": "10:30",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-7-Monza.4aV345BhOgJMqAMIRxRQC5"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-09-08",
+            "localTime": "09:30",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-7-Monza.4aV345BhOgJMqAMIRxRQC5"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2019:calendar:SOC",
+        "name": "Sochi",
+        "round": 8,
+        "weekendStartDate": "2019-09-28",
+        "weekendEndDate": "2019-09-29",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2019-09-28",
+            "localTime": "10:15",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-8-F3.6xmEAU2IWfjCYEE25tCJX0"
+          },
+          {
+            "id": "race-2",
+            "date": "2019-09-29",
+            "localTime": "09:55",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/preview-round-8-F3.6xmEAU2IWfjCYEE25tCJX0"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f3-2020": {
+    "series": "f3",
+    "season": 2020,
+    "calendarSource": "https://www.fia.com/events/fia-formula-3-championship/season-2020/fia-formula-3-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2020_FIA_Formula_3_Championship",
+    "resultRoundIds": {
+      "grand-prix-spain": "CAT"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f3:2020:calendar:RBR1",
+        "name": "Spielberg (Austria)",
+        "round": 1,
+        "weekendStartDate": "2020-07-03",
+        "weekendEndDate": "2020-07-05",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-07-04",
+            "localTime": "10:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-07-05",
+            "localTime": "09:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:RBR2",
+        "name": "Spielberg (Styria)",
+        "round": 2,
+        "weekendStartDate": "2020-07-10",
+        "weekendEndDate": "2020-07-12",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-07-11",
+            "localTime": "10:25",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/your-guide-to-spielberg-round-2-f3.6zFzlOCrHCnD2kGK1k4xGQ"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-07-12",
+            "localTime": "09:45",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/your-guide-to-spielberg-round-2-f3.6zFzlOCrHCnD2kGK1k4xGQ"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 3,
+        "weekendStartDate": "2020-07-17",
+        "weekendEndDate": "2020-07-19",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-07-18",
+            "localTime": "10:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-07-19",
+            "localTime": "09:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:SIL1",
+        "name": "Silverstone (British GP)",
+        "round": 4,
+        "weekendStartDate": "2020-07-31",
+        "weekendEndDate": "2020-08-02",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-08-01",
+            "localTime": "09:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-08-02",
+            "localTime": "08:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:SIL2",
+        "name": "Silverstone (70th Anniversary GP)",
+        "round": 5,
+        "weekendStartDate": "2020-08-07",
+        "weekendEndDate": "2020-08-09",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-08-08",
+            "localTime": "09:25",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/your-guide-to-silverstone-round-5.4U46raFGj6HTyOuLkUQPxH"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-08-09",
+            "localTime": "08:45",
+            "timeSource": "https://www.fiaformula3.com/en/latest/article/your-guide-to-silverstone-round-5.4U46raFGj6HTyOuLkUQPxH"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:CAT",
+        "name": "Barcelona",
+        "round": 6,
+        "weekendStartDate": "2020-08-14",
+        "weekendEndDate": "2020-08-16",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-08-15",
+            "localTime": "10:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-08-16",
+            "localTime": "09:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 7,
+        "weekendStartDate": "2020-08-28",
+        "weekendEndDate": "2020-08-30",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-08-29",
+            "localTime": "10:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-08-30",
+            "localTime": "09:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:MNZ",
+        "name": "Monza",
+        "round": 8,
+        "weekendStartDate": "2020-09-04",
+        "weekendEndDate": "2020-09-06",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-09-05",
+            "localTime": "10:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-09-06",
+            "localTime": "09:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2020:calendar:MUG",
+        "name": "Mugello",
+        "round": 9,
+        "weekendStartDate": "2020-09-11",
+        "weekendEndDate": "2020-09-13",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2020-09-12",
+            "localTime": "10:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2020-09-13",
+            "localTime": "10:30",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2020.html"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f3-2021": {
+    "series": "f3",
+    "season": 2021,
+    "calendarSource": "https://www.fia.com/events/fia-formula-3-championship/season-2021/fia-formula-3-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2021_FIA_Formula_3_Championship",
+    "resultRoundIds": {
+      "grand-premio-de-espana": "CAT",
+      "grand-prix-de-france": "LEC",
+      "grosser-preis-von-osterreich": "RBR",
+      "magyar-nagydij": "HUN",
+      "belgium-grand-prix": "SPA",
+      "dutch-grand-prix": "ZAN",
+      "russian-grand-prix": "SOC"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f3:2021:calendar:CAT",
+        "name": "Barcelona",
+        "round": 1,
+        "weekendStartDate": "2021-05-07",
+        "weekendEndDate": "2021-05-09",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2021-05-08",
+            "localTime": "10:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2021-05-08",
+            "localTime": "16:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-3",
+            "date": "2021-05-09",
+            "localTime": "12:05",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2021:calendar:LEC",
+        "name": "Paul Ricard",
+        "round": 2,
+        "weekendStartDate": "2021-06-18",
+        "weekendEndDate": "2021-06-20",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2021-06-19",
+            "localTime": "10:10",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2021-06-19",
+            "localTime": "16:40",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-3",
+            "date": "2021-06-20",
+            "localTime": "11:40",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2021:calendar:RBR",
+        "name": "Spielberg",
+        "round": 3,
+        "weekendStartDate": "2021-07-02",
+        "weekendEndDate": "2021-07-04",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2021-07-03",
+            "localTime": "10:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2021-07-03",
+            "localTime": "17:30",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-3",
+            "date": "2021-07-04",
+            "localTime": "10:15",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2021:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 4,
+        "weekendStartDate": "2021-07-30",
+        "weekendEndDate": "2021-08-01",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2021-07-31",
+            "localTime": "10:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2021-07-31",
+            "localTime": "17:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-3",
+            "date": "2021-08-01",
+            "localTime": "10:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2021:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 5,
+        "weekendStartDate": "2021-08-27",
+        "weekendEndDate": "2021-08-29",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2021-08-28",
+            "localTime": "10:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2021-08-28",
+            "localTime": "17:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-3",
+            "date": "2021-08-29",
+            "localTime": "10:40",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2021:calendar:ZAN",
+        "name": "Zandvoort",
+        "round": 6,
+        "weekendStartDate": "2021-09-03",
+        "weekendEndDate": "2021-09-05",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2021-09-04",
+            "localTime": "10:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-2",
+            "date": "2021-09-04",
+            "localTime": "17:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-3",
+            "date": "2021-09-05",
+            "localTime": "10:45",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2021:calendar:SOC",
+        "name": "Sochi",
+        "round": 7,
+        "weekendStartDate": "2021-09-24",
+        "weekendEndDate": "2021-09-26",
+        "raceSchedule": [
+          {
+            "id": "race-1",
+            "date": "2021-09-24",
+            "localTime": "17:25",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          },
+          {
+            "id": "race-3",
+            "date": "2021-09-26",
+            "localTime": "09:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2021.html"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f3-2022": {
+    "series": "f3",
+    "season": 2022,
+    "calendarSource": "https://www.fia.com/events/fia-formula-3-championship/season-2022/fia-formula-3-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2022_FIA_Formula_3_Championship",
+    "resultRoundIds": {
+      "bahrain-grand-prix": "BHR",
+      "emilia-romagna-grand-prix": "IMO",
+      "spanish-grand-prix": "CAT",
+      "british-grand-prix": "SIL",
+      "austrian-grand-prix": "RBR",
+      "belgian-grand-prix": "SPA",
+      "dutch-grand-prix": "ZAN",
+      "italian-grand-prix": "MNZ"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f3:2022:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2022-03-18",
+        "weekendEndDate": "2022-03-20",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-03-19",
+            "alias": "race-1",
+            "localTime": "12:45",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2022-timetable.79WPJiS4uJQyQqnzMYesrH"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-03-20",
+            "alias": "race-2",
+            "localTime": "11:45",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2022-timetable.79WPJiS4uJQyQqnzMYesrH"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:IMO",
+        "name": "Imola",
+        "round": 2,
+        "weekendStartDate": "2022-04-22",
+        "weekendEndDate": "2022-04-24",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-04-23",
+            "alias": "race-1",
+            "localTime": "10:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-gran-premio-del-made-in-italy-dell-emilia-romagna-2022-timetable.1O4VII9H3AlGDkh1smwIrw"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-04-24",
+            "alias": "race-2",
+            "localTime": "08:50",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-gran-premio-del-made-in-italy-dell-emilia-romagna-2022-timetable.1O4VII9H3AlGDkh1smwIrw"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:CAT",
+        "name": "Barcelona",
+        "round": 3,
+        "weekendStartDate": "2022-05-20",
+        "weekendEndDate": "2022-05-22",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-05-21",
+            "alias": "race-1",
+            "localTime": "11:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-de-espana-2022-timetable.5HQjdKphGzUBJ9jEKX1hHj"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-05-22",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-de-espana-2022-timetable.5HQjdKphGzUBJ9jEKX1hHj"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:SIL",
+        "name": "Silverstone",
+        "round": 4,
+        "weekendStartDate": "2022-07-01",
+        "weekendEndDate": "2022-07-03",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-07-02",
+            "alias": "race-1",
+            "localTime": "09:55",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2022.html"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-07-03",
+            "alias": "race-2",
+            "localTime": "08:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2022.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:RBR",
+        "name": "Spielberg",
+        "round": 5,
+        "weekendStartDate": "2022-07-08",
+        "weekendEndDate": "2022-07-10",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-07-09",
+            "alias": "race-1",
+            "localTime": "10:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2022-timetable.5T7hY7VpxVgzAYWYLLqAhu"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-07-10",
+            "alias": "race-2",
+            "localTime": "08:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2022-timetable.5T7hY7VpxVgzAYWYLLqAhu"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 6,
+        "weekendStartDate": "2022-07-29",
+        "weekendEndDate": "2022-07-31",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-07-30",
+            "alias": "race-1",
+            "localTime": "11:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-magyar-nagydij-2022-timetable.0Xas1hsI73EsCs5L05AGj"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-07-31",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-magyar-nagydij-2022-timetable.0Xas1hsI73EsCs5L05AGj"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 7,
+        "weekendStartDate": "2022-08-26",
+        "weekendEndDate": "2022-08-28",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-08-27",
+            "alias": "race-1",
+            "localTime": "10:35",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2022.html"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-08-28",
+            "alias": "race-2",
+            "localTime": "08:50",
+            "timeSource": "https://www.motorsport-magazin.com/formel3/rennkalender-2022.html"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:ZAN",
+        "name": "Zandvoort",
+        "round": 8,
+        "weekendStartDate": "2022-09-02",
+        "weekendEndDate": "2022-09-04",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-09-03",
+            "alias": "race-1",
+            "localTime": "10:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-heineken-dutch-grand-prix-2022-timetable.5HbmYbC3lSiOofZctwQ6N4"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-09-04",
+            "alias": "race-2",
+            "localTime": "08:45",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-heineken-dutch-grand-prix-2022-timetable.5HbmYbC3lSiOofZctwQ6N4"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2022:calendar:MNZ",
+        "name": "Monza",
+        "round": 9,
+        "weekendStartDate": "2022-09-09",
+        "weekendEndDate": "2022-09-11",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2022-09-10",
+            "alias": "race-1",
+            "localTime": "10:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2022-timetable.1uTTThbZnSfJyB0Suo2LTa"
+          },
+          {
+            "id": "feature-race",
+            "date": "2022-09-11",
+            "alias": "race-2",
+            "localTime": "08:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2022-timetable.1uTTThbZnSfJyB0Suo2LTa"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f3-2023": {
+    "series": "f3",
+    "season": 2023,
+    "calendarSource": "https://www.fia.com/events/fia-formula-3-championship/season-2023/fia-formula-3-0",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2023_FIA_Formula_3_Championship",
+    "resultRoundIds": {
+      "australian-grand-prix": "ALB",
+      "grand-prix-de-monaco": "MON",
+      "spanish-grand-prix": "CAT",
+      "austrian-grand-prix": "RBR",
+      "british-grand-prix": "SIL",
+      "hungarian-grand-prix": "HUN",
+      "belgian-grand-prix": "SPA",
+      "italian-grand-prix": "MNZ"
+    },
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f3:2023:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2023-03-03",
+        "weekendEndDate": "2023-03-05",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-03-04",
+            "alias": "race-1",
+            "localTime": "12:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2023-timetable.4RXJEOwf8LUrMcrad3Kito"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-03-05",
+            "alias": "race-2",
+            "localTime": "11:50",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2023-timetable.4RXJEOwf8LUrMcrad3Kito"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:ALB",
+        "name": "Melbourne",
+        "round": 2,
+        "weekendStartDate": "2023-03-31",
+        "weekendEndDate": "2023-04-02",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-04-01",
+            "alias": "race-1",
+            "localTime": "10:45",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2023-timetable.6opIDXCvL4Cm6ySyIrjjFA"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-04-02",
+            "alias": "race-2",
+            "localTime": "09:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2023-timetable.6opIDXCvL4Cm6ySyIrjjFA"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:IMO",
+        "name": "Imola",
+        "round": 3,
+        "weekendStartDate": "2023-05-19",
+        "weekendEndDate": "2023-05-21",
+        "raceSchedule": [],
+        "status": "cancelled"
+      },
+      {
+        "id": "f3:2023:calendar:MON",
+        "name": "Monaco",
+        "round": 4,
+        "weekendStartDate": "2023-05-25",
+        "weekendEndDate": "2023-05-28",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-05-27",
+            "alias": "race-1",
+            "localTime": "11:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2023-timetable.3J79VLf0D5ygCCceVGeIEA"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-05-28",
+            "alias": "race-2",
+            "localTime": "08:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2023-timetable.3J79VLf0D5ygCCceVGeIEA"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:CAT",
+        "name": "Barcelona",
+        "round": 5,
+        "weekendStartDate": "2023-06-03",
+        "weekendEndDate": "2023-06-04",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-06-03",
+            "alias": "race-1",
+            "localTime": "10:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aws-gran-premio-de-espana-2023-timetable.3IX2h08WxIBOQNafrm2rMD"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-06-04",
+            "alias": "race-2",
+            "localTime": "09:55",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aws-gran-premio-de-espana-2023-timetable.3IX2h08WxIBOQNafrm2rMD"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:RBR",
+        "name": "Spielberg",
+        "round": 6,
+        "weekendStartDate": "2023-06-30",
+        "weekendEndDate": "2023-07-02",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-01",
+            "alias": "race-1",
+            "localTime": "10:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2023-timetable.4C2zdw3sFo0A1RuJwiJwKd"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-02",
+            "alias": "race-2",
+            "localTime": "08:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-grosser-preis-von-osterreich-2023-timetable.4C2zdw3sFo0A1RuJwiJwKd"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:SIL",
+        "name": "Silverstone",
+        "round": 7,
+        "weekendStartDate": "2023-07-07",
+        "weekendEndDate": "2023-07-09",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-08",
+            "alias": "race-1",
+            "localTime": "09:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aramco-british-grand-prix-2023-timetable.2hXvcDwo5YZVpIZJjVKjJ7"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-09",
+            "alias": "race-2",
+            "localTime": "08:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-aramco-british-grand-prix-2023-timetable.2hXvcDwo5YZVpIZJjVKjJ7"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 8,
+        "weekendStartDate": "2023-07-21",
+        "weekendEndDate": "2023-07-23",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-22",
+            "alias": "race-1",
+            "localTime": "09:50",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-hungarian-grand-prix-2023-timetable%20.2qsellWi1HIiETVTeQ9xYj"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-23",
+            "alias": "race-2",
+            "localTime": "08:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-hungarian-grand-prix-2023-timetable%20.2qsellWi1HIiETVTeQ9xYj"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 9,
+        "weekendStartDate": "2023-07-28",
+        "weekendEndDate": "2023-07-30",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-07-29",
+            "alias": "race-1",
+            "localTime": "10:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-belgian-grand-prix-2023-timetable.6uekdQ5WwRAf3wGF8wrTZ0"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-07-30",
+            "alias": "race-2",
+            "localTime": "08:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-belgian-grand-prix-2023-timetable.6uekdQ5WwRAf3wGF8wrTZ0"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2023:calendar:MNZ",
+        "name": "Monza",
+        "round": 10,
+        "weekendStartDate": "2023-09-01",
+        "weekendEndDate": "2023-09-03",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2023-09-02",
+            "alias": "race-1",
+            "localTime": "09:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2023-timetable.3KDv0T9Nh7tRPhgy0esA2w"
+          },
+          {
+            "id": "feature-race",
+            "date": "2023-09-03",
+            "alias": "race-2",
+            "localTime": "08:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2023-timetable.3KDv0T9Nh7tRPhgy0esA2w"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  },
+  "f3-2024": {
+    "series": "f3",
+    "season": 2024,
+    "calendarSource": "https://www.fia.com/news/2024-fia-formula-3-calendar-announced",
+    "sessionDateSource": "https://en.wikipedia.org/wiki/2024_FIA_Formula_3_Championship",
+    "attribution": "赛历：FIA · 单场日期：Wikipedia（CC BY-SA 4.0）",
+    "gap": "本地 FIA 历史赛历",
+    "events": [
+      {
+        "id": "f3:2024:calendar:BHR",
+        "name": "Sakhir",
+        "round": 1,
+        "weekendStartDate": "2024-02-29",
+        "weekendEndDate": "2024-03-02",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-03-01",
+            "alias": "race-1",
+            "localTime": "13:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2024-timetable%20.Ew65oxdOdqxlil2DFngCz"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-03-02",
+            "alias": "race-2",
+            "localTime": "12:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gulf-air-bahrain-grand-prix-2024-timetable%20.Ew65oxdOdqxlil2DFngCz"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:ALB",
+        "name": "Melbourne",
+        "round": 2,
+        "weekendStartDate": "2024-03-22",
+        "weekendEndDate": "2024-03-24",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-03-23",
+            "alias": "race-1",
+            "localTime": "11:15",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2024-timetable.35pSr8fOjnAg44Th7E8bOm"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-03-24",
+            "alias": "race-2",
+            "localTime": "09:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-australian-grand-prix-2024-timetable.35pSr8fOjnAg44Th7E8bOm"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:IMO",
+        "name": "Imola",
+        "round": 3,
+        "weekendStartDate": "2024-05-17",
+        "weekendEndDate": "2024-05-19",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-05-18",
+            "alias": "race-1",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-gran-premio-del-made-in-italy-e-dell-emilia-romagna-2024-timetable.7mNxcavf4QF6vO1sMXEEaR"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-05-19",
+            "alias": "race-2",
+            "localTime": "08:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-gran-premio-del-made-in-italy-e-dell-emilia-romagna-2024-timetable.7mNxcavf4QF6vO1sMXEEaR"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:MON",
+        "name": "Monaco",
+        "round": 4,
+        "weekendStartDate": "2024-05-23",
+        "weekendEndDate": "2024-05-26",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-05-25",
+            "alias": "race-1",
+            "localTime": "10:45",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2024-timetable.1PI8VPw9as2RsEPEJDKTZk"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-05-26",
+            "alias": "race-2",
+            "localTime": "08:00",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-grand-prix-de-monaco-2024-timetable.1PI8VPw9as2RsEPEJDKTZk"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:CAT",
+        "name": "Barcelona",
+        "round": 5,
+        "weekendStartDate": "2024-06-21",
+        "weekendEndDate": "2024-06-23",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-06-22",
+            "alias": "race-1",
+            "localTime": "10:40",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gran-premio-de-espana-2024-timetable.SXWFJ3pwRxyPInRQwvcP0"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-06-23",
+            "alias": "race-2",
+            "localTime": "10:05",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-gran-premio-de-espana-2024-timetable.SXWFJ3pwRxyPInRQwvcP0"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:RBR",
+        "name": "Spielberg",
+        "round": 6,
+        "weekendStartDate": "2024-06-28",
+        "weekendEndDate": "2024-06-30",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-06-29",
+            "alias": "race-1",
+            "localTime": "09:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-austrian-grand-prix-2024-timetable.5ggVj1XYluynrAKZl4349f"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-06-30",
+            "alias": "race-2",
+            "localTime": "08:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-austrian-grand-prix-2024-timetable.5ggVj1XYluynrAKZl4349f"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:SIL",
+        "name": "Silverstone",
+        "round": 7,
+        "weekendStartDate": "2024-07-05",
+        "weekendEndDate": "2024-07-07",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-07-06",
+            "alias": "race-1",
+            "localTime": "18:10",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-british-grand-prix-2024-timetable.58AO5ScjIPWzN1OQ4Gpb9H"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-07-07",
+            "alias": "race-2",
+            "localTime": "08:20",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-british-grand-prix-2024-timetable.58AO5ScjIPWzN1OQ4Gpb9H"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:HUN",
+        "name": "Hungaroring",
+        "round": 8,
+        "weekendStartDate": "2024-07-19",
+        "weekendEndDate": "2024-07-21",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-07-20",
+            "alias": "race-1",
+            "localTime": "09:50",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-hungarian-grand-prix-2024-timetable.1HuvzAhlHRZCREjUd3plbk"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-07-21",
+            "alias": "race-2",
+            "localTime": "08:25",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-hungarian-grand-prix-2024-timetable.1HuvzAhlHRZCREjUd3plbk"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:SPA",
+        "name": "Spa-Francorchamps",
+        "round": 9,
+        "weekendStartDate": "2024-07-26",
+        "weekendEndDate": "2024-07-28",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-07-27",
+            "alias": "race-1",
+            "localTime": "09:50",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-belgian-grand-prix-2024-timetable.1SyeZlYmiJMaWlzyJa3JK4"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-07-28",
+            "alias": "race-2",
+            "localTime": "08:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-rolex-belgian-grand-prix-2024-timetable.1SyeZlYmiJMaWlzyJa3JK4"
+          }
+        ],
+        "status": "completed"
+      },
+      {
+        "id": "f3:2024:calendar:MNZ",
+        "name": "Monza",
+        "round": 10,
+        "weekendStartDate": "2024-08-30",
+        "weekendEndDate": "2024-09-01",
+        "raceSchedule": [
+          {
+            "id": "sprint-race",
+            "date": "2024-08-31",
+            "alias": "race-1",
+            "localTime": "09:30",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2024-timetable.5XLSRdvoUQW3mfdqE64M2l"
+          },
+          {
+            "id": "feature-race",
+            "date": "2024-09-01",
+            "alias": "race-2",
+            "localTime": "08:35",
+            "timeSource": "https://www.formula1.com/en/latest/article/formula-1-pirelli-gran-premio-ditalia-2024-timetable.5XLSRdvoUQW3mfdqE64M2l"
+          }
+        ],
+        "status": "completed"
+      }
+    ]
+  }
+}

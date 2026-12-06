@@ -1,0 +1,44 @@
+{
+  "head": {"vars": ["race", "raceLabel", "date", "winnerLabel", "circuitLabel", "classLabel"]},
+  "results": {
+    "bindings": [
+      {
+        "race": {"type": "uri", "value": "http://www.wikidata.org/entity/Q100"},
+        "raceLabel": {"type": "literal", "value": "Sample Mexico City ePrix"},
+        "date": {"type": "literal", "value": "2024-01-13T00:00:00Z"},
+        "winnerLabel": {"type": "literal", "value": "Alex Example"},
+        "circuitLabel": {"type": "literal", "value": "Sample Street Circuit"}
+      },
+      {
+        "race": {"type": "uri", "value": "http://www.wikidata.org/entity/Q200"},
+        "raceLabel": {"type": "literal", "value": "Sample 6 Hours"},
+        "date": {"type": "literal", "value": "2024-05-11T00:00:00Z"},
+        "winnerLabel": {"type": "literal", "value": "Crew One"},
+        "classLabel": {"type": "literal", "value": "Hypercar"},
+        "circuitLabel": {"type": "literal", "value": "Sample Endurance Circuit"}
+      },
+      {
+        "race": {"type": "uri", "value": "http://www.wikidata.org/entity/Q200"},
+        "raceLabel": {"type": "literal", "value": "Sample 6 Hours"},
+        "date": {"type": "literal", "value": "2024-05-11T00:00:00Z"},
+        "winnerLabel": {"type": "literal", "value": "Crew Two"},
+        "classLabel": {"type": "literal", "value": "Hypercar"},
+        "circuitLabel": {"type": "literal", "value": "Sample Endurance Circuit"}
+      },
+      {
+        "race": {"type": "uri", "value": "http://www.wikidata.org/entity/Q200"},
+        "raceLabel": {"type": "literal", "value": "Sample 6 Hours"},
+        "date": {"type": "literal", "value": "2024-05-11T00:00:00Z"},
+        "winnerLabel": {"type": "literal", "value": "GT Crew"},
+        "classLabel": {"type": "literal", "value": "LMGT3"},
+        "circuitLabel": {"type": "literal", "value": "Sample Endurance Circuit"}
+      },
+      {
+        "race": {"type": "uri", "value": "http://www.wikidata.org/entity/Q300"},
+        "raceLabel": {"type": "literal", "value": "Sample Future 500"},
+        "date": {"type": "literal", "value": "2027-05-24T00:00:00Z"},
+        "circuitLabel": {"type": "literal", "value": "Sample Oval"}
+      }
+    ]
+  }
+}

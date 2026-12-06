@@ -1,0 +1,18 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "赛车赛季与桌面服务卡片" },
+    { "name": "EntryAbility_desc", "value": "赛程、积分和你的赛车桌面" },
+    { "name": "EntryAbility_label", "value": "GridWalk" },
+    { "name": "form_ability_desc", "value": "比赛周时间、下一站、车手和车队积分服务卡片" },
+    { "name": "form_fusion_name", "value": "融合卡片" },
+    { "name": "form_fusion_desc", "value": "关注赛事的比赛周末时间表" },
+    { "name": "form_sessions_name", "value": "比赛周时间" },
+    { "name": "form_sessions_desc", "value": "所选系列下一比赛周末的已公布场次及时间，2×2" },
+    { "name": "form_race_name", "value": "下一站" },
+    { "name": "form_race_desc", "value": "分站完整周末场次时间与正赛倒计时" },
+    { "name": "form_driver_name", "value": "车手积分" },
+    { "name": "form_driver_desc", "value": "关注车手的排名与积分" },
+    { "name": "form_team_name", "value": "车队积分" },
+    { "name": "form_team_desc", "value": "关注车队或制造商的排名与积分" }
+  ]
+}

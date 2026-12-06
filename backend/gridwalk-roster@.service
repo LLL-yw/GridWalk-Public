@@ -1,0 +1,16 @@
+[Unit]
+Description=Refresh the official GridWalk %i driver directory and portraits
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=gridwalk
+Group=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+ExecStart=/opt/gridwalk-backend/.venv/bin/python junior_roster.py %i
+StateDirectory=gridwalk-cache
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+TimeoutStartSec=4min

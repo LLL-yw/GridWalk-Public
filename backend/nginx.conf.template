@@ -1,0 +1,58 @@
+# Install only AFTER filing and trusted certificate provisioning.
+# Replace YOUR_API_DOMAIN and certificate paths before nginx -t.
+# Include this file from nginx's http context (e.g. sites-enabled).
+limit_req_zone $binary_remote_addr zone=gridwalk_api:10m rate=10r/s;
+limit_conn_zone $binary_remote_addr zone=gridwalk_connections:10m;
+map "$request_method:$uri" $gridwalk_method_allowed {
+    default 0;
+    ~^(GET|HEAD):/(ergast/f1|history|series|junior)/ 1;
+    ~^(GET|HEAD):/rosters/f[23]/[0-9][0-9][0-9][0-9]\.json$ 1;
+    ~^POST:/updates/ 1;
+}
+
+server {
+    listen 80 default_server;
+    listen 443 ssl default_server;
+    server_name _;
+    ssl_reject_handshake on;
+    return 404;
+}
+
+server {
+    listen 80;
+    server_name YOUR_API_DOMAIN;
+    location ^~ /.well-known/acme-challenge/ { root /var/www/gridwalk-acme; try_files $uri =404; }
+    location / { return 308 https://YOUR_API_DOMAIN$request_uri; }
+}
+
+server {
+    listen 443 ssl;
+    server_name YOUR_API_DOMAIN;
+    ssl_certificate /etc/letsencrypt/live/YOUR_API_DOMAIN/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/YOUR_API_DOMAIN/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    server_tokens off;
+    client_max_body_size 64k;
+    client_header_timeout 10s;
+    client_body_timeout 10s;
+    keepalive_timeout 30s;
+    limit_req_status 429;
+    limit_conn_status 429;
+
+    gzip on;
+    gzip_types application/json;
+    gzip_vary on;
+    access_log off;
+    location = /healthz { return 404; }
+    location / {
+        if ($gridwalk_method_allowed = 0) { return 405; }
+        limit_req zone=gridwalk_api burst=30 nodelay;
+        limit_conn gridwalk_connections 10;
+        proxy_pass http://127.0.0.1:8787;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_connect_timeout 3s;
+        proxy_read_timeout 35s;
+    }
+}

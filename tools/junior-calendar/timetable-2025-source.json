@@ -1,0 +1,1073 @@
+{
+  "verifiedAt": "2026-11-06",
+  "review": "All selected rows and dates from 43 PDF pages visually checked using native raster crops; 18 source documents. Historical published plans, not actual race starts.",
+  "documents": [
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v3_-_updated_-_melbourne_2025.pdf",
+      "sha256": "99f7c0caf1d2cad15ef4beac1d80de31405f51dbcb6ed8337a86e080fdaaf603",
+      "title": "Doc 6 - Timetable V3 - UPDATED - Melbourne 2025 Published on 13.03.25 03:27 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v5_-_updated.pdf",
+      "sha256": "50baa0c88674529bf527a2120e902a2bd4741ec56470755d8b41efbf39beee7a",
+      "title": "Doc 26 - Timetable V5 - UPDATED Published on 14.03.25 23:06 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+      "sha256": "838ca8018cc7119de20e2bce2407dfd358939f35727b14c9b0e5469267aefec5",
+      "title": "Doc 20 - Timetable V4 - update for Friday night only Published on 11.04.25 18:23 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_jeddah_event_-_timetable_v5.pdf",
+      "sha256": "1706aa09daeecd1708f242cbabce9f3f8102d91c35d8fe69ec769a251f0c7795",
+      "title": "Doc 25 - Timetable V5 Published on 18.04.25 19:01 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+      "sha256": "0a5a7ecc14cec30c683a3d91dadaa994c2e330321b8b0d1e8559df4bb5a5e6bd",
+      "title": "Doc 1 - VISA - F3 Imola Event 2025 Published on 15.05.25 15:19 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+      "sha256": "9dd90ea42854d0073c453968194ff85dadbb2c2f1916372750a59e2311dccb10",
+      "title": "Doc 1 - VISA - F3 Monaco 2025 Published on 05.03.26 12:08 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+      "sha256": "68baf6890dcf33d158a40dc0c6f8e7e6447da6911ef62214a14e9b8b56b1f3bf",
+      "title": "Doc 4 - VISA - F3 Barcelona Event 2025 Published on 29.05.25 15:49 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+      "sha256": "71fd0cd2928360403dd475b4a9a0674843f327bae2d2649c4a118b3fa8b546ca",
+      "title": "Doc 2 - Timetable V3 Published on 26.06.25 12:57 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v4_-_silverstone.pdf",
+      "sha256": "5b9b9b475ba51fcec89a28bfc74cd71c3194da79cbde239400f40fc214b7f44f",
+      "title": "Doc 8 - Timetable V4 - Silverstone Published on 04.07.25 09:36 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v5_-_silverstone_2025.pdf",
+      "sha256": "10fb96b6ddf49b71391d1bd4d93a5bbd5c18c16eef96ef4d53464b379f8b4d0b",
+      "title": "Doc 31 - Timetable V5 - Silverstone 2025 Published on 04.07.25 19:11 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+      "sha256": "f816339ba1a1985c2567dc7e61e44ed1a2674c68897667ec3f816b78bad2905b",
+      "title": "Doc 13 - Timetable V5 - Spa Francorchamps 2025 Published on 25.07.25 11:47 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf",
+      "sha256": "6010b2696041c76adf1695e2e5297110799d23388088858603ece98005adc056",
+      "title": "Doc 1 - VISA - F3 Budapest 2025 Published on 31.07.25 11:38 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_timetable_v3_-_budapest_2025.pdf",
+      "sha256": "a82292223f90fc75059d2b618973bd4c765c5d5f41adc6616c311aaa9791a078",
+      "title": "Doc 69 - Timetable V3 - Budapest 2025 Published on 02.08.25 17:58 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v2_-_monza_2025.pdf",
+      "sha256": "0160de5cd596bae23609cbe5411b887e6d1be0354a9035673d48e18c36c94d6c",
+      "title": "Doc 9 - Timetable V2 - Monza 2025 Published on 04.09.25 19:08 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v3_-_monza_2025.pdf",
+      "sha256": "7e3c383a149053c6bf8c698d0da71dd3665fbe49c6359edab5cb4e35818cdaeb",
+      "title": "Doc 28 - Timetable V3 - Monza 2025 Published on 05.09.25 18:44 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_baku_event_-_timetable_v4_-_baku.pdf",
+      "sha256": "face87b7375fe4f15a5ba1e1e5b89361fe2fa52df344e4392bf44331082cb568",
+      "title": "Doc 26 - Timetable V4 - Baku Published on 19.09.25 15:45 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_lusail_event_-_visa_-_f2_qatar_2025.pdf",
+      "sha256": "2e9bf943c4a7d2c596ef21df36e80d9c9dcb8a9952be8d21910b73de94f0df98",
+      "title": "Doc 2 - VISA - F2 Qatar 2025 Published on 27.11.25 10:34 CET"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2025_yas_marina_event_-_visa_updated_to_v2-_r14_f2_yas_marina.pdf",
+      "sha256": "becfc65b3873cacfce16ea1cb894ae0d91c0909aedf8ee5ca204413568b698ad",
+      "title": "Doc 33 - VISA UPDATED TO V2- R14 F2 Yas Marina Published on 05.12.25 16:42 CET"
+    }
+  ],
+  "rounds": [
+    {
+      "id": "f2-2025-melbourne",
+      "timeZone": "Australia/Melbourne",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Grand%20Prix%20of%20Australia",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-03-14T10:00:00",
+          "startAtUtc": "2025-03-13T23:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v3_-_updated_-_melbourne_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-03-14T17:30:00",
+          "startAtUtc": "2025-03-14T06:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v3_-_updated_-_melbourne_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-03-15T14:15:00",
+          "startAtUtc": "2025-03-15T03:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v5_-_updated.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-03-16T11:30:00",
+          "startAtUtc": "2025-03-16T00:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v5_-_updated.pdf",
+          "sourcePage": 4
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-sakhir",
+      "timeZone": "Asia/Bahrain",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Sakhir",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-04-11T12:05:00",
+          "startAtUtc": "2025-04-11T09:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-04-11T16:55:00",
+          "startAtUtc": "2025-04-11T13:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-04-12T17:15:00",
+          "startAtUtc": "2025-04-12T14:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-04-13T14:25:00",
+          "startAtUtc": "2025-04-13T11:25:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 5
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-jeddah",
+      "timeZone": "Asia/Riyadh",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Jeddah",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-04-18T12:45:00",
+          "startAtUtc": "2025-04-18T09:45:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_jeddah_event_-_timetable_v5.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-04-18T18:00:00",
+          "startAtUtc": "2025-04-18T15:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_jeddah_event_-_timetable_v5.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-04-19T18:15:00",
+          "startAtUtc": "2025-04-19T15:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_jeddah_event_-_timetable_v5.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-04-20T16:25:00",
+          "startAtUtc": "2025-04-20T13:25:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_jeddah_event_-_timetable_v5.pdf",
+          "sourcePage": 6
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-imola",
+      "timeZone": "Europe/Rome",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Imola",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-05-16T11:05:00",
+          "startAtUtc": "2025-05-16T09:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-05-16T16:00:00",
+          "startAtUtc": "2025-05-16T14:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-05-17T14:15:00",
+          "startAtUtc": "2025-05-17T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-05-18T10:00:00",
+          "startAtUtc": "2025-05-18T08:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 10
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-monte-carlo",
+      "timeZone": "Europe/Monaco",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Monte-Carlo",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-05-22T15:00:00",
+          "startAtUtc": "2025-05-22T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "qualifying-a",
+          "label": "排位赛 A 组",
+          "local": "2025-05-23T15:10:00",
+          "startAtUtc": "2025-05-23T13:10:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "qualifying-b",
+          "label": "排位赛 B 组",
+          "local": "2025-05-23T15:34:00",
+          "startAtUtc": "2025-05-23T13:34:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-05-24T14:15:00",
+          "startAtUtc": "2025-05-24T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-05-25T09:40:00",
+          "startAtUtc": "2025-05-25T07:40:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 11
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-barcelona",
+      "timeZone": "Europe/Madrid",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Barcelona",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-05-30T11:05:00",
+          "startAtUtc": "2025-05-30T09:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-05-30T15:55:00",
+          "startAtUtc": "2025-05-30T13:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-05-31T14:15:00",
+          "startAtUtc": "2025-05-31T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-06-01T10:00:00",
+          "startAtUtc": "2025-06-01T08:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 14
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-spielberg",
+      "timeZone": "Europe/Vienna",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Spielberg",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-06-27T11:05:00",
+          "startAtUtc": "2025-06-27T09:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-06-27T15:55:00",
+          "startAtUtc": "2025-06-27T13:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-06-28T14:15:00",
+          "startAtUtc": "2025-06-28T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-06-29T10:00:00",
+          "startAtUtc": "2025-06-29T08:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 6
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-silverstone",
+      "timeZone": "Europe/London",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Silverstone",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-07-04T10:00:00",
+          "startAtUtc": "2025-07-04T09:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v4_-_silverstone.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-07-04T14:55:00",
+          "startAtUtc": "2025-07-04T13:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v4_-_silverstone.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-07-05T13:15:00",
+          "startAtUtc": "2025-07-05T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v5_-_silverstone_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-07-06T11:05:00",
+          "startAtUtc": "2025-07-06T10:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v5_-_silverstone_2025.pdf",
+          "sourcePage": 3
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-spa-francorchamps",
+      "timeZone": "Europe/Brussels",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Spa-Francorchamps",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-07-25T10:10:00",
+          "startAtUtc": "2025-07-25T08:10:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-07-25T15:00:00",
+          "startAtUtc": "2025-07-25T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-07-26T13:45:00",
+          "startAtUtc": "2025-07-26T11:45:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-07-27T10:00:00",
+          "startAtUtc": "2025-07-27T08:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 5
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-budapest",
+      "timeZone": "Europe/Budapest",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Budapest",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-08-01T11:05:00",
+          "startAtUtc": "2025-08-01T09:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-08-01T15:55:00",
+          "startAtUtc": "2025-08-01T13:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-08-02T14:15:00",
+          "startAtUtc": "2025-08-02T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-08-03T10:00:00",
+          "startAtUtc": "2025-08-03T08:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_timetable_v3_-_budapest_2025.pdf",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-monza",
+      "timeZone": "Europe/Rome",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Monza",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-09-05T11:00:00",
+          "startAtUtc": "2025-09-05T09:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v2_-_monza_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-09-05T15:55:00",
+          "startAtUtc": "2025-09-05T13:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v2_-_monza_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-09-06T14:15:00",
+          "startAtUtc": "2025-09-06T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v3_-_monza_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-09-07T09:45:00",
+          "startAtUtc": "2025-09-07T07:45:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v3_-_monza_2025.pdf",
+          "sourcePage": 3
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-baku",
+      "timeZone": "Asia/Baku",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Baku",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-09-19T10:00:00",
+          "startAtUtc": "2025-09-19T06:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_baku_event_-_timetable_v4_-_baku.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-09-19T14:00:00",
+          "startAtUtc": "2025-09-19T10:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_baku_event_-_timetable_v4_-_baku.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-09-20T14:15:00",
+          "startAtUtc": "2025-09-20T10:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_baku_event_-_timetable_v4_-_baku.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-09-21T11:00:00",
+          "startAtUtc": "2025-09-21T07:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_baku_event_-_timetable_v4_-_baku.pdf",
+          "sourcePage": 4
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-lusail",
+      "timeZone": "Asia/Qatar",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Lusail",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-11-28T14:05:00",
+          "startAtUtc": "2025-11-28T11:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_lusail_event_-_visa_-_f2_qatar_2025.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-11-28T19:10:00",
+          "startAtUtc": "2025-11-28T16:10:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_lusail_event_-_visa_-_f2_qatar_2025.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-11-29T19:20:00",
+          "startAtUtc": "2025-11-29T16:20:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_lusail_event_-_visa_-_f2_qatar_2025.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-11-30T15:00:00",
+          "startAtUtc": "2025-11-30T12:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_lusail_event_-_visa_-_f2_qatar_2025.pdf",
+          "sourcePage": 8
+        }
+      ]
+    },
+    {
+      "id": "f2-2025-yas-marina",
+      "timeZone": "Asia/Dubai",
+      "sourceUrl": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071/event/Yas%20Marina",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-12-05T11:05:00",
+          "startAtUtc": "2025-12-05T07:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_yas_marina_event_-_visa_updated_to_v2-_r14_f2_yas_marina.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-12-05T15:00:00",
+          "startAtUtc": "2025-12-05T11:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_yas_marina_event_-_visa_updated_to_v2-_r14_f2_yas_marina.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-12-06T16:15:00",
+          "startAtUtc": "2025-12-06T12:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_yas_marina_event_-_visa_updated_to_v2-_r14_f2_yas_marina.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-12-07T13:15:00",
+          "startAtUtc": "2025-12-07T09:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_yas_marina_event_-_visa_updated_to_v2-_r14_f2_yas_marina.pdf",
+          "sourcePage": 12
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-melbourne",
+      "timeZone": "Australia/Melbourne",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Grand%20Prix%20of%20Australia",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-03-14T08:50:00",
+          "startAtUtc": "2025-03-13T21:50:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v3_-_updated_-_melbourne_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-03-14T14:00:00",
+          "startAtUtc": "2025-03-14T03:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v3_-_updated_-_melbourne_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-03-15T11:15:00",
+          "startAtUtc": "2025-03-15T00:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v5_-_updated.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-03-16T09:00:00",
+          "startAtUtc": "2025-03-15T22:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v5_-_updated.pdf",
+          "sourcePage": 4
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-sakhir",
+      "timeZone": "Asia/Bahrain",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Sakhir",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-04-11T10:55:00",
+          "startAtUtc": "2025-04-11T07:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-04-11T16:00:00",
+          "startAtUtc": "2025-04-11T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-04-12T13:15:00",
+          "startAtUtc": "2025-04-12T10:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-04-13T12:55:00",
+          "startAtUtc": "2025-04-13T09:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf",
+          "sourcePage": 5
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-imola",
+      "timeZone": "Europe/Rome",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Imola",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-05-16T09:55:00",
+          "startAtUtc": "2025-05-16T07:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-05-16T15:05:00",
+          "startAtUtc": "2025-05-16T13:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-05-17T10:05:00",
+          "startAtUtc": "2025-05-17T08:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-05-18T08:30:00",
+          "startAtUtc": "2025-05-18T06:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf",
+          "sourcePage": 10
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-monte-carlo",
+      "timeZone": "Europe/Monaco",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Monte-Carlo",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-05-22T13:10:00",
+          "startAtUtc": "2025-05-22T11:10:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "qualifying-a",
+          "label": "排位赛 A 组",
+          "local": "2025-05-23T11:05:00",
+          "startAtUtc": "2025-05-23T09:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "qualifying-b",
+          "label": "排位赛 B 组",
+          "local": "2025-05-23T11:29:00",
+          "startAtUtc": "2025-05-23T09:29:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-05-24T10:45:00",
+          "startAtUtc": "2025-05-24T08:45:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-05-25T08:00:00",
+          "startAtUtc": "2025-05-25T06:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monaco_event_-_visa_-_f3_monaco_2025.pdf",
+          "sourcePage": 11
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-barcelona",
+      "timeZone": "Europe/Madrid",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Barcelona",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-05-30T09:55:00",
+          "startAtUtc": "2025-05-30T07:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-05-30T15:00:00",
+          "startAtUtc": "2025-05-30T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-05-31T10:05:00",
+          "startAtUtc": "2025-05-31T08:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-06-01T08:30:00",
+          "startAtUtc": "2025-06-01T06:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf",
+          "sourcePage": 14
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-spielberg",
+      "timeZone": "Europe/Vienna",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Spielberg",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-06-27T09:55:00",
+          "startAtUtc": "2025-06-27T07:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-06-27T15:00:00",
+          "startAtUtc": "2025-06-27T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-06-28T10:05:00",
+          "startAtUtc": "2025-06-28T08:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-06-29T08:30:00",
+          "startAtUtc": "2025-06-29T06:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf",
+          "sourcePage": 6
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-silverstone",
+      "timeZone": "Europe/London",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Silverstone",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-07-04T08:45:00",
+          "startAtUtc": "2025-07-04T07:45:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v4_-_silverstone.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-07-04T14:00:00",
+          "startAtUtc": "2025-07-04T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v4_-_silverstone.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-07-05T09:15:00",
+          "startAtUtc": "2025-07-05T08:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v5_-_silverstone_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-07-06T09:30:00",
+          "startAtUtc": "2025-07-06T08:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v5_-_silverstone_2025.pdf",
+          "sourcePage": 3
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-spa-francorchamps",
+      "timeZone": "Europe/Brussels",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Spa-Francorchamps",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-07-25T14:00:00",
+          "startAtUtc": "2025-07-25T12:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-07-25T19:10:00",
+          "startAtUtc": "2025-07-25T17:10:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-07-26T09:15:00",
+          "startAtUtc": "2025-07-26T07:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-07-27T08:30:00",
+          "startAtUtc": "2025-07-27T06:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf",
+          "sourcePage": 5
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-budapest",
+      "timeZone": "Europe/Budapest",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Budapest",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-08-01T09:55:00",
+          "startAtUtc": "2025-08-01T07:55:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "qualifying",
+          "label": "排位赛",
+          "local": "2025-08-01T15:00:00",
+          "startAtUtc": "2025-08-01T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-08-02T10:05:00",
+          "startAtUtc": "2025-08-02T08:05:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-08-03T08:30:00",
+          "startAtUtc": "2025-08-03T06:30:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_budapest_event_-_timetable_v3_-_budapest_2025.pdf",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "id": "f3-2025-monza",
+      "timeZone": "Europe/Rome",
+      "sourceUrl": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071/event/Monza",
+      "sessions": [
+        {
+          "id": "practice",
+          "label": "练习赛",
+          "local": "2025-09-05T09:35:00",
+          "startAtUtc": "2025-09-05T07:35:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v2_-_monza_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying-a",
+          "label": "排位赛 A 组",
+          "local": "2025-09-05T15:00:00",
+          "startAtUtc": "2025-09-05T13:00:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v2_-_monza_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "qualifying-b",
+          "label": "排位赛 B 组",
+          "local": "2025-09-05T15:20:00",
+          "startAtUtc": "2025-09-05T13:20:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v2_-_monza_2025.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "sprint-race",
+          "label": "冲刺赛",
+          "local": "2025-09-06T09:15:00",
+          "startAtUtc": "2025-09-06T07:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v3_-_monza_2025.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "feature-race",
+          "label": "主赛",
+          "local": "2025-09-07T08:15:00",
+          "startAtUtc": "2025-09-07T06:15:00.000Z",
+          "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v3_-_monza_2025.pdf",
+          "sourcePage": 3
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "roundId": "f2-2025-melbourne",
+      "sessionId": "feature-race",
+      "cancelled": true,
+      "note": "赛事已取消，保留原计划时间",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_decision_-_race_2_-_cancellation.pdf"
+    },
+    {
+      "roundId": "f3-2025-spa-francorchamps",
+      "sessionId": "feature-race",
+      "note": "红旗后未恢复，未分配比赛积分",
+      "sourceUrl": "https://www.fiaformula3.com/en/latest/article/feature-race-benavides-heads-field-after-red-flag-stoppage-in-spa.uBnjAtUFq4tBRskDnLRIx"
+    }
+  ]
+}

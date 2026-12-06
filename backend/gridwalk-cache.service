@@ -1,0 +1,25 @@
+[Unit]
+Description=GridWalk private cache API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=gridwalk
+Group=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+Environment=GRIDWALK_DATA=/var/lib/gridwalk-cache
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStartPre=/opt/gridwalk-backend/.venv/bin/python cache_database.py
+ExecStart=/opt/gridwalk-backend/.venv/bin/gunicorn --bind 127.0.0.1:8787 --workers 1 --threads 4 --timeout 30 --access-logfile - --error-logfile - cache_service:application
+Restart=on-failure
+RestartSec=5
+StateDirectory=gridwalk-cache
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

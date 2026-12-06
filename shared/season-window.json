@@ -1,0 +1,26 @@
+{
+  "upperOffset": 1,
+  "series": {
+    "F1": { "first": 1950, "name": "FIA Formula 1 World Championship" },
+    "F2": {
+      "first": 2017,
+      "name": "FIA Formula 2",
+      "unsupportedPredecessor": {
+        "name": "GP2",
+        "first": 2005,
+        "last": 2016,
+        "reason": "The junior site and cache only cover FIA Formula 2, not GP2."
+      }
+    },
+    "F3": {
+      "first": 2019,
+      "name": "FIA Formula 3",
+      "unsupportedPredecessor": {
+        "name": "GP3",
+        "first": 2010,
+        "last": 2018,
+        "reason": "The junior site and cache only cover FIA Formula 3, not GP3."
+      }
+    }
+  }
+}

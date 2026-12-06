@@ -1,0 +1,22 @@
+[Unit]
+Description=Schedule GridWalk bulletin collectors from their SQLite checkpoints
+After=network-online.target
+
+[Service]
+User=gridwalk
+Group=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+Environment=GRIDWALK_DATA=/var/lib/gridwalk-cache
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/gridwalk-backend/.venv/bin/python session_dispatch.py
+Restart=always
+RestartSec=3s
+StateDirectory=gridwalk-cache
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

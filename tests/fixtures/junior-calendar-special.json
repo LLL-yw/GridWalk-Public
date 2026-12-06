@@ -1,0 +1,185 @@
+[
+  {
+    "id": "f2-2026-monte-carlo",
+    "sourceUrl": "https://www.fiaformula2.com/en/racing/2026/monte-carlo",
+    "capturedAt": "2026-11-05",
+    "startDate": "2026-06-05",
+    "endDate": "2026-06-07",
+    "events": [
+      {
+        "startDate": "2026-06-04T13:00:00.000Z"
+      },
+      {
+        "startDate": "2026-06-05T13:10:00.000Z"
+      },
+      {
+        "startDate": "2026-06-05T13:34:00.000Z"
+      },
+      {
+        "startDate": "2026-06-06T12:15:00.000Z"
+      },
+      {
+        "startDate": "2026-06-07T07:25:00.000Z"
+      }
+    ],
+    "sessions": [
+      {
+        "session": "Practice 0",
+        "shortName": "Practice",
+        "startTime": "2026-06-04T15:00:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Qualifying 1",
+        "shortName": "Qualifying A",
+        "startTime": "2026-06-05T15:10:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Qualifying 2",
+        "shortName": "Qualifying B",
+        "startTime": "2026-06-05T15:34:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Race 1",
+        "shortName": "Sprint Race",
+        "startTime": "2026-06-06T14:15:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Race 2",
+        "shortName": "Feature Race",
+        "startTime": "2026-06-07T09:25:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      }
+    ]
+  },
+  {
+    "id": "f3-2026-monte-carlo",
+    "sourceUrl": "https://www.fiaformula3.com/en/racing/2026/monte-carlo",
+    "capturedAt": "2026-11-05",
+    "startDate": "2026-06-05",
+    "endDate": "2026-06-07",
+    "events": [
+      {
+        "startDate": "2026-06-04T11:25:00.000Z"
+      },
+      {
+        "startDate": "2026-06-05T09:05:00.000Z"
+      },
+      {
+        "startDate": "2026-06-05T09:29:00.000Z"
+      },
+      {
+        "startDate": "2026-06-06T08:45:00.000Z"
+      },
+      {
+        "startDate": "2026-06-07T05:45:00.000Z"
+      }
+    ],
+    "sessions": [
+      {
+        "session": "Practice 0",
+        "shortName": "Practice",
+        "startTime": "2026-06-04T13:25:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Qualifying 1",
+        "shortName": "Qualifying A",
+        "startTime": "2026-06-05T11:05:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Qualifying 2",
+        "shortName": "Qualifying B",
+        "startTime": "2026-06-05T11:29:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Race 1",
+        "shortName": "Sprint Race",
+        "startTime": "2026-06-06T10:45:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      },
+      {
+        "session": "Race 2",
+        "shortName": "Feature Race",
+        "startTime": "2026-06-07T07:45:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Monaco"
+      }
+    ]
+  },
+  {
+    "id": "f3-2026-monza",
+    "sourceUrl": "https://www.fiaformula3.com/en/racing/2026/monza",
+    "capturedAt": "2026-11-05",
+    "startDate": "2026-09-04",
+    "endDate": "2026-09-06",
+    "events": [
+      {
+        "startDate": "2026-09-04T06:35:00.000Z"
+      },
+      {
+        "startDate": "2026-09-04T12:00:00.000Z"
+      },
+      {
+        "startDate": "2026-09-04T12:20:00.000Z"
+      },
+      {
+        "startDate": "2026-09-05T07:30:00.000Z"
+      },
+      {
+        "startDate": "2026-09-06T06:15:00.000Z"
+      }
+    ],
+    "sessions": [
+      {
+        "session": "Practice 0",
+        "shortName": "Practice",
+        "startTime": "2026-09-04T08:35:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Rome"
+      },
+      {
+        "session": "Qualifying 1",
+        "shortName": "Group A - Qualifying",
+        "startTime": "2026-09-04T14:00:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Rome"
+      },
+      {
+        "session": "Qualifying 2",
+        "shortName": "Group B - Qualifying",
+        "startTime": "2026-09-04T14:20:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Rome"
+      },
+      {
+        "session": "Race 1",
+        "shortName": "Sprint Race",
+        "startTime": "2026-09-05T09:30:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Rome"
+      },
+      {
+        "session": "Race 2",
+        "shortName": "Feature Race",
+        "startTime": "2026-09-06T08:15:00",
+        "gmtOffset": "+02:00",
+        "timezone": "Europe/Rome"
+      }
+    ]
+  }
+]

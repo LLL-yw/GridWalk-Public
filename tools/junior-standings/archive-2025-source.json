@@ -1,0 +1,745 @@
+{
+  "verifiedAt": "2026-11-06",
+  "documents": [
+    {
+      "series": "F2",
+      "kind": "drivers",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f2_r2_timing_driverschampionship_v01.pdf",
+      "sha256": "5a2911ddc38cc9d6293dfa03715af9aec3a3c8af6048c634cdf0c7a829bcde7f",
+      "rows": 27
+    },
+    {
+      "series": "F2",
+      "kind": "teams",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f2_r2_timing_teamschampionship_v01.pdf",
+      "sha256": "ab0b1b1fd9e8293d8746525b19eed4aa85d3c4939bfcecd74cb6ce2e326135cf",
+      "rows": 11
+    },
+    {
+      "series": "F3",
+      "kind": "drivers",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_driver_championship_-_monza_2025.pdf",
+      "sha256": "eb4fb5786a3978adf5a7b6419cde0de38ca33bb062ca54a8ecf63ba92dd03404",
+      "rows": 37
+    },
+    {
+      "series": "F3",
+      "kind": "teams",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_team_championship_-_monza_2025.pdf",
+      "sha256": "0a55b398134503e4854c67b24d20a70afc5caa1560ed53145b8b2c2401657592",
+      "rows": 10
+    }
+  ],
+  "snapshots": [
+    {
+      "series": "F2",
+      "season": 2025,
+      "round": 14,
+      "fetchedAt": "2026-11-05T16:07:39.184Z",
+      "sourceType": "fia-final-document",
+      "verifiedAt": "2026-11-06",
+      "publishedAt": "2025-12-07",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2025_24_uae_f2_r2_timing_driverschampionship_v01.pdf",
+      "teamSourceUrl": "https://www.fia.com/sites/default/files/2025_24_uae_f2_r2_timing_teamschampionship_v01.pdf",
+      "drivers": [
+        {
+          "position": 1,
+          "name": "L. FORNAROLI",
+          "points": 211,
+          "id": "f2-2025-drivers-l-fornaroli",
+          "code": "FOR",
+          "color": "#84909F"
+        },
+        {
+          "position": 2,
+          "name": "J. CRAWFORD",
+          "points": 175,
+          "id": "f2-2025-drivers-j-crawford",
+          "code": "CRA",
+          "color": "#84909F"
+        },
+        {
+          "position": 3,
+          "name": "R. VERSCHOOR",
+          "points": 170,
+          "id": "f2-2025-drivers-r-verschoor",
+          "code": "VER",
+          "color": "#84909F"
+        },
+        {
+          "position": 4,
+          "name": "L. BROWNING",
+          "points": 162,
+          "id": "f2-2025-drivers-l-browning",
+          "code": "BRO",
+          "color": "#84909F"
+        },
+        {
+          "position": 5,
+          "name": "A. DUNNE",
+          "points": 150,
+          "id": "f2-2025-drivers-a-dunne",
+          "code": "DUN",
+          "color": "#84909F"
+        },
+        {
+          "position": 6,
+          "name": "A. LINDBLAD",
+          "points": 134,
+          "id": "f2-2025-drivers-a-lindblad",
+          "code": "LIN",
+          "color": "#84909F"
+        },
+        {
+          "position": 7,
+          "name": "D. BEGANOVIC",
+          "points": 116,
+          "id": "f2-2025-drivers-d-beganovic",
+          "code": "BEG",
+          "color": "#84909F"
+        },
+        {
+          "position": 8,
+          "name": "J. MARTI",
+          "points": 112,
+          "id": "f2-2025-drivers-j-marti",
+          "code": "MAR",
+          "color": "#84909F"
+        },
+        {
+          "position": 9,
+          "name": "J. DURKSEN",
+          "points": 107,
+          "id": "f2-2025-drivers-j-durksen",
+          "code": "DUR",
+          "color": "#84909F"
+        },
+        {
+          "position": 10,
+          "name": "R. STANEK",
+          "points": 105,
+          "id": "f2-2025-drivers-r-stanek",
+          "code": "STA",
+          "color": "#84909F"
+        },
+        {
+          "position": 11,
+          "name": "V. MARTINS",
+          "points": 97,
+          "id": "f2-2025-drivers-v-martins",
+          "code": "MAR",
+          "color": "#84909F"
+        },
+        {
+          "position": 12,
+          "name": "S. MONTOYA",
+          "points": 91,
+          "id": "f2-2025-drivers-s-montoya",
+          "code": "MON",
+          "color": "#84909F"
+        },
+        {
+          "position": 13,
+          "name": "G. MINI",
+          "points": 72,
+          "id": "f2-2025-drivers-g-mini",
+          "code": "MIN",
+          "color": "#84909F"
+        },
+        {
+          "position": 14,
+          "name": "R. VILLAGOMEZ",
+          "points": 43,
+          "id": "f2-2025-drivers-r-villagomez",
+          "code": "VIL",
+          "color": "#84909F"
+        },
+        {
+          "position": 15,
+          "name": "O. GOETHE",
+          "points": 37,
+          "id": "f2-2025-drivers-o-goethe",
+          "code": "GOE",
+          "color": "#84909F"
+        },
+        {
+          "position": 16,
+          "name": "K. MAINI",
+          "points": 32,
+          "id": "f2-2025-drivers-k-maini",
+          "code": "MAI",
+          "color": "#84909F"
+        },
+        {
+          "position": 17,
+          "name": "R. MIYATA",
+          "points": 30,
+          "id": "f2-2025-drivers-r-miyata",
+          "code": "MIY",
+          "color": "#84909F"
+        },
+        {
+          "position": 18,
+          "name": "N. TSOLOV",
+          "points": 12,
+          "id": "f2-2025-drivers-n-tsolov",
+          "code": "TSO",
+          "color": "#84909F"
+        },
+        {
+          "position": 19,
+          "name": "A. CORDEEL",
+          "points": 3,
+          "id": "f2-2025-drivers-a-cordeel",
+          "code": "COR",
+          "color": "#84909F"
+        },
+        {
+          "position": 20,
+          "name": "M. STENSHORNE",
+          "points": 2,
+          "id": "f2-2025-drivers-m-stenshorne",
+          "code": "STE",
+          "color": "#84909F"
+        },
+        {
+          "position": 21,
+          "name": "S. MEGUETOUNIF",
+          "points": 2,
+          "id": "f2-2025-drivers-s-meguetounif",
+          "code": "MEG",
+          "color": "#84909F"
+        },
+        {
+          "position": 22,
+          "name": "J. BENNETT",
+          "points": 1,
+          "id": "f2-2025-drivers-j-bennett",
+          "code": "BEN",
+          "color": "#84909F"
+        },
+        {
+          "position": 23,
+          "name": "M. ESTERSON",
+          "points": 0,
+          "id": "f2-2025-drivers-m-esterson",
+          "code": "EST",
+          "color": "#84909F"
+        },
+        {
+          "position": 24,
+          "name": "C. SHIELDS",
+          "points": 0,
+          "id": "f2-2025-drivers-c-shields",
+          "code": "SHI",
+          "color": "#84909F"
+        },
+        {
+          "position": 25,
+          "name": "L. VAN HOEPEN",
+          "points": 0,
+          "id": "f2-2025-drivers-l-van-hoepen",
+          "code": "HOE",
+          "color": "#84909F"
+        },
+        {
+          "position": 26,
+          "points": 0,
+          "name": "T. INTHRAPHUVASAK",
+          "id": "f2-2025-drivers-t-inthraphuvasak",
+          "code": "INT",
+          "color": "#84909F"
+        },
+        {
+          "position": 27,
+          "name": "J. WHARTON",
+          "points": 0,
+          "id": "f2-2025-drivers-j-wharton",
+          "code": "WHA",
+          "color": "#84909F"
+        }
+      ],
+      "teams": [
+        {
+          "position": 1,
+          "name": "Invicta Racing",
+          "points": 316,
+          "id": "f2-2025-teams-invicta-racing",
+          "code": "IR",
+          "color": "#84909F"
+        },
+        {
+          "position": 2,
+          "name": "Hitech TGR",
+          "points": 278,
+          "id": "f2-2025-teams-hitech-tgr",
+          "code": "HT",
+          "color": "#84909F"
+        },
+        {
+          "position": 3,
+          "name": "Campos Racing",
+          "points": 258,
+          "id": "f2-2025-teams-campos-racing",
+          "code": "CR",
+          "color": "#84909F"
+        },
+        {
+          "position": 4,
+          "name": "DAMS Lucas Oil",
+          "points": 207,
+          "id": "f2-2025-teams-dams-lucas-oil",
+          "code": "DLO",
+          "color": "#84909F"
+        },
+        {
+          "position": 5,
+          "name": "MP Motorsport",
+          "points": 207,
+          "id": "f2-2025-teams-mp-motorsport",
+          "code": "MM",
+          "color": "#84909F"
+        },
+        {
+          "position": 6,
+          "name": "PREMA Racing",
+          "points": 163,
+          "id": "f2-2025-teams-prema-racing",
+          "code": "PR",
+          "color": "#84909F"
+        },
+        {
+          "position": 7,
+          "name": "Rodin Motorsport",
+          "points": 155,
+          "id": "f2-2025-teams-rodin-motorsport",
+          "code": "RM",
+          "color": "#84909F"
+        },
+        {
+          "position": 8,
+          "name": "ART Grand Prix",
+          "points": 127,
+          "id": "f2-2025-teams-art-grand-prix",
+          "code": "AGP",
+          "color": "#84909F"
+        },
+        {
+          "position": 9,
+          "name": "AIX Racing",
+          "points": 107,
+          "id": "f2-2025-teams-aix-racing",
+          "code": "AR",
+          "color": "#84909F"
+        },
+        {
+          "position": 10,
+          "name": "Van Amersfoort Racing",
+          "points": 44,
+          "id": "f2-2025-teams-van-amersfoort-racing",
+          "code": "VAR",
+          "color": "#84909F"
+        },
+        {
+          "position": 11,
+          "name": "TRIDENT",
+          "points": 2,
+          "id": "f2-2025-teams-trident",
+          "code": "T",
+          "color": "#84909F"
+        }
+      ]
+    },
+    {
+      "series": "F3",
+      "season": 2025,
+      "round": 10,
+      "fetchedAt": "2026-11-05T16:07:39.184Z",
+      "sourceType": "fia-final-document",
+      "verifiedAt": "2026-11-06",
+      "publishedAt": "2025-09-07",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_driver_championship_-_monza_2025.pdf",
+      "teamSourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_team_championship_-_monza_2025.pdf",
+      "drivers": [
+        {
+          "position": 1,
+          "name": "R. CAMARA",
+          "points": 166,
+          "id": "f3-2025-drivers-r-camara",
+          "code": "CAM",
+          "color": "#84909F"
+        },
+        {
+          "position": 2,
+          "name": "N. TSOLOV",
+          "points": 124,
+          "id": "f3-2025-drivers-n-tsolov",
+          "code": "TSO",
+          "color": "#84909F"
+        },
+        {
+          "position": 3,
+          "name": "M. BOYA",
+          "points": 116,
+          "id": "f3-2025-drivers-m-boya",
+          "code": "BOY",
+          "color": "#84909F"
+        },
+        {
+          "position": 4,
+          "name": "T. TRAMNITZ",
+          "points": 94,
+          "id": "f3-2025-drivers-t-tramnitz",
+          "code": "TRA",
+          "color": "#84909F"
+        },
+        {
+          "position": 5,
+          "name": "M. STENSHORNE",
+          "points": 89,
+          "id": "f3-2025-drivers-m-stenshorne",
+          "code": "STE",
+          "color": "#84909F"
+        },
+        {
+          "position": 6,
+          "name": "N. STROMSTED",
+          "points": 84,
+          "id": "f3-2025-drivers-n-stromsted",
+          "code": "STR",
+          "color": "#84909F"
+        },
+        {
+          "position": 7,
+          "points": 74,
+          "name": "T. INTHRAPHUVASAK",
+          "id": "f3-2025-drivers-t-inthraphuvasak",
+          "code": "INT",
+          "color": "#84909F"
+        },
+        {
+          "position": 8,
+          "name": "T. NAEL",
+          "points": 72,
+          "id": "f3-2025-drivers-t-nael",
+          "code": "NAE",
+          "color": "#84909F"
+        },
+        {
+          "position": 9,
+          "name": "T. TAPONEN",
+          "points": 67,
+          "id": "f3-2025-drivers-t-taponen",
+          "code": "TAP",
+          "color": "#84909F"
+        },
+        {
+          "position": 10,
+          "name": "A. GIUSTI",
+          "points": 67,
+          "id": "f3-2025-drivers-a-giusti",
+          "code": "GIU",
+          "color": "#84909F"
+        },
+        {
+          "position": 11,
+          "name": "R. BILINSKI",
+          "points": 65,
+          "id": "f3-2025-drivers-r-bilinski",
+          "code": "BIL",
+          "color": "#84909F"
+        },
+        {
+          "position": 12,
+          "name": "L. VAN HOEPEN",
+          "points": 60,
+          "id": "f3-2025-drivers-l-van-hoepen",
+          "code": "HOE",
+          "color": "#84909F"
+        },
+        {
+          "position": 13,
+          "name": "C. WURZ",
+          "points": 53,
+          "id": "f3-2025-drivers-c-wurz",
+          "code": "WUR",
+          "color": "#84909F"
+        },
+        {
+          "position": 14,
+          "name": "C. VOISIN",
+          "points": 52,
+          "id": "f3-2025-drivers-c-voisin",
+          "code": "VOI",
+          "color": "#84909F"
+        },
+        {
+          "position": 15,
+          "name": "S. RAMOS",
+          "points": 48,
+          "id": "f3-2025-drivers-s-ramos",
+          "code": "RAM",
+          "color": "#84909F"
+        },
+        {
+          "position": 16,
+          "name": "U. UGOCHUKWU",
+          "points": 43,
+          "id": "f3-2025-drivers-u-ugochukwu",
+          "code": "UGO",
+          "color": "#84909F"
+        },
+        {
+          "position": 17,
+          "name": "N. LEON",
+          "points": 36,
+          "id": "f3-2025-drivers-n-leon",
+          "code": "LEO",
+          "color": "#84909F"
+        },
+        {
+          "position": 18,
+          "name": "J. WHARTON",
+          "points": 25,
+          "id": "f3-2025-drivers-j-wharton",
+          "code": "WHA",
+          "color": "#84909F"
+        },
+        {
+          "position": 19,
+          "name": "I. DOMINGUES",
+          "points": 18,
+          "id": "f3-2025-drivers-i-domingues",
+          "code": "DOM",
+          "color": "#84909F"
+        },
+        {
+          "position": 20,
+          "name": "B. BENAVIDES",
+          "points": 18,
+          "id": "f3-2025-drivers-b-benavides",
+          "code": "BEN",
+          "color": "#84909F"
+        },
+        {
+          "position": 21,
+          "name": "N. BEDRIN",
+          "points": 17,
+          "id": "f3-2025-drivers-n-bedrin",
+          "code": "BED",
+          "color": "#84909F"
+        },
+        {
+          "position": 22,
+          "name": "C. HO",
+          "points": 17,
+          "id": "f3-2025-drivers-c-ho",
+          "code": "HO",
+          "color": "#84909F"
+        },
+        {
+          "position": 23,
+          "name": "B. DEL PINO",
+          "points": 16,
+          "id": "f3-2025-drivers-b-del-pino",
+          "code": "PIN",
+          "color": "#84909F"
+        },
+        {
+          "position": 24,
+          "name": "M. ZAGAZETA",
+          "points": 13,
+          "id": "f3-2025-drivers-m-zagazeta",
+          "code": "ZAG",
+          "color": "#84909F"
+        },
+        {
+          "position": 25,
+          "name": "B. BADOER",
+          "points": 13,
+          "id": "f3-2025-drivers-b-badoer",
+          "code": "BAD",
+          "color": "#84909F"
+        },
+        {
+          "position": 26,
+          "name": "L. SHARP",
+          "points": 11,
+          "id": "f3-2025-drivers-l-sharp",
+          "code": "SHA",
+          "color": "#84909F"
+        },
+        {
+          "position": 27,
+          "name": "F. SLATER",
+          "points": 10,
+          "id": "f3-2025-drivers-f-slater",
+          "code": "SLA",
+          "color": "#84909F"
+        },
+        {
+          "position": 28,
+          "name": "J. HEDLEY",
+          "points": 7,
+          "id": "f3-2025-drivers-j-hedley",
+          "code": "HED",
+          "color": "#84909F"
+        },
+        {
+          "position": 29,
+          "name": "G. XIE",
+          "points": 1,
+          "id": "f3-2025-drivers-g-xie",
+          "code": "XIE",
+          "color": "#84909F"
+        },
+        {
+          "position": 30,
+          "name": "J. DUFEK",
+          "points": 0,
+          "id": "f3-2025-drivers-j-dufek",
+          "code": "DUF",
+          "color": "#84909F"
+        },
+        {
+          "position": 31,
+          "name": "J. CARRASQUEDO",
+          "points": 0,
+          "id": "f3-2025-drivers-j-carrasquedo",
+          "code": "CAR",
+          "color": "#84909F"
+        },
+        {
+          "position": 32,
+          "name": "N. JOHNSON",
+          "points": 0,
+          "id": "f3-2025-drivers-n-johnson",
+          "code": "JOH",
+          "color": "#84909F"
+        },
+        {
+          "position": 33,
+          "name": "N. LACORTE",
+          "points": 0,
+          "id": "f3-2025-drivers-n-lacorte",
+          "code": "LAC",
+          "color": "#84909F"
+        },
+        {
+          "position": 34,
+          "name": "J. SAGRERA",
+          "points": 0,
+          "id": "f3-2025-drivers-j-sagrera",
+          "code": "SAG",
+          "color": "#84909F"
+        },
+        {
+          "position": 35,
+          "name": "F. BARRICHELLO",
+          "points": 0,
+          "id": "f3-2025-drivers-f-barrichello",
+          "code": "BAR",
+          "color": "#84909F"
+        },
+        {
+          "position": 36,
+          "name": "N. MARINANGELI",
+          "points": 0,
+          "id": "f3-2025-drivers-n-marinangeli",
+          "code": "MAR",
+          "color": "#84909F"
+        },
+        {
+          "position": 37,
+          "name": "J. GARFIAS",
+          "points": 0,
+          "id": "f3-2025-drivers-j-garfias",
+          "code": "GAR",
+          "color": "#84909F"
+        }
+      ],
+      "teams": [
+        {
+          "position": 1,
+          "name": "Campos Racing",
+          "points": 314,
+          "id": "f3-2025-teams-campos-racing",
+          "code": "CR",
+          "color": "#84909F"
+        },
+        {
+          "position": 2,
+          "name": "TRIDENT",
+          "points": 303,
+          "id": "f3-2025-teams-trident",
+          "code": "T",
+          "color": "#84909F"
+        },
+        {
+          "position": 3,
+          "name": "MP Motorsport",
+          "points": 177,
+          "id": "f3-2025-teams-mp-motorsport",
+          "code": "MM",
+          "color": "#84909F"
+        },
+        {
+          "position": 4,
+          "name": "ART Grand Prix",
+          "points": 152,
+          "id": "f3-2025-teams-art-grand-prix",
+          "code": "AGP",
+          "color": "#84909F"
+        },
+        {
+          "position": 5,
+          "name": "Van Amersfoort Racing",
+          "points": 138,
+          "id": "f3-2025-teams-van-amersfoort-racing",
+          "code": "VAR",
+          "color": "#84909F"
+        },
+        {
+          "position": 6,
+          "name": "Rodin Motorsport",
+          "points": 128,
+          "id": "f3-2025-teams-rodin-motorsport",
+          "code": "RM",
+          "color": "#84909F"
+        },
+        {
+          "position": 7,
+          "name": "PREMA Racing",
+          "points": 92,
+          "id": "f3-2025-teams-prema-racing",
+          "code": "PR",
+          "color": "#84909F"
+        },
+        {
+          "position": 8,
+          "name": "Hitech TGR",
+          "points": 90,
+          "id": "f3-2025-teams-hitech-tgr",
+          "code": "HT",
+          "color": "#84909F"
+        },
+        {
+          "position": 9,
+          "name": "AIX Racing",
+          "points": 52,
+          "id": "f3-2025-teams-aix-racing",
+          "code": "AR",
+          "color": "#84909F"
+        },
+        {
+          "position": 10,
+          "name": "DAMS Lucas Oil",
+          "points": 30,
+          "id": "f3-2025-teams-dams-lucas-oil",
+          "code": "DLO",
+          "color": "#84909F"
+        }
+      ]
+    }
+  ]
+}

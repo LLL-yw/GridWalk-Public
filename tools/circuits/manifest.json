@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "source": "https://github.com/bacinger/f1-circuits/blob/394d8fbe70ef2c0b0c8d23ff7bee61fa09606055/f1-circuits.geojson",
+  "revision": "394d8fbe70ef2c0b0c8d23ff7bee61fa09606055",
+  "projection": "local equirectangular; north up; uniform scale; no rotation",
+  "viewBox": [
+    0,
+    0,
+    512,
+    320
+  ],
+  "padding": 24,
+  "circuits": [
+    {
+      "id": "albert_park",
+      "sourceId": "au-1953",
+      "name": "阿尔伯特公园赛道",
+      "aliases": [
+        "melbourne"
+      ],
+      "sourceName": "Albert Park Circuit",
+      "sourcePointCount": 146,
+      "pathSha256": "e1e07155fcedac0d7c9696a3527a3657efa4155a26739f4151e058d167c66231",
+      "normalizedBounds": [
+        145.024,
+        24,
+        366.976,
+        296
+      ]
+    },
+    {
+      "id": "bahrain",
+      "sourceId": "bh-2002",
+      "name": "巴林国际赛道",
+      "aliases": [
+        "sakhir"
+      ],
+      "sourceName": "Bahrain International Circuit",
+      "sourcePointCount": 94,
+      "pathSha256": "903cd6ef0999cb4bded2143dbbb58db38f2ce4d451cfc23181ab22d6cf34085e",
+      "normalizedBounds": [
+        164.237,
+        24,
+        347.763,
+        296
+      ]
+    },
+    {
+      "id": "shanghai",
+      "sourceId": "cn-2004",
+      "name": "上海国际赛车场",
+      "aliases": [
+        "demo-shanghai"
+      ],
+      "sourceName": "Shanghai International Circuit",
+      "sourcePointCount": 141,
+      "pathSha256": "d42fd52f0b7427edd37fb5489268b999abf69db671a30fafd40e90b0a0236aff",
+      "normalizedBounds": [
+        100.888,
+        24,
+        411.112,
+        296
+      ]
+    },
+    {
+      "id": "catalunya",
+      "sourceId": "es-1991",
+      "name": "巴塞罗那加泰罗尼亚赛道",
+      "aliases": [
+        "barcelona"
+      ],
+      "sourceName": "Circuit de Barcelona-Catalunya",
+      "sourcePointCount": 150,
+      "pathSha256": "8a627b43dec31a10341da1dab751cc3d72b7276b5a8e324efcd9c45ecab807c3",
+      "normalizedBounds": [
+        144.91,
+        24,
+        367.09,
+        296
+      ]
+    },
+    {
+      "id": "monaco",
+      "sourceId": "mc-1929",
+      "name": "蒙特卡洛街道赛道",
+      "aliases": [
+        "demo-monaco"
+      ],
+      "sourceName": "Circuit de Monaco",
+      "sourcePointCount": 160,
+      "pathSha256": "95bb41fc5a239fc4ae55c79528cb1bcdda5fa7904882c9e29bf7f7125d7d56e7",
+      "normalizedBounds": [
+        153.302,
+        24,
+        358.698,
+        296
+      ]
+    },
+    {
+      "id": "villeneuve",
+      "sourceId": "ca-1978",
+      "name": "吉尔·维伦纽夫赛道",
+      "aliases": [
+        "montreal"
+      ],
+      "sourceName": "Circuit Gilles-Villeneuve",
+      "sourcePointCount": 102,
+      "pathSha256": "7302bf70044de9532620abd069965d584736359838a1f3aade437915c1984443",
+      "normalizedBounds": [
+        211.815,
+        24,
+        300.185,
+        296
+      ]
+    },
+    {
+      "id": "red_bull_ring",
+      "sourceId": "at-1969",
+      "name": "红牛环赛道",
+      "aliases": [
+        "spielberg"
+      ],
+      "sourceName": "Red Bull Ring",
+      "sourcePointCount": 81,
+      "pathSha256": "a9aa4832ef08df24ca610f1151fa2e1a5ba6406231a741269e902fdacea0f0a7",
+      "normalizedBounds": [
+        40.444,
+        24,
+        471.556,
+        296
+      ]
+    },
+    {
+      "id": "silverstone",
+      "sourceId": "gb-1948",
+      "name": "银石赛道",
+      "aliases": [
+        "demo-silverstone"
+      ],
+      "sourceName": "Silverstone Circuit",
+      "sourcePointCount": 135,
+      "pathSha256": "804d522a935cce940f9fcf8eed94806d0c33b847cfb592a668856a98824fa54b",
+      "normalizedBounds": [
+        174.577,
+        24,
+        337.423,
+        296
+      ]
+    },
+    {
+      "id": "hungaroring",
+      "sourceId": "hu-1986",
+      "name": "匈牙利环赛道",
+      "aliases": [
+        "budapest"
+      ],
+      "sourceName": "Hungaroring",
+      "sourcePointCount": 141,
+      "pathSha256": "b5c66e7e5934cfd3fe5a6acef7f6123fad6a3ee35022d87a1833d2b91962354f",
+      "normalizedBounds": [
+        135.827,
+        24,
+        376.173,
+        296
+      ]
+    },
+    {
+      "id": "spa",
+      "sourceId": "be-1925",
+      "name": "斯帕弗朗科尔尚赛道",
+      "aliases": [
+        "spa_francorchamps"
+      ],
+      "sourceName": "Circuit de Spa-Francorchamps",
+      "sourcePointCount": 153,
+      "pathSha256": "ce2f52817dffd0393a449db083db242ccba7a291a556f0d9ccf3c1c3a09eb375",
+      "normalizedBounds": [
+        172.093,
+        24,
+        339.907,
+        296
+      ]
+    },
+    {
+      "id": "monza",
+      "sourceId": "it-1922",
+      "name": "蒙扎国家赛车场",
+      "aliases": [],
+      "sourceName": "Autodromo Nazionale Monza",
+      "sourcePointCount": 125,
+      "pathSha256": "2983d0c04e7ef8e123f132fbee72df0ea20e6d57d44323510f5bdacaa0d301aa",
+      "normalizedBounds": [
+        177.203,
+        24,
+        334.797,
+        296
+      ]
+    },
+    {
+      "id": "marina_bay",
+      "sourceId": "sg-2008",
+      "name": "滨海湾街道赛道",
+      "aliases": [
+        "singapore"
+      ],
+      "sourceName": "Marina Bay Street Circuit",
+      "sourcePointCount": 116,
+      "pathSha256": "2dd00d2f0433cc2f98c8f46f93af99eeae07baf684cf46af521a50c4369ca2e3",
+      "normalizedBounds": [
+        46.137,
+        24,
+        465.863,
+        296
+      ]
+    },
+    {
+      "id": "suzuka",
+      "sourceId": "jp-1962",
+      "name": "铃鹿赛道",
+      "aliases": [
+        "demo-suzuka"
+      ],
+      "sourceName": "Suzuka International Racing Course",
+      "sourcePointCount": 172,
+      "pathSha256": "3839b432b5f521914e4690479ae0391dc5fc4431139fd97ddf4b5864aec9864a",
+      "normalizedBounds": [
+        24,
+        36.138,
+        488,
+        283.862
+      ]
+    },
+    {
+      "id": "americas",
+      "sourceId": "us-2012",
+      "name": "美洲赛道",
+      "aliases": [
+        "austin",
+        "cota",
+        "demo-austin"
+      ],
+      "sourceName": "Circuit of the Americas",
+      "sourcePointCount": 171,
+      "pathSha256": "cb40bb90c4fdd576dd20eb8147445a4b2ec1cc31901b99275f987cc7455a84f3",
+      "normalizedBounds": [
+        24,
+        27.009,
+        488,
+        292.991
+      ]
+    },
+    {
+      "id": "rodriguez",
+      "sourceId": "mx-1962",
+      "name": "罗德里格斯兄弟赛道",
+      "aliases": [
+        "mexico",
+        "demo-mexico"
+      ],
+      "sourceName": "Autódromo Hermanos Rodríguez",
+      "sourcePointCount": 101,
+      "pathSha256": "1ff6d5a007dd991925e44262f43d0b9ac036b48724f8945a983e8be006844c5b",
+      "normalizedBounds": [
+        67.611,
+        24,
+        444.389,
+        296
+      ]
+    },
+    {
+      "id": "interlagos",
+      "sourceId": "br-1940",
+      "name": "英特拉格斯赛道",
+      "aliases": [
+        "sao_paulo"
+      ],
+      "sourceName": "Autódromo José Carlos Pace - Interlagos",
+      "sourcePointCount": 171,
+      "pathSha256": "629059918a5af5576b7b94aa5b5409544ae4a1d49464c4cba72e0dc11fd732c2",
+      "normalizedBounds": [
+        170.088,
+        24,
+        341.912,
+        296
+      ]
+    },
+    {
+      "id": "yas_marina",
+      "sourceId": "ae-2009",
+      "name": "亚斯码头赛道",
+      "aliases": [
+        "yas-marina",
+        "demo-yas-marina"
+      ],
+      "sourceName": "Yas Marina Circuit",
+      "sourcePointCount": 133,
+      "pathSha256": "307c1fa6b687a43b3686dd459fe3c40aff0ca99e4fc5e5a09c6555419ce0e86a",
+      "normalizedBounds": [
+        192.166,
+        24,
+        319.834,
+        296
+      ]
+    },
+    {
+      "id": "zandvoort",
+      "sourceId": "nl-1948",
+      "name": "赞德沃特赛道",
+      "aliases": [],
+      "sourceName": "Circuit Zandvoort",
+      "sourcePointCount": 119,
+      "pathSha256": "16cca07528fa1c618a5e3b1a19576f6c3323b808d064a657e9e5b546cf71fbee",
+      "normalizedBounds": [
+        96.426,
+        24,
+        415.574,
+        296
+      ]
+    },
+    {
+      "id": "jeddah",
+      "sourceId": "sa-2021",
+      "name": "吉达滨海赛道",
+      "aliases": [],
+      "sourceName": "Jeddah Corniche Circuit",
+      "sourcePointCount": 152,
+      "pathSha256": "4c0dbfc030c0fac6cca91ed7d08885709ca14af9481d8d502550da5045a42402",
+      "normalizedBounds": [
+        226.925,
+        24,
+        285.075,
+        296
+      ]
+    },
+    {
+      "id": "miami",
+      "sourceId": "us-2022",
+      "name": "迈阿密国际赛道",
+      "aliases": [],
+      "sourceName": "Miami International Autodrome",
+      "sourcePointCount": 103,
+      "pathSha256": "e55aa2b6271eed09992a94af097442719f5fca8dd04b94fd264289d2789fdd7c",
+      "normalizedBounds": [
+        24,
+        67.759,
+        488,
+        252.241
+      ]
+    },
+    {
+      "id": "losail",
+      "sourceId": "qa-2004",
+      "name": "卢赛尔国际赛道",
+      "aliases": [
+        "lusail",
+        "demo-lusail"
+      ],
+      "sourceName": "Losail International Circuit",
+      "sourcePointCount": 107,
+      "pathSha256": "5ceff074b931f2636295544b7dc0fd62c5765bb2fee039118842458300cecf82",
+      "normalizedBounds": [
+        140.8,
+        24,
+        371.2,
+        296
+      ]
+    },
+    {
+      "id": "madring",
+      "sourceId": "es-2026",
+      "name": "马德里赛道",
+      "aliases": [
+        "madrid"
+      ],
+      "sourceName": "Circuito de Madring",
+      "sourcePointCount": 116,
+      "pathSha256": "1cfa8496b7007115f0015423d73f9b517684c4732651d27c08e397dfd87d6971",
+      "normalizedBounds": [
+        171.58,
+        24,
+        340.42,
+        296
+      ]
+    },
+    {
+      "id": "baku",
+      "sourceId": "az-2016",
+      "name": "巴库城市赛道",
+      "aliases": [],
+      "sourceName": "Baku City Circuit",
+      "sourcePointCount": 86,
+      "pathSha256": "698df2fb9fde670627fdfd0a55f634446ee8b996690a937d5bbc4e5a062c3860",
+      "normalizedBounds": [
+        69.906,
+        24,
+        442.094,
+        296
+      ]
+    },
+    {
+      "id": "vegas",
+      "sourceId": "us-2023",
+      "name": "拉斯维加斯街道赛道",
+      "aliases": [
+        "las_vegas"
+      ],
+      "sourceName": "Las Vegas Street Circuit",
+      "sourcePointCount": 100,
+      "pathSha256": "5345450e37cb9a63b436b56cdc6bfbf52b41a21b02026ac9ec5bf7fde90c1993",
+      "normalizedBounds": [
+        174.445,
+        24,
+        337.555,
+        296
+      ]
+    },
+    {
+      "id": "sepang",
+      "sourceId": "my-1999",
+      "name": "雪邦国际赛道",
+      "aliases": [],
+      "sourceName": "Sepang International Circuit",
+      "sourcePointCount": 104,
+      "pathSha256": "ac71bc9d5b813dff5f67d51889529e86f980bf0b78b26e84d8a1e043cb9e55f2",
+      "normalizedBounds": [
+        90.002,
+        24,
+        421.998,
+        296
+      ]
+    },
+    {
+      "id": "imola",
+      "sourceId": "it-1953",
+      "name": "恩佐与迪诺·法拉利赛车场",
+      "aliases": [],
+      "sourceName": "Autodromo Enzo e Dino Ferrari",
+      "sourcePointCount": 84,
+      "pathSha256": "eec704466135f007d69feceee3ed6fdf29b548e889e5f6bcd27a750649be82a0",
+      "normalizedBounds": [
+        24,
+        40.11,
+        488,
+        279.89
+      ]
+    }
+  ]
+}

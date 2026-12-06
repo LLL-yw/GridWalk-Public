@@ -1,0 +1,18 @@
+[Unit]
+Description=Verify GridWalk app data availability and freshness
+After=gridwalk-cache.service
+
+[Service]
+Type=oneshot
+User=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+Environment=GRIDWALK_DATA=/var/lib/gridwalk-cache
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/gridwalk-backend/.venv/bin/python check_data.py
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+# SQLite readers need to open the WAL shared-memory files beside the read-only database.
+ReadWritePaths=/var/lib/gridwalk-cache
+ReadOnlyPaths=/var/lib/gridwalk-cache/cache.sqlite3

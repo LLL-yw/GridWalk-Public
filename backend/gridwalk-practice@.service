@@ -1,0 +1,22 @@
+[Unit]
+Description=Collect finished GridWalk %i practice results
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=gridwalk
+Group=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+Environment=GRIDWALK_DATA=/var/lib/gridwalk-cache
+Environment=GRIDWALK_BACKEND=/opt/gridwalk-backend
+Environment=GRIDWALK_PRACTICE_CACHE=/var/lib/gridwalk-cache/practice-sources
+Environment=GRIDWALK_PRACTICE_CACHE_SECONDS=240
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/gridwalk-backend/.venv/bin/python practice/current.py %i
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=gridwalk-cache
+UMask=0077
+TimeoutStartSec=12min

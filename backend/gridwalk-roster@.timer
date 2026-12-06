@@ -1,0 +1,10 @@
+[Unit]
+Description=Check GridWalk %i entries before and during each race weekend
+
+[Timer]
+OnCalendar=*-*-* 00/3:05:00
+Persistent=true
+RandomizedDelaySec=90
+
+[Install]
+WantedBy=timers.target

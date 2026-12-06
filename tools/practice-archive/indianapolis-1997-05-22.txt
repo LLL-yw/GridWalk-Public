@@ -1,0 +1,32 @@
+2|Tony Stewart|20|41.763
+97|Greg Ray|24|41.898
+6|Scott Goodyear|16|42.259
+4|Kenny Brack|24|42.305
+5|Arie Luyendyk|16|42.442
+34|Alessandro Zampedri|18|42.482
+91|Buddy Lazier|24|42.567
+3|Robbie Buhl|21|42.611
+9|Johnny Unser|32|42.700
+44|Steve Kinser|21|42.778
+51|Eddie Cheever Jr.|30|42.864
+17|Affonso Giaffone|29|42.873
+7|Eliseo Salazar|21|42.879
+90|Lyn St James|9|42.899
+52|Jeff Ward|27|43.063
+50|Billy Roe|29|43.082
+21|Roberto Guerrero|25|43.262
+12|Buzz Calkins|16|43.277
+30|Robbie Groff|9|43.307
+1|Paul Durant|10|43.380
+28|Mark Dismore|20|43.519
+11|Billy Boat|12|43.893
+33|Fermin Velez|34|43.893
+77|Stephan Gregoire|13|43.896
+14|Davey Hamilton|12|43.936
+10|Mike Groff|27|43.993
+8|Vincenzo Sospiri|30|44.348
+22|Marco Greco|18|44.508
+18|Tyce Carlson|25|44.629
+54|Dennis Vitolo|18|45.602
+40|Jack Miller|8|47.478
+42|Robby Gordon|6|66.583

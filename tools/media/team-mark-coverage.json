@@ -1,0 +1,1711 @@
+{
+  "f1/1950": {
+    "recorded": 23,
+    "matched": 7,
+    "missing": [
+      "Adams",
+      "Deidt",
+      "Ewing",
+      "Kurtis Kraft",
+      "Langley",
+      "Lesovsky",
+      "Marchese",
+      "Moore",
+      "Nichels",
+      "Olson",
+      "Rae",
+      "Simca-Gordini",
+      "Snowberger",
+      "Stevens",
+      "Watson",
+      "Wetteroth"
+    ]
+  },
+  "f1/1951": {
+    "recorded": 24,
+    "matched": 7,
+    "missing": [
+      "Bromme",
+      "Deidt",
+      "Hall",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "Marchese",
+      "Maserati",
+      "Moore",
+      "O.S.C.A.",
+      "Pawl",
+      "Schroeder",
+      "Sherman",
+      "Simca-Gordini",
+      "Trevis",
+      "Veritas",
+      "Watson"
+    ]
+  },
+  "f1/1952": {
+    "recorded": 29,
+    "matched": 12,
+    "missing": [
+      "Balsa",
+      "Bromme",
+      "Deidt",
+      "Heck",
+      "Krakau",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "Nacke",
+      "O.S.C.A.",
+      "Reif",
+      "Sherman",
+      "Simca-Gordini",
+      "Stevens",
+      "Trevis",
+      "Veritas",
+      "Watson"
+    ]
+  },
+  "f1/1953": {
+    "recorded": 22,
+    "matched": 8,
+    "missing": [
+      "Bromme",
+      "Del Roy",
+      "Greifzu",
+      "Heck",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "O.S.C.A.",
+      "Schroeder",
+      "Simca-Gordini",
+      "Stevens",
+      "Turner",
+      "Veritas",
+      "Watson"
+    ]
+  },
+  "f1/1954": {
+    "recorded": 19,
+    "matched": 7,
+    "missing": [
+      "Bromme",
+      "Klenk",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lancia",
+      "Mercedes",
+      "Nichels",
+      "Pankratz",
+      "Pawl",
+      "Phillips",
+      "Schroeder",
+      "Stevens"
+    ]
+  },
+  "f1/1955": {
+    "recorded": 19,
+    "matched": 8,
+    "missing": [
+      "Epperly",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lancia",
+      "Mercedes",
+      "Pankratz",
+      "Pawl",
+      "Phillips",
+      "Schroeder",
+      "Stevens",
+      "Trevis"
+    ]
+  },
+  "f1/1956": {
+    "recorded": 15,
+    "matched": 8,
+    "missing": [
+      "Emeryson",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "Phillips",
+      "Stevens",
+      "Watson"
+    ]
+  },
+  "f1/1957": {
+    "recorded": 14,
+    "matched": 6,
+    "missing": [
+      "Dunn",
+      "Epperly",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "Phillips",
+      "Porsche",
+      "Watson"
+    ]
+  },
+  "f1/1958": {
+    "recorded": 16,
+    "matched": 6,
+    "missing": [
+      "Dunn",
+      "Epperly",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "Maserati",
+      "O.S.C.A.",
+      "Phillips",
+      "Porsche",
+      "Watson"
+    ]
+  },
+  "f1/1959": {
+    "recorded": 24,
+    "matched": 8,
+    "missing": [
+      "Behra-Porsche",
+      "Christensen",
+      "Dunn",
+      "Elder",
+      "Epperly",
+      "Fry",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "Maserati",
+      "Moore",
+      "Phillips",
+      "Porsche",
+      "Sutton",
+      "Tec-Mec",
+      "Watson"
+    ]
+  },
+  "f1/1960": {
+    "recorded": 21,
+    "matched": 7,
+    "missing": [
+      "Behra-Porsche",
+      "Christensen",
+      "Epperly",
+      "Ewing",
+      "Kurtis Kraft",
+      "Kuzma",
+      "Lesovsky",
+      "Maserati",
+      "Meskowski",
+      "Phillips",
+      "Porsche",
+      "Scarab",
+      "Trevis",
+      "Watson"
+    ]
+  },
+  "f1/1961": {
+    "recorded": 10,
+    "matched": 9,
+    "missing": [
+      "Porsche"
+    ]
+  },
+  "f1/1962": {
+    "recorded": 12,
+    "matched": 9,
+    "missing": [
+      "LDS",
+      "Lola",
+      "Porsche"
+    ]
+  },
+  "f1/1963": {
+    "recorded": 15,
+    "matched": 9,
+    "missing": [
+      "Alfa Special",
+      "LDS",
+      "Lola",
+      "Porsche",
+      "Scirocco",
+      "Stebro"
+    ]
+  },
+  "f1/1964": {
+    "recorded": 10,
+    "matched": 8,
+    "missing": [
+      "Porsche",
+      "Scirocco"
+    ]
+  },
+  "f1/1965": {
+    "recorded": 8,
+    "matched": 6,
+    "missing": [
+      "Alfa Special",
+      "LDS"
+    ]
+  },
+  "f1/1966": {
+    "recorded": 10,
+    "matched": 7,
+    "missing": [
+      "Eagle",
+      "Matra",
+      "Shannon"
+    ]
+  },
+  "f1/1967": {
+    "recorded": 12,
+    "matched": 8,
+    "missing": [
+      "Eagle",
+      "LDS",
+      "Lola",
+      "Protos"
+    ]
+  },
+  "f1/1968": {
+    "recorded": 11,
+    "matched": 8,
+    "missing": [
+      "Eagle",
+      "LDS",
+      "Lola"
+    ]
+  },
+  "f1/1969": {
+    "recorded": 10,
+    "matched": 8,
+    "missing": [
+      "Eagle",
+      "Tecno"
+    ]
+  },
+  "f1/1970": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/1971": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/1972": {
+    "recorded": 13,
+    "matched": 10,
+    "missing": [
+      "Matra",
+      "Politoys",
+      "Tecno"
+    ]
+  },
+  "f1/1973": {
+    "recorded": 12,
+    "matched": 10,
+    "missing": [
+      "Iso-Marlboro",
+      "Tecno"
+    ]
+  },
+  "f1/1974": {
+    "recorded": 20,
+    "matched": 12,
+    "missing": [
+      "BRM",
+      "Iso-Marlboro",
+      "Lola",
+      "Lyncar",
+      "Parnelli",
+      "Penske",
+      "Token",
+      "Trojan"
+    ]
+  },
+  "f1/1975": {
+    "recorded": 19,
+    "matched": 14,
+    "missing": [
+      "BRM",
+      "Lola",
+      "Lyncar",
+      "Parnelli",
+      "Penske"
+    ]
+  },
+  "f1/1976": {
+    "recorded": 19,
+    "matched": 15,
+    "missing": [
+      "BRM",
+      "Parnelli",
+      "Penske",
+      "Wolf-Williams"
+    ]
+  },
+  "f1/1977": {
+    "recorded": 21,
+    "matched": 17,
+    "missing": [
+      "BRM",
+      "LEC",
+      "McGuire",
+      "Penske"
+    ]
+  },
+  "f1/1978": {
+    "recorded": 20,
+    "matched": 18,
+    "missing": [
+      "Martini",
+      "Merzario"
+    ]
+  },
+  "f1/1979": {
+    "recorded": 18,
+    "matched": 14,
+    "missing": [
+      "Kauhsen",
+      "Lotus",
+      "Merzario",
+      "Rebaque"
+    ]
+  },
+  "f1/1980": {
+    "recorded": 15,
+    "matched": 15,
+    "missing": []
+  },
+  "f1/1981": {
+    "recorded": 17,
+    "matched": 17,
+    "missing": []
+  },
+  "f1/1982": {
+    "recorded": 17,
+    "matched": 17,
+    "missing": []
+  },
+  "f1/1983": {
+    "recorded": 16,
+    "matched": 16,
+    "missing": []
+  },
+  "f1/1984": {
+    "recorded": 15,
+    "matched": 15,
+    "missing": []
+  },
+  "f1/1985": {
+    "recorded": 17,
+    "matched": 17,
+    "missing": []
+  },
+  "f1/1986": {
+    "recorded": 14,
+    "matched": 14,
+    "missing": []
+  },
+  "f1/1987": {
+    "recorded": 16,
+    "matched": 16,
+    "missing": []
+  },
+  "f1/1988": {
+    "recorded": 18,
+    "matched": 18,
+    "missing": []
+  },
+  "f1/1989": {
+    "recorded": 20,
+    "matched": 20,
+    "missing": []
+  },
+  "f1/1990": {
+    "recorded": 19,
+    "matched": 19,
+    "missing": []
+  },
+  "f1/1991": {
+    "recorded": 18,
+    "matched": 18,
+    "missing": []
+  },
+  "f1/1992": {
+    "recorded": 16,
+    "matched": 16,
+    "missing": []
+  },
+  "f1/1993": {
+    "recorded": 13,
+    "matched": 13,
+    "missing": []
+  },
+  "f1/1994": {
+    "recorded": 14,
+    "matched": 14,
+    "missing": []
+  },
+  "f1/1995": {
+    "recorded": 13,
+    "matched": 13,
+    "missing": []
+  },
+  "f1/1996": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/1997": {
+    "recorded": 12,
+    "matched": 12,
+    "missing": []
+  },
+  "f1/1998": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/1999": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2000": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2001": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2002": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2003": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2004": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2005": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2006": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2007": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2008": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2009": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2010": {
+    "recorded": 12,
+    "matched": 12,
+    "missing": []
+  },
+  "f1/2011": {
+    "recorded": 12,
+    "matched": 12,
+    "missing": []
+  },
+  "f1/2012": {
+    "recorded": 12,
+    "matched": 12,
+    "missing": []
+  },
+  "f1/2013": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2014": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2015": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2016": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f1/2017": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2018": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2019": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2020": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2021": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2022": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2023": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2024": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2025": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f1/2026": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f2/2017": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f2/2018": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f2/2019": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f2/2020": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f2/2021": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f2/2022": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f2/2023": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f2/2024": {
+    "recorded": 12,
+    "matched": 12,
+    "missing": []
+  },
+  "f2/2025": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f2/2026": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f3/2019": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f3/2020": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f3/2021": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f3/2022": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f3/2023": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f3/2024": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "f3/2025": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "f3/2026": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "fe/2014-2015": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "fe/2015-2016": {
+    "recorded": 9,
+    "matched": 9,
+    "missing": []
+  },
+  "fe/2016-2017": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "fe/2017-2018": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "fe/2018-2019": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "fe/2019-2020": {
+    "recorded": 12,
+    "matched": 12,
+    "missing": []
+  },
+  "fe/2020-2021": {
+    "recorded": 12,
+    "matched": 12,
+    "missing": []
+  },
+  "fe/2021-2022": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "fe/2022-2023": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "fe/2023-2024": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "fe/2024-2025": {
+    "recorded": 11,
+    "matched": 11,
+    "missing": []
+  },
+  "fe/2025-2026": {
+    "recorded": 10,
+    "matched": 10,
+    "missing": []
+  },
+  "indycar/1996": {
+    "recorded": 22,
+    "matched": 8,
+    "missing": [
+      "ABF Motorsports",
+      "Blueprint Racing",
+      "Conquest Racing",
+      "Curb-Agajanian/Beck Motorsports",
+      "Galles Racing",
+      "Hemelgarn Racing",
+      "Leigh Miller Racing",
+      "McCormack Motorsports",
+      "Pagan Racing",
+      "Panther Racing",
+      "Project Indy",
+      "Tempero-Giuffre Racing",
+      "Vertex-Cunningham Racing",
+      "Walker Racing"
+    ]
+  },
+  "indycar/1997": {
+    "recorded": 27,
+    "matched": 9,
+    "missing": [
+      "Blueprint Racing",
+      "Chitwood Motorsports",
+      "Curb-Agajanian/Beck Motorsports",
+      "Eurointernational",
+      "Galles Racing",
+      "Hemelgarn Racing",
+      "Kelley Racing",
+      "LP Racing/PCI",
+      "McCormack Motorsports",
+      "Metro Racing",
+      "Nienhouse Motorsports",
+      "Pagan Racing",
+      "Roe Racing",
+      "Sinden Racing Service",
+      "Thomas Knapp Motorsports",
+      "Vertex-Cunningham Racing",
+      "Walker Racing",
+      "Zali Racing"
+    ]
+  },
+  "indycar/1998": {
+    "recorded": 29,
+    "matched": 12,
+    "missing": [
+      "Blueprint Racing",
+      "Chitwood Motorsports",
+      "Cobb Racing",
+      "Genoa Racing",
+      "Hemelgarn Racing",
+      "Hubbard Racing",
+      "Kelley Racing",
+      "LP Racing/PCI",
+      "McCormack Motorsports",
+      "Metro Racing",
+      "Nienhouse Motorsports",
+      "Pagan Racing",
+      "Phoenix Racing",
+      "R & S Cars",
+      "RSM Marko",
+      "Sinden Racing Service",
+      "Vertex-Cunningham Racing"
+    ]
+  },
+  "indycar/1999": {
+    "recorded": 31,
+    "matched": 11,
+    "missing": [
+      "Barnhart Motorsports",
+      "Blueprint Racing",
+      "Brant Racing",
+      "Cobb Racing",
+      "Conti Racing",
+      "Curb-Agajanian/Beck Motorsports",
+      "Dick Simon Racing",
+      "Galles Racing",
+      "Harrington Motorsports",
+      "Hemelgarn Racing",
+      "Hubbard Racing",
+      "Kelley Racing",
+      "McCormack Motorsports",
+      "Metro Racing",
+      "Mid America Motorsports",
+      "Nienhouse Motorsports",
+      "Pagan Racing",
+      "Phoenix Racing",
+      "Tri Star Motorsports",
+      "Truscelli Racing"
+    ]
+  },
+  "indycar/2000": {
+    "recorded": 29,
+    "matched": 13,
+    "missing": [
+      "Blueprint Racing",
+      "Dick Simon Racing",
+      "Fast Track Racing",
+      "Galles Racing",
+      "Hemelgarn Racing",
+      "Hubbard Racing",
+      "Kelley Racing",
+      "Logan Racing",
+      "McCormack Motorsports",
+      "Mid America Motorsports",
+      "Nienhouse Motorsports",
+      "Pagan Racing",
+      "Tri Star Motorsports",
+      "Truscelli Racing",
+      "Walker Racing",
+      "Zali Racing"
+    ]
+  },
+  "indycar/2001": {
+    "recorded": 30,
+    "matched": 14,
+    "missing": [
+      "Andretti Global",
+      "Blueprint Racing",
+      "Curb/Agajanian/Boat",
+      "Dick Simon Racing",
+      "Galles Racing",
+      "Hemelgarn Racing",
+      "Heritage Motorsports",
+      "Kelley Racing",
+      "McCormack Motorsports",
+      "Metro Racing",
+      "Mo Nunn Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Tri Star Motorsports",
+      "Vertex-Cunningham Racing",
+      "Walker Racing",
+      "Zali Racing"
+    ]
+  },
+  "indycar/2002": {
+    "recorded": 27,
+    "matched": 13,
+    "missing": [
+      "310 Racing",
+      "Andretti Global",
+      "Blair Racing",
+      "Brayton Racing",
+      "Convergent Racing",
+      "Curb/Agajanian/Boat",
+      "Hemelgarn Racing",
+      "Immke Racing",
+      "Kelley Racing",
+      "Mo Nunn Racing",
+      "Racing Professionals",
+      "Rahal Letterman Lanigan Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Zali Racing"
+    ]
+  },
+  "indycar/2003": {
+    "recorded": 21,
+    "matched": 9,
+    "missing": [
+      "Access Motorsports",
+      "Andretti Global",
+      "Curb-Agajanian/Beck Motorsports",
+      "Curb/Agajanian/Boat",
+      "Hemelgarn Racing",
+      "Hemelgarn/Racing Professionals",
+      "Hollywood Mo Nunn Racing",
+      "Kelley Racing",
+      "Mo Nunn Racing",
+      "Pioneer Mo Nunn Racing",
+      "Rahal Letterman Lanigan Racing",
+      "Super Aguri Fernandez Racing"
+    ]
+  },
+  "indycar/2004": {
+    "recorded": 22,
+    "matched": 11,
+    "missing": [
+      "Access Motorsports",
+      "Andretti Global",
+      "CURB/Agajanian/Team 3G",
+      "Hemelgarn Racing",
+      "Kelley Racing",
+      "Mo Nunn Racing",
+      "Pioneer Mo Nunn Racing",
+      "Rahal Letterman Lanigan Racing",
+      "Robby Gordon Motorsports",
+      "Schmidt Hamilton HP Motorsports",
+      "Super Aguri Fernandez Racing"
+    ]
+  },
+  "indycar/2005": {
+    "recorded": 15,
+    "matched": 10,
+    "missing": [
+      "Andretti Global",
+      "Hemelgarn Racing",
+      "Rahal Letterman Lanigan Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Vision Racing"
+    ]
+  },
+  "indycar/2006": {
+    "recorded": 17,
+    "matched": 9,
+    "missing": [
+      "Andretti Global",
+      "CURB/Agajanian/Team 3G",
+      "Hemelgarn Racing",
+      "Luyendyk Racing",
+      "Rahal Letterman Lanigan Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Team Leader Motorsports",
+      "Vision Racing"
+    ]
+  },
+  "indycar/2007": {
+    "recorded": 16,
+    "matched": 7,
+    "missing": [
+      "Andretti Global",
+      "CURB/Agajanian/Team 3G",
+      "Chastain Motorsports",
+      "Dragon Racing",
+      "Hemelgarn Racing",
+      "Racing Professionals",
+      "Rahal Letterman Lanigan Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Vision Racing"
+    ]
+  },
+  "indycar/2008": {
+    "recorded": 23,
+    "matched": 11,
+    "missing": [
+      "Andretti Autosport - HVM Racing",
+      "Andretti Global",
+      "Dragon Racing",
+      "Forsythe/Pettit Racing",
+      "Hemelgarn Racing",
+      "KV Racing Technology",
+      "Minardi/HVM Racing",
+      "Rahal Letterman Lanigan Racing",
+      "Rahal Letterman with Chip Ganassi",
+      "Rocketsports",
+      "Vision Racing",
+      "Walker Racing"
+    ]
+  },
+  "indycar/2009": {
+    "recorded": 17,
+    "matched": 9,
+    "missing": [
+      "Andretti Autosport - HVM Racing",
+      "Andretti Global",
+      "CURB/Agajanian/Team 3G",
+      "Dragon Racing",
+      "KV Racing Technology",
+      "Rahal Letterman Lanigan Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Vision Racing"
+    ]
+  },
+  "indycar/2010": {
+    "recorded": 18,
+    "matched": 10,
+    "missing": [
+      "Andretti Autosport - HVM Racing",
+      "Andretti Global",
+      "Bryan Herta Autosport w/ Curb-Agajanian",
+      "Dragon Racing",
+      "KV Racing Technology",
+      "Rahal Letterman Lanigan Racing",
+      "Richard Petty/Andretti Autosport",
+      "Sam Schmidt/Ganassi Racing"
+    ]
+  },
+  "indycar/2011": {
+    "recorded": 22,
+    "matched": 11,
+    "missing": [
+      "AFS/Sam Schmidt Motorsports",
+      "Andretti Autosport - HVM Racing",
+      "Andretti Global",
+      "Bryan Herta Autosport w/ Curb-Agajanian",
+      "Dragon Racing",
+      "KV Racing Technology",
+      "Novo Nordisk Chip Ganassi Racing",
+      "Richard Petty/Andretti Autosport",
+      "SH Racing/Dreyer & Reinbold Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Service Central Chip Ganassi Racing"
+    ]
+  },
+  "indycar/2012": {
+    "recorded": 17,
+    "matched": 9,
+    "missing": [
+      "Andretti Autosport - HVM Racing",
+      "Andretti Global",
+      "Bryan Herta Autosport w/ Curb-Agajanian",
+      "Dragon Racing",
+      "KV Racing Technology",
+      "Novo Nordisk Chip Ganassi Racing",
+      "Schmidt Hamilton HP Motorsports",
+      "Service Central Chip Ganassi Racing"
+    ]
+  },
+  "indycar/2013": {
+    "recorded": 17,
+    "matched": 10,
+    "missing": [
+      "Andretti Global",
+      "Arrow McLaren",
+      "Bryan Herta Autosport w/ Curb-Agajanian",
+      "Dragon Racing",
+      "KV Racing Technology",
+      "Novo Nordisk Chip Ganassi Racing",
+      "Schmidt Hamilton HP Motorsports"
+    ]
+  },
+  "indycar/2014": {
+    "recorded": 18,
+    "matched": 9,
+    "missing": [
+      "Andretti Autosport - HVM Racing",
+      "Andretti Global",
+      "Arrow McLaren",
+      "Bryan Herta Autosport with Curb-Agajanian",
+      "KV AFS Racing",
+      "KV Racing Technology",
+      "KVSH Racing",
+      "NTT Data Chip Ganassi Racing",
+      "Novo Nordisk Chip Ganassi Racing"
+    ]
+  },
+  "indycar/2015": {
+    "recorded": 15,
+    "matched": 8,
+    "missing": [
+      "Andretti Global",
+      "Arrow McLaren",
+      "Bryan Herta Autosport with Curb-Agajanian",
+      "KV Racing Technology",
+      "KVSH Racing",
+      "NTT Data Chip Ganassi Racing",
+      "Novo Nordisk Chip Ganassi Racing"
+    ]
+  },
+  "indycar/2016": {
+    "recorded": 15,
+    "matched": 8,
+    "missing": [
+      "Andretti Global",
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Arrow McLaren",
+      "Dale Coyne Racing with Rick Ware Racing, BYRD and Belardi Auto Racing",
+      "KV Racing Technology",
+      "KVSH Racing",
+      "PIRTEK Team Murray"
+    ]
+  },
+  "indycar/2017": {
+    "recorded": 15,
+    "matched": 9,
+    "missing": [
+      "Andretti Global",
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Andretti Steinbrenner Autosport",
+      "Arrow McLaren",
+      "Juncos Hollinger Racing",
+      "McLaren Racing"
+    ]
+  },
+  "indycar/2018": {
+    "recorded": 18,
+    "matched": 9,
+    "missing": [
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Andretti Steinbrenner Autosport",
+      "Arrow McLaren",
+      "Carlin",
+      "Dale Coyne Racing dba Thom Burns Racing",
+      "Dale Coyne Racing with Vasser-Sullivan",
+      "Foyt with Byrd-Hollinger-Belardi",
+      "Juncos Hollinger Racing",
+      "Scuderia Corsa w/ RLL"
+    ]
+  },
+  "indycar/2019": {
+    "recorded": 19,
+    "matched": 10,
+    "missing": [
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Andretti Steinbrenner Autosport",
+      "Arrow McLaren",
+      "Carlin",
+      "Dale Coyne Racing with Rick Ware Racing, BYRD and Belardi Auto Racing",
+      "Dale Coyne Racing with Vasser-Sullivan",
+      "DragonSpeed / Cusick Motorsports",
+      "Juncos Hollinger Racing",
+      "MotoGator Stange Racing w/ Arrow SPM"
+    ]
+  },
+  "indycar/2020": {
+    "recorded": 17,
+    "matched": 9,
+    "missing": [
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Andretti Steinbrenner Autosport",
+      "Carlin",
+      "Dale Coyne Racing with RWR",
+      "Dale Coyne Racing with Rick Ware Racing, BYRD and Belardi Auto Racing",
+      "Dale Coyne Racing with Vasser-Sullivan",
+      "DragonSpeed / Cusick Motorsports",
+      "Rahal Letterman Lanigan Racing with Citrone/Buhl Autosport"
+    ]
+  },
+  "indycar/2021": {
+    "recorded": 19,
+    "matched": 12,
+    "missing": [
+      "Andretti Global w/ Curb-Agajanian",
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Andretti Steinbrenner Autosport",
+      "Carlin",
+      "Dale Coyne Racing with RWR",
+      "Dale Coyne Racing with Vasser-Sullivan",
+      "Meyer Shank w/ Curb-Agajanian"
+    ]
+  },
+  "indycar/2022": {
+    "recorded": 18,
+    "matched": 11,
+    "missing": [
+      "Andretti Global w/ Curb-Agajanian",
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Andretti Steinbrenner Autosport",
+      "Dale Coyne Racing with HMD Motorsports",
+      "Dale Coyne Racing with RWR",
+      "DragonSpeed / Cusick Motorsports",
+      "Meyer Shank w/ Curb-Agajanian"
+    ]
+  },
+  "indycar/2023": {
+    "recorded": 17,
+    "matched": 11,
+    "missing": [
+      "Andretti Global w/ Curb-Agajanian",
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Andretti Steinbrenner Autosport",
+      "Dale Coyne Racing with HMD Motorsports",
+      "Dale Coyne Racing with RWR",
+      "Meyer Shank w/ Curb-Agajanian"
+    ]
+  },
+  "indycar/2024": {
+    "recorded": 14,
+    "matched": 11,
+    "missing": [
+      "Andretti Global w/ Curb-Agajanian",
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Meyer Shank w/ Curb-Agajanian"
+    ]
+  },
+  "indycar/2025": {
+    "recorded": 14,
+    "matched": 10,
+    "missing": [
+      "Andretti Global w/ Curb-Agajanian",
+      "Andretti Herta w/ Marco & Curb-Agajanian",
+      "Meyer Shank w/ Curb-Agajanian",
+      "PREMA Racing"
+    ]
+  },
+  "indycar/2026": {
+    "recorded": 14,
+    "matched": 12,
+    "missing": [
+      "Andretti Global w/ Curb-Agajanian",
+      "Meyer Shank w/ Curb-Agajanian"
+    ]
+  },
+  "wec/2012": {
+    "recorded": 38,
+    "matched": 11,
+    "missing": [
+      "ADR-Delta",
+      "AF Corse-Waltrip",
+      "Aston Martin Racing",
+      "Audi Sport North America",
+      "Audi Sport Team Joest",
+      "Corvette Racing",
+      "Extreme Limite Aric",
+      "Gulf Racing Middle East",
+      "Imsa Performance Matmut",
+      "JMW Motorsport",
+      "JRM",
+      "JWA-Avila",
+      "Larbre Competition",
+      "Level 5 Motorsport",
+      "Lotus",
+      "Murphy Prototypes",
+      "Oak Racing",
+      "Pecom Racing",
+      "Pescarolo Team",
+      "Prospeed Competition",
+      "Race Performance",
+      "Signatech Nissan",
+      "Starworks Motorsports",
+      "Status Grand Prix",
+      "Team Felbermayr-Proton",
+      "Thiriet By TDS Racing",
+      "Toyota Racing"
+    ]
+  },
+  "wec/2013": {
+    "recorded": 37,
+    "matched": 14,
+    "missing": [
+      "8 Star Motorsports",
+      "Aston Martin Racing",
+      "Audi Sport Team Joest",
+      "Corvette Racing",
+      "Delta-ADR",
+      "Dempsey Del Piero-Proton",
+      "Gainer International",
+      "Gulf Racing Middle East",
+      "HVM Status GP",
+      "IMSA Performance Matmut",
+      "JMW Motorsport",
+      "Larbre Competition",
+      "Lotus",
+      "Murphy Prototypes",
+      "OAK Racing",
+      "Pecom Racing",
+      "Porsche AG Team Manthey",
+      "Prospeed Racing",
+      "Race Performance",
+      "SRT Motorsports",
+      "Signatech Alpine",
+      "Thiriet by TDS Racing",
+      "Toyota Racing"
+    ]
+  },
+  "wec/2014": {
+    "recorded": 37,
+    "matched": 10,
+    "missing": [
+      "8 Star Motorsports",
+      "Aston Martin Racing",
+      "Audi Sport Team Joest",
+      "Caterham Racing",
+      "Corvette Racing",
+      "Dempsey Racing - Proton",
+      "IMSA Performance Matmut",
+      "JMW Motorsport",
+      "Larbre Competition",
+      "Lotus",
+      "Murphy Prototypes",
+      "Newblood By Morand Racing",
+      "Nissan Motorsports Global",
+      "OAK Racing",
+      "OAK Racing - Team Asia",
+      "Pegasus Racing",
+      "Porsche Team",
+      "Porsche Team Manthey",
+      "Prospeed Competition",
+      "RAM Racing",
+      "Race Performance",
+      "Sebastien Loeb Racing",
+      "Signatech Alpine",
+      "Team Sofrev ASP",
+      "Team Taisan",
+      "Thiriet By TDS Racing",
+      "Toyota Racing"
+    ]
+  },
+  "wec/2015": {
+    "recorded": 35,
+    "matched": 11,
+    "missing": [
+      "AF Racing",
+      "Abu Dhabi-Proton Racing",
+      "Aston Martin Racing",
+      "Aston Martin Racing V8",
+      "Audi Sport Team Joest",
+      "Corvette Racing - GM",
+      "Dempsey - Proton Racing",
+      "Dempsey Racing - Proton",
+      "Ibanez Racing",
+      "JMW Motorsport",
+      "Larbre Competition",
+      "Murphy Prototypes",
+      "Nissan Motorsports",
+      "Oak Racing",
+      "Pegasus Racing",
+      "Porsche Team",
+      "Porsche Team Manthey",
+      "Riley Motorsports-TI Auto",
+      "Signatech Alpine",
+      "Team AAI",
+      "Team Bykolles",
+      "Team Sard Morand",
+      "Thiriet By Tds Racing",
+      "Toyota Racing"
+    ]
+  },
+  "wec/2016": {
+    "recorded": 42,
+    "matched": 15,
+    "missing": [
+      "Abu Dhabi-Proton Racing",
+      "Aston Martin Racing",
+      "Audi Sport Team Joest",
+      "Baxi DC Racing Alpine",
+      "Bykolles Racing Team",
+      "Clearwater Racing",
+      "Corvette Racing - GM",
+      "Dempsey - Proton Racing",
+      "Ford Chip Ganassi Team UK",
+      "Ford Chip Ganassi Team USA",
+      "Formula Racing",
+      "Gulf Racing",
+      "Larbre Competition",
+      "Manor",
+      "Michael Shank Racing",
+      "Murphy Prototypes",
+      "Panis Barthez Competition",
+      "Pegasus Racing",
+      "Porsche Motorsport",
+      "Porsche Team",
+      "RGR Sport by Morand",
+      "Race Performance",
+      "SO24 ! By Lombard Racing",
+      "SRT41 By OAK Racing",
+      "Signatech Alpine",
+      "Team AAI",
+      "Thiriet By Tds Racing"
+    ]
+  },
+  "wec/2017": {
+    "recorded": 40,
+    "matched": 14,
+    "missing": [
+      "Arc Bratislava",
+      "Aston Martin Racing",
+      "Beechdean AMR",
+      "Bykolles Racing Team",
+      "CEFC Manor TRS Racing",
+      "Cetilar Villorba Corse",
+      "Clearwater Racing",
+      "Corvette Racing - GM",
+      "DH Racing",
+      "Dempsey - Proton Racing",
+      "Dragonspeed - 10 Star",
+      "Ford Chip Ganassi Team UK",
+      "Ford Chip Ganassi Team USA",
+      "Graff",
+      "Gulf Racing UK",
+      "JMW Motorsport",
+      "Jackie Chan DC Racing",
+      "Keating Motorsports",
+      "Larbre Competition",
+      "Panis Barthez Competition",
+      "Porsche GT Team",
+      "Porsche LMP Team",
+      "Signatech Alpine Matmut",
+      "Spirit of Race",
+      "Tockwith Motorsports",
+      "Vaillante Rebellion"
+    ]
+  },
+  "wec/2018-2019": {
+    "recorded": 47,
+    "matched": 16,
+    "missing": [
+      "ARC Bratislava",
+      "Aston Martin Racing",
+      "BMW Team MTEK",
+      "Bykolles Racing Team",
+      "CEFC TRSM Racing",
+      "Car Guy Racing",
+      "Cetilar Villorba Corse",
+      "Clearwater Racing",
+      "Corvette Racing",
+      "Dempsey - Proton Racing",
+      "Duqueine Engineering",
+      "Ebimotors",
+      "Ford Chip Ganassi Team UK",
+      "Ford Chip Ganassi Team USA",
+      "Graff",
+      "Graff-SO24",
+      "Gulf Racing",
+      "Idec Sport",
+      "JMW Motorsport",
+      "Jackie Chan DC Racing",
+      "Keating Motorsports",
+      "Kessel Racing",
+      "Larbre Competition",
+      "MR Racing",
+      "Panis Barthez Competition",
+      "Porsche GT Team",
+      "RLR M Sport / Tower Events",
+      "Signatech Alpine Matmut",
+      "Spirit of Race",
+      "Team Project 1",
+      "WeatherTech Racing"
+    ]
+  },
+  "wec/2019-2020": {
+    "recorded": 44,
+    "matched": 18,
+    "missing": [
+      "Aston Martin Racing",
+      "Bykolles Racing Team",
+      "Cetilar Racing",
+      "Cool Racing",
+      "Corvette Racing",
+      "Dempsey - Proton Racing",
+      "DragonSpeed USA",
+      "Eurointernational",
+      "G-Drive Racing by Algarve",
+      "Gulf Racing",
+      "Hub Auto Racing",
+      "IDEC Sport",
+      "JMW Motorsport",
+      "Jackie Chan DC Racing",
+      "Luzich Racing",
+      "MR Racing",
+      "Panis Racing",
+      "Porsche GT Team",
+      "Red River Sport",
+      "Richard Mille Racing Team",
+      "SO24-Has by Graff",
+      "Signatech Alpine ELF",
+      "Spirit of Race",
+      "Team LNT",
+      "Team Project 1",
+      "WeatherTech Racing"
+    ]
+  },
+  "wec/2021": {
+    "recorded": 45,
+    "matched": 14,
+    "missing": [
+      "ARC Bratislava",
+      "Absolute Racing",
+      "Alpine Elf Matmut",
+      "Association SRT41",
+      "Aston Martin Racing",
+      "Cetilar Racing",
+      "Corvette Racing",
+      "Dempsey - Proton Racing",
+      "DragonSpeed USA",
+      "GR Racing",
+      "Glickenhaus Racing",
+      "Herberth Motorsport",
+      "Hub Auto Racing",
+      "IDEC Sport",
+      "Inception Racing",
+      "JMW Motorsport",
+      "Kessel Racing",
+      "PR1 Motorsports",
+      "PR1 Motorsports Mathiasen",
+      "Panis Racing",
+      "Porsche GT Team",
+      "Racing Team India Eurasia",
+      "Realteam Racing",
+      "Richard Mille Racing Team",
+      "Rinaldi Racing",
+      "SO24-Dirob by Graff",
+      "Spirit of Race",
+      "Team Project 1",
+      "Team WRT",
+      "United Autosports USA",
+      "WeatherTech Racing"
+    ]
+  },
+  "wec/2022": {
+    "recorded": 45,
+    "matched": 15,
+    "missing": [
+      "ARC Bratislava",
+      "Alpine ELF Team",
+      "CD Sport",
+      "COOL Racing",
+      "Corvette Racing",
+      "Dempsey - Proton Racing",
+      "GR Racing",
+      "Glickenhaus Racing",
+      "Hardpoint Motorsport",
+      "IDEC Sport",
+      "Inception Racing",
+      "Iron Dames",
+      "JMW Motorsport",
+      "Kessel Racing",
+      "Northwest AMR",
+      "Panis Racing",
+      "Peugeot TotalEnergies",
+      "Porsche GT Team",
+      "Prema Orlen Team",
+      "Realteam by WRT",
+      "Richard Mille Racing Team",
+      "Riley Motorsports",
+      "Spirit of Race",
+      "TDS Racing x Vaillante",
+      "Team Project 1",
+      "Team WRT",
+      "Ultimate",
+      "United Autosports USA",
+      "WRT",
+      "WeatherTech Racing"
+    ]
+  },
+  "wec/2023": {
+    "recorded": 44,
+    "matched": 17,
+    "missing": [
+      "Alpine Elf Team",
+      "COOL Racing",
+      "Cadillac Racing",
+      "Corvette Racing",
+      "Dempsey - Proton Racing",
+      "Ferrari AF Corse",
+      "Floyd Vanwall Racing Team",
+      "GMB Motorsport",
+      "GR Racing",
+      "Glickenhaus Racing",
+      "Hertz Team JOTA",
+      "IDEC Sport",
+      "Iron Dames",
+      "JMW Motorsport",
+      "Kessel Racing",
+      "Northwest AMR",
+      "ORT by TF",
+      "Panis Racing",
+      "Peugeot TotalEnergies",
+      "Porsche Penske Motorsport",
+      "Prema Racing",
+      "Project 1 - AO",
+      "Racing Team Turkey",
+      "Richard Mille AF Corse",
+      "Team WRT",
+      "Tower Motorsports",
+      "Walkenhorst Motorsport"
+    ]
+  },
+  "wec/2024": {
+    "recorded": 40,
+    "matched": 13,
+    "missing": [
+      "AO by TF",
+      "Akkodis ASP Team",
+      "Alpine Endurance Team",
+      "BMW M Team WRT",
+      "COOL Racing",
+      "Cadillac Racing",
+      "Crowdstrike Racing by APR",
+      "Ferrari AF Corse",
+      "GR Racing",
+      "Heart of Racing Team",
+      "Hertz Team JOTA",
+      "IDEC Sport",
+      "Inception Racing",
+      "Iron Dames",
+      "Isotta Fraschini",
+      "JMW Motorsport",
+      "Lamborghini Iron Lynx",
+      "Manthey EMA",
+      "Manthey PureRxcing",
+      "Panis Racing",
+      "Peugeot TotalEnergies",
+      "Porsche Penske Motorsport",
+      "Spirit of Race",
+      "Team WRT",
+      "United Autosports USA",
+      "Vista AF Corse",
+      "Whelen Cadillac Racing"
+    ]
+  },
+  "wec/2025": {
+    "recorded": 38,
+    "matched": 11,
+    "missing": [
+      "AO by TF",
+      "AWA Racing",
+      "Akkodis ASP Team",
+      "Alpine Endurance Team",
+      "Aston Martin Thor Team",
+      "BMW M Team WRT",
+      "CLX - Pure Rxcing",
+      "Cadillac Hertz Team JOTA",
+      "Cadillac WTR",
+      "Cadillac Whelen",
+      "Ferrari AF Corse",
+      "Heart of Racing Team",
+      "IDEC Sport",
+      "Iron Dames",
+      "Iron Lynx - Proton",
+      "Kessel Racing",
+      "Manthey",
+      "Manthey 1ST Phorm",
+      "Peugeot TotalEnergies",
+      "Porsche Penske Motorsport",
+      "RLR M Sport",
+      "Richard Mille AF Corse",
+      "Team WRT",
+      "The Bend Team WRT",
+      "VDS Panis Racing",
+      "Vista AF Corse",
+      "Ziggo Sport Tempesta"
+    ]
+  },
+  "wec/2026": {
+    "recorded": 40,
+    "matched": 15,
+    "missing": [
+      "13 Autosport",
+      "AO by TF",
+      "Akkodis ASP Team",
+      "Alpine Endurance Team",
+      "Aston Martin Thor Team",
+      "BMW M Team WRT",
+      "Cadillac Hertz Team Jota",
+      "Cadillac WTR",
+      "Crowdstrike Racing by APR",
+      "Ferrari AF Corse",
+      "Forestier Racing by Panis",
+      "Garage 59",
+      "Heart of Racing Team",
+      "IDEC SPORT",
+      "Kessel Racing",
+      "Manthey DK Engineering",
+      "Peugeot Totalenergies",
+      "RD Limited",
+      "Racing Team Turkey by TF",
+      "Richard Mille AF Corse",
+      "Team Qatar by Iron Lynx",
+      "Team WRT",
+      "The Bend Manthey",
+      "Toyota Racing",
+      "Vista AF Corse"
+    ]
+  }
+}

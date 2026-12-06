@@ -1,0 +1,378 @@
+{
+  "f1_team_2025_alpine": {
+    "standard": {
+      "file": "f1_team_2025_alpine.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/alpine/2025alpinelogo.webp",
+      "sourceSha256": "23787cc35f94f97db6b4bbea8dad2910a66effc1e20e40d2a372afca17fd503e",
+      "crop": [
+        0,
+        128,
+        512,
+        384
+      ],
+      "sha256": "5a2abd573095b6e321a9570f7eae155b82bb18f514372792bcee57c18118815d",
+      "presentation": "light-detail"
+    }
+  },
+  "f1_team_2025_aston_martin": {
+    "standard": {
+      "file": "f1_team_2025_aston_martin.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/astonmartin/2025astonmartinlogo.webp",
+      "sourceSha256": "a7789a89fb251c5f3db9ab7514536cce22f5a8229f079c877ffc0bbb2f04308b",
+      "crop": [
+        0,
+        198,
+        512,
+        314
+      ],
+      "sha256": "142fcf6019c2e44512d3ad774413190f86747f14b075a9a022e4f7e1ac32d0b8"
+    },
+    "dark": {
+      "file": "f1_team_2025_aston_martin_dark.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/astonmartin/2025astonmartinlogowhite.webp",
+      "sourceSha256": "165ac45e23c1fb9436f47841a7fcc17483c67ebaaf190fe31deab29f9da30670",
+      "crop": [
+        0,
+        197,
+        512,
+        315
+      ],
+      "sha256": "d6ff748419a410a9fa0cac79313ed35ea1615ec3a8e7a42393be930bff85cc43"
+    }
+  },
+  "f1_team_2025_ferrari": {
+    "standard": {
+      "file": "f1_team_2025_ferrari.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/ferrari/2025ferrarilogo.webp",
+      "sourceSha256": "569071ebf105fedefdf870a651b51246192ac3089538846682b8cb89ce121a4e",
+      "crop": [
+        101,
+        42,
+        416,
+        470
+      ],
+      "sha256": "512726537051721fd82660b63bf3546ccc76c5f0e41f3bf41c3a29b58f9eecea",
+      "presentation": "light-detail"
+    }
+  },
+  "f1_team_2025_haas": {
+    "standard": {
+      "file": "f1_team_2025_haas.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/haasf1team/2025haasf1teamlogo.webp",
+      "sourceSha256": "682319effc59401eab9c47700548207faf2e677ca774d98309612dd2cb1fd565",
+      "crop": [
+        32,
+        69,
+        459,
+        446
+      ],
+      "sha256": "e1e9d37c3ce791a3e33e02b13fa854b20433ac861bb1e282a58135ed55383298"
+    }
+  },
+  "f1_team_2025_mclaren": {
+    "standard": {
+      "file": "f1_team_2025_mclaren.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/mclaren/2025mclarenlogo.webp",
+      "sourceSha256": "90196d09a3565b4ff0b4abd98a36944be0ae11b944fc46f46e0c65068c2402b1",
+      "crop": [
+        21,
+        127,
+        491,
+        387
+      ],
+      "sha256": "b478fbad287147b9833d66f60013af4b2f0cb9ff933a540c4d669330eddb04c8",
+      "presentation": "light-detail"
+    }
+  },
+  "f1_team_2025_mercedes": {
+    "standard": {
+      "file": "f1_team_2025_mercedes.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/mercedes/2025mercedeslogo.webp",
+      "sourceSha256": "383bf52c15d359eb22c7e22b676df6c1648c3e1a06421c6a4dbf435588a2d467",
+      "crop": [
+        64,
+        64,
+        448,
+        448
+      ],
+      "sha256": "50bec7bf2c1703ccbf45f15b783f7d2c5419cdd109e94179775fdf7ac4acd328"
+    },
+    "dark": {
+      "file": "f1_team_2025_mercedes_dark.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/mercedes/2025mercedeslogowhite.webp",
+      "sourceSha256": "28b592193a3d78ae8f85ba45bdc4ce7b627a789735f189a9bb6b6a7e8c093960",
+      "crop": [
+        64,
+        64,
+        448,
+        448
+      ],
+      "sha256": "ed41ae66ecf34307d0bec6479f3d0fce40717acb74b08946c21ac456813eec5c"
+    }
+  },
+  "f1_team_2025_rb": {
+    "standard": {
+      "file": "f1_team_2025_rb.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/racingbulls/2025racingbullslogo.webp",
+      "sourceSha256": "8078a397c525b1f9e6cd8a253626dff559a11003c3bf05f04a5dc61a25a5bf74",
+      "crop": [
+        64,
+        96,
+        448,
+        416
+      ],
+      "sha256": "ff19a8c7756a4abfb73527d1b674142acd8351ee5c0f17f011b14c1248d56bdd",
+      "presentation": "dark-detail"
+    }
+  },
+  "f1_team_2025_red_bull": {
+    "standard": {
+      "file": "f1_team_2025_red_bull.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/redbullracing/2025redbullracinglogo.webp",
+      "sourceSha256": "28589fd0587c78e71c6008f12973a772a8297076911271605b90058c79b74bd1",
+      "crop": [
+        0,
+        159,
+        512,
+        353
+      ],
+      "sha256": "1afee29a8991814c0aa5af024d630f16202f62f7c97c198ab23bc9c6e1dd8053"
+    }
+  },
+  "f1_team_2025_sauber": {
+    "standard": {
+      "file": "f1_team_2025_sauber.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/kicksauber/2025kicksauberlogo.webp",
+      "sourceSha256": "1773eafffdec8777c06cbdd6ed5cdb787eaee7d3d85933ab604b48d5f211f6af",
+      "crop": [
+        64,
+        64,
+        448,
+        448
+      ],
+      "sha256": "bd26491116127ec8c99c88967ae3aeb370837328aee405d3e1ca1e154bdb0d54",
+      "presentation": "dark-detail"
+    }
+  },
+  "f1_team_2025_williams": {
+    "standard": {
+      "file": "f1_team_2025_williams.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2025/williams/2025williamslogo.webp",
+      "sourceSha256": "5b3c4c12ea17ba34ad35069aebb6e7ca910b622938f0e9be1db3f376b24fcd46",
+      "crop": [
+        53,
+        109,
+        459,
+        403
+      ],
+      "sha256": "06b6176799bdec51e02cfa3edcf971b8f67854c6f3ad1e2774c5c7445863a7fc"
+    }
+  },
+  "f1_team_2026_alpine": {
+    "standard": {
+      "file": "f1_team_2026_alpine.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/alpine/2026alpinelogo.webp",
+      "sourceSha256": "23787cc35f94f97db6b4bbea8dad2910a66effc1e20e40d2a372afca17fd503e",
+      "crop": [
+        0,
+        128,
+        512,
+        384
+      ],
+      "sha256": "5a2abd573095b6e321a9570f7eae155b82bb18f514372792bcee57c18118815d",
+      "presentation": "light-detail"
+    }
+  },
+  "f1_team_2026_aston_martin": {
+    "standard": {
+      "file": "f1_team_2026_aston_martin.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogo.webp",
+      "sourceSha256": "a7789a89fb251c5f3db9ab7514536cce22f5a8229f079c877ffc0bbb2f04308b",
+      "crop": [
+        0,
+        198,
+        512,
+        314
+      ],
+      "sha256": "142fcf6019c2e44512d3ad774413190f86747f14b075a9a022e4f7e1ac32d0b8"
+    },
+    "dark": {
+      "file": "f1_team_2026_aston_martin_dark.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+      "sourceSha256": "165ac45e23c1fb9436f47841a7fcc17483c67ebaaf190fe31deab29f9da30670",
+      "crop": [
+        0,
+        197,
+        512,
+        315
+      ],
+      "sha256": "d6ff748419a410a9fa0cac79313ed35ea1615ec3a8e7a42393be930bff85cc43"
+    }
+  },
+  "f1_team_2026_audi": {
+    "standard": {
+      "file": "f1_team_2026_audi.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/audi/2026audilogo.webp",
+      "sourceSha256": "902b64e7392131e32259874f81262664e072fbb51bbe7deb467d647b01b61346",
+      "crop": [
+        0,
+        170,
+        512,
+        345
+      ],
+      "sha256": "9b722793fa64a332c1e456d09acfdcc02d4d32d11c30bb16cdc264893364e66b"
+    },
+    "dark": {
+      "file": "f1_team_2026_audi_dark.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+      "sourceSha256": "937f10eeb327e1cc9188c7cd33034c05941733ac629434e71caad6cb3905a9b4",
+      "crop": [
+        0,
+        170,
+        512,
+        345
+      ],
+      "sha256": "b8c5b5027ae96386f613d804d974c925c4fca2c02fdfccdf1b7ef1b3f50d9fb9"
+    }
+  },
+  "f1_team_2026_cadillac": {
+    "standard": {
+      "file": "f1_team_2026_cadillac.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/cadillac/2026cadillaclogo.webp",
+      "sourceSha256": "32ad57a028269117a44d7952a6692ddad367bc4cd57ac3d9ea81923ec42c80b0",
+      "crop": [
+        0,
+        159,
+        512,
+        353
+      ],
+      "sha256": "02e7e52707186a6a71036504a396adc35e744bfeab2540008618d435e61abcdc"
+    },
+    "dark": {
+      "file": "f1_team_2026_cadillac_dark.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+      "sourceSha256": "126de22db8d32d77dcfe86e345bee86a94bc4307b0ba820ec6b26402203a87c9",
+      "crop": [
+        0,
+        159,
+        512,
+        353
+      ],
+      "sha256": "57f1f3cc5571d46f100e4f71064f2adc4b105e8224541846826e4b3cfa7d66ce"
+    }
+  },
+  "f1_team_2026_ferrari": {
+    "standard": {
+      "file": "f1_team_2026_ferrari.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/ferrari/2026ferrarilogo.webp",
+      "sourceSha256": "569071ebf105fedefdf870a651b51246192ac3089538846682b8cb89ce121a4e",
+      "crop": [
+        101,
+        42,
+        416,
+        470
+      ],
+      "sha256": "512726537051721fd82660b63bf3546ccc76c5f0e41f3bf41c3a29b58f9eecea",
+      "presentation": "light-detail"
+    }
+  },
+  "f1_team_2026_haas": {
+    "standard": {
+      "file": "f1_team_2026_haas.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogo.webp",
+      "sourceSha256": "682319effc59401eab9c47700548207faf2e677ca774d98309612dd2cb1fd565",
+      "crop": [
+        32,
+        69,
+        459,
+        446
+      ],
+      "sha256": "e1e9d37c3ce791a3e33e02b13fa854b20433ac861bb1e282a58135ed55383298"
+    }
+  },
+  "f1_team_2026_mclaren": {
+    "standard": {
+      "file": "f1_team_2026_mclaren.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/mclaren/2026mclarenlogo.webp",
+      "sourceSha256": "90196d09a3565b4ff0b4abd98a36944be0ae11b944fc46f46e0c65068c2402b1",
+      "crop": [
+        21,
+        127,
+        491,
+        387
+      ],
+      "sha256": "b478fbad287147b9833d66f60013af4b2f0cb9ff933a540c4d669330eddb04c8",
+      "presentation": "light-detail"
+    }
+  },
+  "f1_team_2026_mercedes": {
+    "standard": {
+      "file": "f1_team_2026_mercedes.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/mercedes/2026mercedeslogo.webp",
+      "sourceSha256": "383bf52c15d359eb22c7e22b676df6c1648c3e1a06421c6a4dbf435588a2d467",
+      "crop": [
+        64,
+        64,
+        448,
+        448
+      ],
+      "sha256": "50bec7bf2c1703ccbf45f15b783f7d2c5419cdd109e94179775fdf7ac4acd328"
+    },
+    "dark": {
+      "file": "f1_team_2026_mercedes_dark.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+      "sourceSha256": "28b592193a3d78ae8f85ba45bdc4ce7b627a789735f189a9bb6b6a7e8c093960",
+      "crop": [
+        64,
+        64,
+        448,
+        448
+      ],
+      "sha256": "ed41ae66ecf34307d0bec6479f3d0fce40717acb74b08946c21ac456813eec5c"
+    }
+  },
+  "f1_team_2026_rb": {
+    "standard": {
+      "file": "f1_team_2026_rb.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/racingbulls/2026racingbullslogo.webp",
+      "sourceSha256": "8078a397c525b1f9e6cd8a253626dff559a11003c3bf05f04a5dc61a25a5bf74",
+      "crop": [
+        64,
+        96,
+        448,
+        416
+      ],
+      "sha256": "ff19a8c7756a4abfb73527d1b674142acd8351ee5c0f17f011b14c1248d56bdd",
+      "presentation": "dark-detail"
+    }
+  },
+  "f1_team_2026_red_bull": {
+    "standard": {
+      "file": "f1_team_2026_red_bull.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogo.webp",
+      "sourceSha256": "28589fd0587c78e71c6008f12973a772a8297076911271605b90058c79b74bd1",
+      "crop": [
+        0,
+        159,
+        512,
+        353
+      ],
+      "sha256": "1afee29a8991814c0aa5af024d630f16202f62f7c97c198ab23bc9c6e1dd8053"
+    }
+  },
+  "f1_team_2026_williams": {
+    "standard": {
+      "file": "f1_team_2026_williams.webp",
+      "source": "https://media.formula1.com/image/upload/c_fit,w_512,h_512/v1740000001/common/f1/2026/williams/2026williamslogo.webp",
+      "sourceSha256": "cfd18894a693bb1be98db4bdf9f45ad14d573a58886c478928b4cf2c223d7ed6",
+      "crop": [
+        42,
+        138,
+        470,
+        376
+      ],
+      "sha256": "152d9c533ae95582d58c66ce0feef2ad35fd83d92c2a56ab575e0e3a7bdcbe4c",
+      "presentation": "dark-detail"
+    }
+  }
+}

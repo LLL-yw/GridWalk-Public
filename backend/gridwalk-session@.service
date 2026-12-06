@@ -1,0 +1,19 @@
+[Unit]
+Description=Watch GridWalk %i sessions and record new bulletins
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=gridwalk
+Group=gridwalk
+WorkingDirectory=/opt/gridwalk-backend
+Environment=GRIDWALK_DATA=/var/lib/gridwalk-cache
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/gridwalk-backend/.venv/bin/python session_watch.py %i
+StateDirectory=gridwalk-cache
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+NoNewPrivileges=true
+UMask=0077
+TimeoutStartSec=4min

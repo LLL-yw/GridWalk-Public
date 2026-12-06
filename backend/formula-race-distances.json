@@ -1,0 +1,580 @@
+{
+  "f1/2026/1": {
+    "end": "2026-03-09",
+    "sessions": {
+      "race": {
+        "laps": 58,
+        "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_visa_-_f2_melbourne_2026.pdf"
+      }
+    },
+    "start": "2026-03-05"
+  },
+  "f1/2026/10": {
+    "end": "2026-07-20",
+    "sessions": {
+      "race": {
+        "laps": 44,
+        "source": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-07-16"
+  },
+  "f1/2026/11": {
+    "end": "2026-07-27",
+    "sessions": {
+      "race": {
+        "laps": 70,
+        "source": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-07-23"
+  },
+  "f1/2026/12": {
+    "end": "2026-08-24",
+    "sessions": {
+      "race": {
+        "laps": 72,
+        "source": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_competition_visa.pdf"
+      },
+      "sprint": {
+        "laps": 24,
+        "source": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-08-20"
+  },
+  "f1/2026/13": {
+    "end": "2026-09-07",
+    "sessions": {
+      "race": {
+        "laps": 53,
+        "source": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-09-03"
+  },
+  "f1/2026/14": {
+    "end": "2026-09-14",
+    "sessions": {
+      "race": {
+        "laps": 57,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-09-10"
+  },
+  "f1/2026/15": {
+    "end": "2026-09-27",
+    "sessions": {
+      "race": {
+        "laps": 51,
+        "source": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_competition_visa_v2.pdf"
+      }
+    },
+    "start": "2026-09-23"
+  },
+  "f1/2026/16": {
+    "end": "2026-10-05",
+    "sessions": {
+      "race": {
+        "laps": 56,
+        "source": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_competition_visa_v2.pdf"
+      }
+    },
+    "start": "2026-10-01"
+  },
+  "f1/2026/17": {
+    "end": "2026-10-12",
+    "sessions": {
+      "race": {
+        "laps": 62,
+        "source": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_competition_visa.pdf"
+      },
+      "sprint": {
+        "laps": 21,
+        "source": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-10-08"
+  },
+  "f1/2026/18": {
+    "end": "2026-10-26",
+    "sessions": {
+      "race": {
+        "laps": 56,
+        "source": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-10-22"
+  },
+  "f1/2026/19": {
+    "end": "2026-11-02",
+    "sessions": {
+      "race": {
+        "laps": 71,
+        "source": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-10-29"
+  },
+  "f1/2026/2": {
+    "end": "2026-03-16",
+    "sessions": {
+      "race": {
+        "laps": 56,
+        "source": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_visa.pdf"
+      },
+      "sprint": {
+        "laps": 19,
+        "source": "https://www.fia.com/sites/default/files/media_kit-formula_1_heineken_chinese_grand_prix_2026.pdf"
+      }
+    },
+    "start": "2026-03-12"
+  },
+  "f1/2026/20": {
+    "end": "2026-11-09",
+    "sessions": {
+      "race": {
+        "laps": 71,
+        "source": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-11-05"
+  },
+  "f1/2026/21": {
+    "end": "2026-11-23",
+    "sessions": {
+      "race": {
+        "laps": 50,
+        "source": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-11-19"
+  },
+  "f1/2026/22": {
+    "end": "2026-11-30",
+    "sessions": {
+      "race": {
+        "laps": 57,
+        "source": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-11-26"
+  },
+  "f1/2026/3": {
+    "end": "2026-03-30",
+    "sessions": {
+      "race": {
+        "laps": 53,
+        "source": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_visa_v2.pdf"
+      }
+    },
+    "start": "2026-03-26"
+  },
+  "f1/2026/4": {
+    "end": "2026-05-04",
+    "sessions": {
+      "race": {
+        "laps": 57,
+        "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_visa.pdf"
+      },
+      "sprint": {
+        "laps": 19,
+        "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_visa.pdf"
+      }
+    },
+    "start": "2026-04-30"
+  },
+  "f1/2026/5": {
+    "end": "2026-05-25",
+    "sessions": {
+      "race": {
+        "laps": 70,
+        "source": "https://www.fia.com/system/files/decision-document/2026_montreal_event_-_visa_-_f2_montreal_2026.pdf"
+      },
+      "sprint": {
+        "laps": 23,
+        "source": "https://www.fia.com/system/files/decision-document/2026_montreal_event_-_visa_-_f2_montreal_2026.pdf"
+      }
+    },
+    "start": "2026-05-21"
+  },
+  "f1/2026/6": {
+    "end": "2026-06-08",
+    "sessions": {
+      "race": {
+        "laps": 78,
+        "source": "https://www.fia.com/system/files/decision-document/2026_monaco_event_-_visa_-_f3_monaco_2026.pdf"
+      }
+    },
+    "start": "2026-06-04"
+  },
+  "f1/2026/7": {
+    "end": "2026-06-15",
+    "sessions": {
+      "race": {
+        "laps": 66,
+        "source": "https://www.fia.com/system/files/decision-document/2026_barcelona_event_-_visa_-_f3_barcelona_2026.pdf"
+      }
+    },
+    "start": "2026-06-11"
+  },
+  "f1/2026/8": {
+    "end": "2026-06-29",
+    "sessions": {
+      "race": {
+        "laps": 71,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spielberg_event_-_visa_-_f2_spielberg_2026.pdf"
+      }
+    },
+    "start": "2026-06-25"
+  },
+  "f1/2026/9": {
+    "end": "2026-07-06",
+    "sessions": {
+      "race": {
+        "laps": 52,
+        "source": "https://www.fia.com/system/files/decision-document/2026_silverstone_event_-_f2_visa_-_silverstone_2026.pdf"
+      },
+      "sprint": {
+        "laps": 17,
+        "source": "https://api.fia.com/system/files/decision-document/2026_british_grand_prix_-_timetable_v3.pdf"
+      }
+    },
+    "start": "2026-07-02"
+  },
+  "f2/2026/1": {
+    "end": "2026-03-08",
+    "sessions": {
+      "feature-race": {
+        "laps": 33,
+        "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_visa_-_f2_melbourne_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 23,
+        "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_visa_-_f2_melbourne_2026.pdf"
+      }
+    },
+    "start": "2026-03-06"
+  },
+  "f2/2026/10": {
+    "end": "2026-09-06",
+    "sessions": {
+      "feature-race": {
+        "laps": 30,
+        "source": "https://www.fia.com/system/files/documents/doc_1_-_2026_monza_event_-_visa_-_f2_monza_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 21,
+        "source": "https://www.fia.com/system/files/documents/doc_1_-_2026_monza_event_-_visa_-_f2_monza_2026.pdf"
+      }
+    },
+    "start": "2026-09-04"
+  },
+  "f2/2026/11": {
+    "end": "2026-09-13",
+    "sessions": {
+      "feature-race": {
+        "laps": 32,
+        "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_visa_-_f3_madrid_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 23,
+        "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_visa_-_f3_madrid_2026.pdf"
+      }
+    },
+    "start": "2026-09-11"
+  },
+  "f2/2026/12": {
+    "end": "2026-09-26",
+    "sessions": {
+      "feature-race-1": {
+        "laps": 29,
+        "source": "https://www.fia.com/system/files/decision-document/2026_baku_event_-_f2_visa_-_baku_2026_-_v2.pdf"
+      },
+      "feature-race-2": {
+        "laps": 29,
+        "source": "https://www.fia.com/system/files/decision-document/2026_baku_event_-_f2_visa_-_baku_2026_-_v2.pdf"
+      },
+      "sprint-race": {
+        "laps": 21,
+        "source": "https://www.fia.com/system/files/decision-document/2026_baku_event_-_f2_visa_-_baku_2026_-_v2.pdf"
+      }
+    },
+    "start": "2026-09-24"
+  },
+  "f2/2026/13": {
+    "end": "2026-11-29",
+    "sessions": {
+      "feature-race": {
+        "laps": 32,
+        "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_visa_-_f2_lusail_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 23,
+        "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_visa_-_f2_lusail_2026.pdf"
+      }
+    },
+    "start": "2026-11-27"
+  },
+  "f2/2026/2": {
+    "end": "2026-05-03",
+    "eventIds": [
+      "f2:2026:wiki:MIA:sprint-race",
+      "f2:2026:wiki:MIA:feature-race"
+    ],
+    "sessions": {
+      "feature-race": {
+        "laps": 32,
+        "source": "https://www.fia.com/system/files/decision-document/2026_miami_event_-_visa_-_f2_miami_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 23,
+        "source": "https://www.fia.com/system/files/decision-document/2026_miami_event_-_visa_-_f2_miami_2026.pdf"
+      }
+    },
+    "start": "2026-05-01"
+  },
+  "f2/2026/3": {
+    "end": "2026-05-24",
+    "eventIds": [
+      "f2:2026:wiki:MTL:sprint-race"
+    ],
+    "sessions": {
+      "feature-race": {
+        "laps": 39,
+        "source": "https://www.fia.com/system/files/decision-document/2026_montreal_event_-_visa_-_f2_montreal_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 28,
+        "source": "https://www.fia.com/system/files/decision-document/2026_montreal_event_-_visa_-_f2_montreal_2026.pdf"
+      }
+    },
+    "start": "2026-05-22"
+  },
+  "f2/2026/4": {
+    "end": "2026-06-07",
+    "eventIds": [
+      "f2:2026:wiki:MON:sprint-race"
+    ],
+    "sessions": {
+      "feature-race": {
+        "laps": 42,
+        "source": "https://www.fia.com/system/files/decision-document/2026_monaco_event_-_visa_-_f3_monaco_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 30,
+        "source": "https://www.fia.com/system/files/decision-document/2026_monaco_event_-_visa_-_f3_monaco_2026.pdf"
+      }
+    },
+    "start": "2026-06-04"
+  },
+  "f2/2026/5": {
+    "end": "2026-06-14",
+    "sessions": {
+      "feature-race": {
+        "laps": 37,
+        "source": "https://www.fia.com/system/files/decision-document/2026_barcelona_event_-_visa_-_f3_barcelona_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 26,
+        "source": "https://www.fia.com/system/files/decision-document/2026_barcelona_event_-_visa_-_f3_barcelona_2026.pdf"
+      }
+    },
+    "start": "2026-06-12"
+  },
+  "f2/2026/6": {
+    "end": "2026-06-28",
+    "eventIds": [
+      "f2:2026:wiki:RBR:sprint-race",
+      "f2:2026:wiki:RBR:feature-race"
+    ],
+    "sessions": {
+      "feature-race": {
+        "laps": 40,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spielberg_event_-_visa_-_f2_spielberg_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 28,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spielberg_event_-_visa_-_f2_spielberg_2026.pdf"
+      }
+    },
+    "start": "2026-06-26"
+  },
+  "f2/2026/7": {
+    "end": "2026-07-05",
+    "sessions": {
+      "feature-race": {
+        "laps": 29,
+        "source": "https://www.fia.com/system/files/decision-document/2026_silverstone_event_-_f2_visa_-_silverstone_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 21,
+        "source": "https://www.fia.com/system/files/decision-document/2026_silverstone_event_-_f2_visa_-_silverstone_2026.pdf"
+      }
+    },
+    "start": "2026-07-03"
+  },
+  "f2/2026/8": {
+    "end": "2026-07-19",
+    "sessions": {
+      "feature-race": {
+        "laps": 25,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spa_francorchamps_event_-_visa_-_f2_spa_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 18,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spa_francorchamps_event_-_visa_-_f2_spa_2026.pdf"
+      }
+    },
+    "start": "2026-07-17"
+  },
+  "f2/2026/9": {
+    "end": "2026-07-26",
+    "eventIds": [
+      "f2:2026:wiki:HUN:sprint-race",
+      "f2:2026:wiki:HUN:feature-race"
+    ],
+    "sessions": {
+      "feature-race": {
+        "laps": 37,
+        "source": "https://www.fia.com/system/files/decision-document/2026_budapest_event_-_visa_-_f2_budapest_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 28,
+        "source": "https://www.fia.com/system/files/decision-document/2026_budapest_event_-_visa_-_f2_budapest_2026.pdf"
+      }
+    },
+    "start": "2026-07-24"
+  },
+  "f3/2026/1": {
+    "end": "2026-03-08",
+    "sessions": {
+      "feature-race": {
+        "laps": 23,
+        "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_visa_-_f3_melbourne_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 20,
+        "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_visa_-_f3_melbourne_2026.pdf"
+      }
+    },
+    "start": "2026-03-06"
+  },
+  "f3/2026/2": {
+    "end": "2026-06-07",
+    "sessions": {
+      "feature-race": {
+        "laps": 27,
+        "source": "https://www.fia.com/system/files/decision-document/2026_monaco_event_-_visa_-_f3_monaco_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 23,
+        "source": "https://www.fia.com/system/files/decision-document/2026_monaco_event_-_visa_-_f3_monaco_2026.pdf"
+      }
+    },
+    "start": "2026-06-04"
+  },
+  "f3/2026/3": {
+    "end": "2026-06-14",
+    "sessions": {
+      "feature-race": {
+        "laps": 25,
+        "source": "https://www.fia.com/system/files/decision-document/2026_barcelona_event_-_visa_-_f3_barcelona_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 21,
+        "source": "https://www.fia.com/system/files/decision-document/2026_barcelona_event_-_visa_-_f3_barcelona_2026.pdf"
+      }
+    },
+    "start": "2026-06-12"
+  },
+  "f3/2026/4": {
+    "end": "2026-06-28",
+    "sessions": {
+      "feature-race": {
+        "laps": 26,
+        "source": "https://www.fia.com/system/files/documents/doc_1_-_2026_spielberg_event_-_visa_-_f3_spielberg_2026_0.pdf"
+      },
+      "sprint-race": {
+        "laps": 21,
+        "source": "https://www.fia.com/system/files/documents/doc_1_-_2026_spielberg_event_-_visa_-_f3_spielberg_2026_0.pdf"
+      }
+    },
+    "start": "2026-06-26"
+  },
+  "f3/2026/5": {
+    "end": "2026-07-05",
+    "sessions": {
+      "feature-race": {
+        "laps": 22,
+        "source": "https://www.fia.com/system/files/decision-document/2026_silverstone_event_-_visa_-_f3_silverstone_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 18,
+        "source": "https://www.fia.com/system/files/decision-document/2026_silverstone_event_-_visa_-_f3_silverstone_2026.pdf"
+      }
+    },
+    "start": "2026-07-03"
+  },
+  "f3/2026/6": {
+    "end": "2026-07-19",
+    "sessions": {
+      "feature-race": {
+        "laps": 15,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spa_francorchamps_event_-_visa_-_f3_spa_francorchamps_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 12,
+        "source": "https://www.fia.com/system/files/decision-document/2026_spa_francorchamps_event_-_visa_-_f3_spa_francorchamps_2026.pdf"
+      }
+    },
+    "start": "2026-07-17"
+  },
+  "f3/2026/7": {
+    "end": "2026-07-26",
+    "sessions": {
+      "feature-race": {
+        "laps": 24,
+        "source": "https://www.fia.com/system/files/decision-document/2026_budapest_event_-_visa_-_f3_budapest_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 19,
+        "source": "https://www.fia.com/system/files/decision-document/2026_budapest_event_-_visa_-_f3_budapest_2026.pdf"
+      }
+    },
+    "start": "2026-07-24"
+  },
+  "f3/2026/8": {
+    "end": "2026-09-06",
+    "sessions": {
+      "feature-race": {
+        "laps": 22,
+        "source": "https://www.fia.com/system/files/documents/doc_1_-_2026_monza_event_-_f3_visa_-_monza_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 18,
+        "source": "https://www.fia.com/system/files/documents/doc_1_-_2026_monza_event_-_f3_visa_-_monza_2026.pdf"
+      }
+    },
+    "start": "2026-09-04"
+  },
+  "f3/2026/9": {
+    "end": "2026-09-13",
+    "sessions": {
+      "feature-race-1": {
+        "laps": 19,
+        "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_visa_-_f3_madrid_2026.pdf"
+      },
+      "feature-race-2": {
+        "laps": 19,
+        "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_visa_-_f3_madrid_2026.pdf"
+      },
+      "sprint-race": {
+        "laps": 16,
+        "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_visa_-_f3_madrid_2026.pdf"
+      }
+    },
+    "start": "2026-09-11"
+  }
+}

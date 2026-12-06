@@ -1,0 +1,35 @@
+# Local IDE state and machine-specific SDK/signing configuration.
+.idea/
+.deveco/
+local.properties
+
+# Hvigor, package managers, build outputs, and workspace caches.
+.hvigor/
+.cache/
+build/
+entry/build/
+oh_modules/
+entry/oh_modules/
+node_modules/
+entry/node_modules/
+
+# Local signing material must never enter source control.
+*.p12
+*.p7b
+*.cer
+*.keystore
+*.jks
+
+# Operating-system files.
+Thumbs.db
+.DS_Store
+
+# Local emulator logs and diagnostic database copies.
+artifacts/emulator/*.log
+artifacts/emulator/card-diagnostics/
+
+# Backend local state and Python environments.
+backend/.venv/
+backend/data/
+backend/__pycache__/
+tools/circuits/__pycache__/
